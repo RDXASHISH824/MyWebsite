@@ -29,7 +29,7 @@ colourChoices.forEach(choice => {
 });
 updateSelectionSummary();
 
-// One shared reveal system for all content panels and selectable style cards.
+// One shared reveal system for the remaining content panels.
 const hpPanelCards = document.querySelectorAll(".service-card, .custom-work-card, .why-card, .process-step");
 const hpReduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 if (hpReduceMotion || !("IntersectionObserver" in window)) {
@@ -69,7 +69,7 @@ document.querySelectorAll('img[src*="optimized_images/"]').forEach(image => {
             return;
         }
         image.hidden = true;
-        image.closest(".gallery-item, .style-card, .featured-image, .about-image")?.classList.add("image-unavailable");
+        image.closest(".gallery-item, .featured-image, .about-image")?.classList.add("image-unavailable");
     });
 });
 
