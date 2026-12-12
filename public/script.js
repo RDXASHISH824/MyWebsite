@@ -188,6 +188,12 @@ if (enquiryForm) {
         ].filter(Boolean).join("\n");
         const whatsappUrl = `https://wa.me/919657826473?text=${encodeURIComponent(whatsappMessage)}`;
 
+        // Open WhatsApp synchronously inside the submit gesture so browsers
+        // do not block it as a delayed popup after the API request.
+        const whatsappWindow = window.open(whatsappUrl, "_blank");
+        const whatsappOpened = Boolean(whatsappWindow);
+        if (whatsappWindow) whatsappWindow.opener = null;
+
         const showWhatsAppAction = (message, stateClass) => {
             status.replaceChildren(document.createTextNode(message + " "));
             const link = document.createElement("a");
@@ -230,27 +236,40 @@ if (enquiryForm) {
             if (!response.ok || result.ok !== true) {
                 if (response.status === 429) throw new Error("Too many inquiries were sent from this connection. Please wait a few minutes and try again.");
                 if (response.status === 501 || response.status === 503) {
-                    showWhatsAppAction(
-                        "We couldn't save your enquiry online. You can still contact HP INTERIORS directly:",
-                        "is-error"
-                    );
+                    if (whatsappOpened) {
+                        status.textContent = "WhatsApp is open with your enquiry details. The online save was unavailable; press Send in WhatsApp to contact HP INTERIORS.";
+                        status.className = "inquiry-status is-error";
+                    } else {
+                        showWhatsAppAction(
+                            "Your browser blocked WhatsApp and the online save was unavailable. Open WhatsApp using this link:",
+                            "is-error"
+                        );
+                    }
                     return;
                 }
                 throw new Error(result.error || "We could not send your inquiry. Please check your details and try again.");
             }
 
-            showWhatsAppAction(
-                "Your enquiry has been saved. Continue to WhatsApp to send the details:",
-                "is-success"
-            );
+            if (whatsappOpened) {
+                status.textContent = "WhatsApp has opened with your enquiry details. Review the message and press Send in WhatsApp.";
+                status.className = "inquiry-status is-success";
+            } else {
+                showWhatsAppAction(
+                    "Your enquiry has been saved. Your browser blocked the WhatsApp window, so use this link:",
+                    "is-success"
+                );
+            }
             enquiryForm.reset();
             [...styleChoices, ...colourChoices].forEach(choice => choice.setAttribute("aria-pressed", "false"));
             updateSelectionSummary();
 
         } catch (error) {
-            if (error instanceof TypeError) {
+            if (whatsappOpened) {
+                status.textContent = `WhatsApp is open with your enquiry details. Online saving could not be completed: ${error.message} Press Send in WhatsApp to contact HP INTERIORS.`;
+                status.className = "inquiry-status is-error";
+            } else if (error instanceof TypeError) {
                 showWhatsAppAction(
-                    "We couldn't reach the online enquiry service. You can still send your details directly:",
+                    "Your browser blocked WhatsApp and the online service could not be reached. Use this link to send your details:",
                     "is-error"
                 );
             } else {
