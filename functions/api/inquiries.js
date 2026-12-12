@@ -20,7 +20,7 @@ export async function onRequestPost({ request, env }) {
   const url = env.HP_SUPABASE_URL;
   const anon = env.HP_SUPABASE_ANON_KEY;
   const service = env.SUPABASE_SERVICE_ROLE_KEY;
-  if (!url || !anon || !service) return json({ error: 'Staging inquiry service is not configured' }, 501);
+  if (!url || !anon || !service) return json({ error: 'Inquiry service is not configured' }, 503);
 
   let userId = null;
   const authorization = request.headers.get('authorization') || '';
@@ -37,7 +37,14 @@ export async function onRequestPost({ request, env }) {
   const ip = request.headers.get('cf-connecting-ip') || 'unknown';
   const rate = await admin.rpc('hp_rate_limit', { p_key: `inquiry:${userId || ip}`, p_limit: 5, p_window_seconds: 600 });
   if (rate.error) return json({ error: 'Service temporarily unavailable. Please try again later.' }, 503);
-  const rateData = typeof rate.data === 'string' ? JSON.parse(rate.data) : rate.data;
+  let rateData = rate.data;
+  if (typeof rateData === 'string') {
+    try {
+      rateData = JSON.parse(rateData);
+    } catch {
+      return json({ error: 'Service temporarily unavailable. Please try again later.' }, 503);
+    }
+  }
   if (!rateData?.ok) {
     const retry = Math.max(1, Number(rateData?.retryAfterSec) || 600);
     return json({ error: 'Too many requests. Please try again later.', retryAfterSec: retry }, 429, { 'retry-after': String(retry) });
