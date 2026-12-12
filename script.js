@@ -8,7 +8,6 @@ const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)
 // =========================================
 // HP INTERIORS STYLE AND COLOUR CHOICES
 // =========================================
-const styleChoices = [...document.querySelectorAll(".style-card")];
 const colourChoices = [...document.querySelectorAll(".colour-choice")];
 const selectionSummary = document.querySelector("#selectionSummary");
 function selectedValues(nodes, attribute) {
@@ -16,14 +15,12 @@ function selectedValues(nodes, attribute) {
 }
 function updateSelectionSummary() {
     if (!selectionSummary) return;
-    const styles = selectedValues(styleChoices, "style");
     const colours = selectedValues(colourChoices, "colour");
     selectionSummary.textContent = [
-        styles.length ? `Styles: ${styles.join(", ")}` : "No styles selected",
         colours.length ? `Colours: ${colours.join(", ")}` : "No colours selected"
     ].join("  ·  ");
 }
-[...styleChoices, ...colourChoices].forEach(choice => {
+colourChoices.forEach(choice => {
     choice.addEventListener("click", () => {
         const active = choice.getAttribute("aria-pressed") === "true";
         choice.setAttribute("aria-pressed", String(!active));
@@ -42,12 +39,23 @@ document.querySelectorAll('img[src*="optimized_images/"]').forEach(image => {
             return;
         }
         image.hidden = true;
-        image.closest(".gallery-item, .style-card, .featured-image, .about-image")?.classList.add("image-unavailable");
+        image.closest(".gallery-item, .featured-image, .about-image")?.classList.add("image-unavailable");
     });
 });
 
 // =========================================
-// CUSTOMER INQUIRY → SECURE SERVER API
+// Show a lightweight shimmer until project photos have actually loaded.
+document.querySelectorAll(".gallery-item img, .featured-image img, .about-image img").forEach(image => {
+    const frame = image.closest(".gallery-item, .featured-image, .about-image");
+    if (!frame) return;
+
+    const markLoaded = () => frame.classList.add("image-loaded");
+    image.addEventListener("load", markLoaded, { once: true });
+    if (image.complete && image.naturalWidth > 0) markLoaded();
+});
+
+// =========================================
+// // CUSTOMER INQUIRY → SECURE SERVER API
 // =========================================
 const enquiryForm = document.querySelector("#enquiryForm");
 if (enquiryForm) {
@@ -62,11 +70,9 @@ if (enquiryForm) {
         const message = document.querySelector("#customerMessage").value.trim();
         const customColour = document.querySelector("#customColour").value.trim();
         const budget = document.querySelector("#projectBudget").value;
-        const styles = selectedValues(styleChoices, "style");
-        const colours = selectedValues(colourChoices, "colour");
+            const colours = selectedValues(colourChoices, "colour");
         const description = [
             `Project location: ${location}`,
-            `Selected design styles: ${styles.length ? styles.join(", ") : "Not specified"}`,
             `Selected colours: ${colours.length ? colours.join(", ") : "Not specified"}`,
             customColour ? `Custom colour details: ${customColour}` : "",
             budget ? `Budget: ${budget}` : "",
@@ -94,7 +100,7 @@ if (enquiryForm) {
             status.textContent = "Thank you. Your inquiry has been received.";
             status.classList.add("is-success");
             enquiryForm.reset();
-            [...styleChoices, ...colourChoices].forEach(choice => choice.setAttribute("aria-pressed", "false"));
+            colourChoices.forEach(choice => choice.setAttribute("aria-pressed", "false"));
             updateSelectionSummary();
         } catch (error) {
             status.textContent = `${error.message} Please try again later or call HP INTERIORS at 9657826473.`;
