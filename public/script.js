@@ -196,7 +196,29 @@ if (enquiryForm) {
             status.className = "inquiry-status is-success";
             enquiryForm.reset();
             [...styleChoices, ...colourChoices].forEach(choice => choice.setAttribute("aria-pressed", "false"));
-            updateSelectionSummary();
+            
+updateSelectionSummary();
+
+// One shared reveal system for all content panels and selectable style cards.
+const hpPanelCards = document.querySelectorAll(".service-card, .custom-work-card, .why-card, .process-step, .style-card");
+const hpReduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+if (hpReduceMotion || !("IntersectionObserver" in window)) {
+    hpPanelCards.forEach(card => card.classList.add("panel-card", "is-visible"));
+} else {
+    const hpPanelObserver = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add("is-visible");
+                observer.unobserve(entry.target);
+            }
+        });
+    }, { threshold: 0.12, rootMargin: "0px 0px -35px 0px" });
+    hpPanelCards.forEach(card => {
+        card.classList.add("panel-card");
+        hpPanelObserver.observe(card);
+    });
+}
+
         } catch (error) {
             status.textContent = error instanceof TypeError
                 ? "We could not reach the inquiry service. Check your internet connection and try again, or call 9657826473."
