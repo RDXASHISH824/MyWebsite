@@ -156,7 +156,7 @@ if (enquiryForm) {
             customColour ? `Custom colour details: ${customColour}` : "",
             budget ? `Budget: ${budget}` : "",
             `Project description: ${message}`
-        ].filter(Boolean).join("\\n");
+        ].filter(Boolean).join("\n");
 
         const originalLabel = submitButton.textContent;
         status.textContent = "Sending your inquiry securely…";
