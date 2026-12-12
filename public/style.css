@@ -5904,3 +5904,620 @@ section[id],main[id]{scroll-margin-top:104px}
     animation: none;
     background: #1c1c1c;
 }
+
+
+/* =========================================================
+   HP INTERIORS — FINAL MOBILE & TABLET REPAIR
+   Consolidated overrides for phones, small phones and tablets.
+   Keeps the existing black / champagne-gold brand identity.
+========================================================= */
+
+/* Prevent layout overflow caused by wide children and long labels. */
+html, body {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: clip;
+}
+body, main, section, header, footer, .site-footer,
+.about-section, .custom-work-section, .contact-details {
+  min-width: 0;
+}
+img, video, iframe, canvas, svg {
+  max-width: 100%;
+}
+button, a, input, select, textarea {
+  -webkit-tap-highlight-color: transparent;
+}
+a:focus-visible, button:focus-visible, input:focus-visible,
+select:focus-visible, textarea:focus-visible {
+  outline: 2px solid var(--hp-gold-soft, #ead28a);
+  outline-offset: 3px;
+}
+
+/* Tablet navigation: the open state must work at every width where
+   the desktop navigation is replaced by the menu button. */
+@media (max-width: 900px) {
+  header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 12px !important;
+    min-height: 68px;
+    padding: 9px clamp(14px, 3vw, 26px) !important;
+    isolation: isolate;
+  }
+  header .logo {
+    min-width: 0;
+    gap: 9px !important;
+  }
+  header .logo img {
+    width: 44px !important;
+    height: 44px !important;
+    min-width: 44px !important;
+    min-height: 44px !important;
+    max-width: 44px !important;
+    max-height: 44px !important;
+  }
+  header .logo span {
+    font-size: clamp(15px, 2.2vw, 18px) !important;
+    letter-spacing: 1.2px !important;
+    white-space: nowrap;
+  }
+  header .menu-toggle {
+    display: inline-flex !important;
+    flex: 0 0 46px;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 46px !important;
+    min-width: 46px;
+    height: 46px !important;
+    min-height: 46px;
+    margin-left: auto !important;
+    padding: 0;
+    border: 1px solid rgba(212,175,55,.75);
+    border-radius: 8px;
+    background: #141414;
+    color: var(--gold, #d4af37);
+    font-size: 25px;
+    line-height: 1;
+    cursor: pointer;
+  }
+  header .menu-toggle[aria-expanded="true"] {
+    background: rgba(212,175,55,.12);
+    border-color: var(--gold-light, #f1d36b);
+  }
+  header .luxury-nav {
+    display: none !important;
+    position: absolute !important;
+    top: 100% !important;
+    left: clamp(12px, 3vw, 24px) !important;
+    right: clamp(12px, 3vw, 24px) !important;
+    width: auto !important;
+    max-height: min(72vh, 560px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    margin: 0 !important;
+    padding: 12px !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    justify-content: flex-start !important;
+    gap: 3px !important;
+    background: rgba(15,15,15,.985) !important;
+    border: 1px solid rgba(212,175,55,.42) !important;
+    border-radius: 12px !important;
+    box-shadow: 0 18px 42px rgba(0,0,0,.55) !important;
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+  }
+  header .luxury-nav.active {
+    display: flex !important;
+  }
+  header .luxury-nav a {
+    display: flex !important;
+    align-items: center;
+    justify-content: flex-start;
+    width: 100% !important;
+    min-height: 48px;
+    padding: 12px 14px !important;
+    border-radius: 7px;
+    font-size: 15px !important;
+    line-height: 1.35;
+    text-align: left !important;
+    white-space: normal !important;
+  }
+  header .luxury-nav a:hover,
+  header .luxury-nav a:focus-visible {
+    background: rgba(212,175,55,.10);
+    letter-spacing: .3px !important;
+  }
+  header .luxury-nav a::after {
+    display: none;
+  }
+  header > .premium-button {
+    display: none !important;
+  }
+
+  .service-container,
+  .process-timeline,
+  .custom-work-grid,
+  .why-grid,
+  .contact-info {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .service-card, .custom-work-card, .why-card, .process-step {
+    min-width: 0;
+    height: auto;
+    min-height: 0;
+  }
+  .about-section {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: clamp(22px, 4vw, 42px);
+  }
+  .about-image img {
+    width: 100%;
+    height: clamp(280px, 38vw, 420px);
+    object-fit: cover;
+  }
+  .contact-details {
+    padding: 64px clamp(18px, 4vw, 40px);
+  }
+  .footer-content {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+  }
+}
+
+/* Phones */
+@media (max-width: 620px) {
+  html {
+    scroll-padding-top: 76px;
+  }
+  section[id], main[id] {
+    scroll-margin-top: 76px;
+  }
+
+  header {
+    min-height: 64px;
+    padding: 8px 14px !important;
+  }
+  header .logo img {
+    width: 40px !important;
+    height: 40px !important;
+    min-width: 40px !important;
+    min-height: 40px !important;
+    max-width: 40px !important;
+    max-height: 40px !important;
+  }
+  header .logo span {
+    font-size: 15px !important;
+    letter-spacing: .8px !important;
+  }
+  header .menu-toggle {
+    width: 44px !important;
+    min-width: 44px;
+    height: 44px !important;
+    min-height: 44px;
+    flex-basis: 44px;
+  }
+
+  .hero {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    min-height: 0 !important;
+    padding: clamp(66px, 10svh, 96px) 20px 58px !important;
+    text-align: center;
+  }
+  .hero-content {
+    width: 100% !important;
+    max-width: 560px !important;
+    margin: 0 auto !important;
+    padding: 24px 0 !important;
+    text-align: center;
+  }
+  .hero h1 {
+    font-size: clamp(32px, 8.2vw, 43px) !important;
+    line-height: 1.12 !important;
+    overflow-wrap: normal;
+  }
+  .hero-content > p:not(.eyebrow) {
+    max-width: 38rem;
+    margin: 0 auto 24px;
+    font-size: 15px !important;
+    line-height: 1.7 !important;
+  }
+  .eyebrow {
+    font-size: 10px;
+    letter-spacing: 2px;
+    line-height: 1.5;
+  }
+  .hero-buttons {
+    justify-content: center;
+    gap: 10px;
+  }
+  .hero-buttons .premium-button,
+  .premium-button,
+  .button {
+    min-height: 48px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 13px 20px;
+    text-align: center;
+  }
+
+  .section,
+  #services {
+    padding: 58px 18px !important;
+  }
+  .about-section {
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 26px;
+    padding: 58px 18px !important;
+  }
+  .about-image img {
+    height: clamp(220px, 62vw, 330px) !important;
+    border-radius: 12px;
+  }
+  .about-content {
+    padding: 0 !important;
+    text-align: left !important;
+  }
+  .about-content h2,
+  .custom-work-heading h2,
+  .process-heading h2,
+  .why-heading h2,
+  .reviews-heading h2,
+  .projects-section h2 {
+    font-size: clamp(28px, 7vw, 36px) !important;
+    line-height: 1.18;
+  }
+  .about-features {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    text-align: left;
+  }
+  .about-features > div {
+    min-width: 0;
+  }
+  .about-features p {
+    overflow-wrap: anywhere;
+  }
+
+  .service-container,
+  .process-timeline,
+  .custom-work-grid,
+  .why-grid,
+  .contact-info,
+  .projects-grid,
+  .reviews-main,
+  .gallery-grid,
+  .gallery-container {
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 16px;
+  }
+  .service-card,
+  .custom-work-card,
+  .why-card,
+  .process-step {
+    width: 100%;
+    min-width: 0;
+    min-height: 0 !important;
+    height: auto !important;
+    padding: 26px 22px;
+  }
+  .service-card h3 {
+    font-size: 23px;
+  }
+  .custom-work-section,
+  .process-section,
+  .why-us-section,
+  .premium-reviews,
+  .projects-section {
+    padding: 60px 18px !important;
+  }
+  .custom-work-heading {
+    margin-bottom: 34px;
+  }
+  .custom-work-bottom {
+    padding: 26px 16px !important;
+  }
+  .process-step {
+    gap: 14px;
+  }
+  .process-timeline::before {
+    display: none;
+  }
+
+  .gallery-heading {
+    padding: 0 18px;
+  }
+  .gallery-item {
+    width: 100%;
+    height: auto !important;
+    min-height: 0;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+  }
+  .gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .gallery-overlay {
+    padding: 16px;
+  }
+
+  .comparison-container {
+    width: 100% !important;
+    max-width: 100%;
+    height: clamp(220px, 62vw, 340px) !important;
+    margin: 28px auto;
+    border-radius: 12px;
+  }
+  .before-image img {
+    width: 100%;
+    max-width: none;
+    height: 100%;
+    object-fit: cover;
+  }
+  .comparison-slider {
+    min-height: 44px;
+  }
+
+  .gallery-viewer {
+    padding: 58px 12px 82px;
+    box-sizing: border-box;
+  }
+  .gallery-viewer img {
+    width: auto;
+    max-width: calc(100vw - 32px) !important;
+    max-height: 66dvh !important;
+    object-fit: contain;
+  }
+  .gallery-close {
+    top: max(10px, env(safe-area-inset-top));
+    right: 12px;
+    width: 44px;
+    height: 44px;
+    font-size: 26px;
+  }
+  .gallery-prev,
+  .gallery-next {
+    top: auto;
+    bottom: max(16px, env(safe-area-inset-bottom));
+    width: 44px;
+    height: 44px;
+    font-size: 21px;
+    transform: none;
+  }
+  .gallery-prev { left: 14px; }
+  .gallery-next { right: 14px; }
+  .viewer-info {
+    left: 68px;
+    right: 68px;
+    bottom: max(16px, env(safe-area-inset-bottom));
+    width: auto;
+    transform: none;
+    text-align: center;
+  }
+  .viewer-info h3 {
+    font-size: 14px;
+    line-height: 1.3;
+  }
+  .viewer-info p {
+    font-size: 12px;
+    line-height: 1.4;
+  }
+
+  #enquiry {
+    padding: 58px 14px !important;
+  }
+  #enquiry h2 {
+    font-size: clamp(28px, 7vw, 36px) !important;
+  }
+  #enquiryForm,
+  .inquiry-form {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    margin: 26px auto 0;
+    padding: 22px 16px !important;
+    box-sizing: border-box;
+    border-radius: 14px;
+  }
+  #enquiryForm .form-grid,
+  .form-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 0 !important;
+  }
+  #enquiryForm input:not([type="checkbox"]),
+  #enquiryForm select,
+  #enquiryForm textarea,
+  .inquiry-form input:not([type="checkbox"]),
+  .inquiry-form select,
+  .inquiry-form textarea,
+  .custom-colour-input {
+    width: 100%;
+    min-width: 0;
+    min-height: 48px;
+    padding: 13px 14px;
+    box-sizing: border-box;
+    font-size: 16px !important;
+    line-height: 1.4;
+  }
+  #enquiryForm textarea,
+  .inquiry-form textarea {
+    min-height: 124px;
+  }
+  #enquiryForm label,
+  .inquiry-form label {
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+  }
+  #enquiryForm .privacy-consent,
+  .privacy-consent {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    font-size: 13px;
+    line-height: 1.5;
+  }
+  #enquiryForm .privacy-consent input,
+  .privacy-consent input {
+    flex: 0 0 20px;
+    width: 20px;
+    height: 20px;
+    margin-top: 2px;
+  }
+  #enquiryForm .button,
+  .inquiry-form button[type="submit"] {
+    width: 100%;
+    min-height: 50px;
+  }
+  .selection-summary,
+  .inquiry-status {
+    overflow-wrap: anywhere;
+    line-height: 1.6;
+  }
+
+  .premium-hero {
+    min-height: 0 !important;
+    padding: 64px 18px !important;
+  }
+  .premium-hero .hero-content {
+    width: 100%;
+    max-width: 100%;
+    padding: 0 !important;
+  }
+  .premium-hero h1,
+  .premium-hero h2 {
+    font-size: clamp(29px, 7vw, 38px);
+    line-height: 1.18;
+  }
+  .contact-details {
+    padding: 58px 18px !important;
+  }
+  .contact-heading {
+    margin-bottom: 28px;
+  }
+  .contact-heading h2 {
+    font-size: clamp(28px, 7vw, 36px);
+    line-height: 1.2;
+  }
+  .contact-card {
+    padding: 24px 18px;
+  }
+  .contact-card a,
+  .footer-contact a {
+    min-height: 46px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .footer-content {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 26px !important;
+    padding: 0;
+  }
+  .site-footer {
+    padding: 48px 18px 22px;
+  }
+  .footer-brand, .footer-links, .footer-contact {
+    min-width: 0;
+    width: 100%;
+  }
+  .footer-bottom {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    text-align: left;
+  }
+  .footer-bottom p {
+    overflow-wrap: anywhere;
+  }
+
+  .floating-buttons {
+    right: 12px !important;
+    bottom: max(12px, env(safe-area-inset-bottom)) !important;
+    gap: 9px;
+  }
+  .floating-buttons a {
+    width: 46px;
+    height: 46px;
+    font-size: 20px;
+  }
+}
+
+/* Very narrow phones (320–380px). */
+@media (max-width: 380px) {
+  header {
+    padding-left: 11px !important;
+    padding-right: 11px !important;
+    gap: 8px !important;
+  }
+  header .logo {
+    gap: 7px !important;
+  }
+  header .logo img {
+    width: 37px !important;
+    height: 37px !important;
+    min-width: 37px !important;
+    min-height: 37px !important;
+    max-width: 37px !important;
+    max-height: 37px !important;
+  }
+  header .logo span {
+    font-size: 14px !important;
+    letter-spacing: .35px !important;
+  }
+  header .menu-toggle {
+    width: 42px !important;
+    min-width: 42px;
+    height: 42px !important;
+    min-height: 42px;
+    flex-basis: 42px;
+  }
+  .hero h1 {
+    font-size: 30px !important;
+  }
+  .about-features {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .section,
+  #services {
+    padding-left: 14px !important;
+    padding-right: 14px !important;
+  }
+}
+
+/* Respect safe-area insets and users who disable motion. */
+@supports (padding: max(0px)) {
+  .site-footer {
+    padding-bottom: max(22px, env(safe-area-inset-bottom));
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .gallery-viewer,
+  .gallery-viewer *,
+  .service-card,
+  .custom-work-card,
+  .why-card,
+  .process-step,
+  .contact-card,
+  .premium-button,
+  .button {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
