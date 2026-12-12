@@ -20,7 +20,7 @@ export async function onRequestPost({ request, env }) {
   const url = env.HP_SUPABASE_URL;
   const anon = env.HP_SUPABASE_ANON_KEY;
   const service = env.SUPABASE_SERVICE_ROLE_KEY;
-  if (!url || !anon || !service) return json({ error: 'Inquiry service is not configured' }, 503);
+  if (!url || !anon || !service) return json({ code: 'INQUIRY_CONFIG_MISSING', error: 'Inquiry service is not configured' }, 503);
 
   let userId = null;
   const authorization = request.headers.get('authorization') || '';
@@ -40,7 +40,7 @@ export async function onRequestPost({ request, env }) {
     rate = await admin.rpc('hp_rate_limit', { p_key: `inquiry:${userId || ip}`, p_limit: 5, p_window_seconds: 600 });
   } catch (error) {
     console.error('Inquiry rate-limit request failed', { name: error?.name || 'Error' });
-    return json({ error: 'The enquiry service is temporarily unavailable. Please try again shortly or contact HP INTERIORS directly.' }, 503);
+    return json({ code: 'RATE_LIMIT_RPC_UNAVAILABLE', error: 'The enquiry service is temporarily unavailable. Please try again shortly or contact HP INTERIORS directly.' }, 503);
   }
   if (rate.error) {
     console.error('Inquiry rate-limit check failed', { code: rate.error.code || 'database_error' });
