@@ -1,25 +1,13 @@
 const fs = require("node:fs");
 const path = require("node:path");
-const os = require("node:os");
-const { spawnSync } = require("node:child_process");
 const sharp = require("sharp");
 
 async function main() {
-  const archive = path.resolve("optimized_images.zip");
-  const outputDir = path.resolve("public/optimized_images/responsive");
-  const tempDir = fs.mkdtempSync(path.join(os.tmpdir(), "hp-interiors-images-"));
-  if (!fs.existsSync(archive)) throw new Error("optimized_images.zip is missing from the repository.");
-  const unzip = spawnSync("unzip", ["-q", archive, "-d", tempDir], { stdio: "inherit" });
-  if (unzip.status !== 0) throw new Error("Could not extract optimized_images.zip.");
+  const sourceDir = path.resolve("public/optimized_images");
+  const outputDir = path.join(sourceDir, "responsive");
+  if (!fs.existsSync(sourceDir)) throw new Error("public/optimized_images is missing.");
 
-  function walk(dir) {
-    return fs.readdirSync(dir, { withFileTypes: true }).flatMap(entry => {
-      const full = path.join(dir, entry.name);
-      return entry.isDirectory() ? walk(full) : [full];
-    });
-  }
-  const candidates = walk(tempDir).filter(file => /\.(webp|jpe?g|png)$/i.test(file));
-  const targets = fs.readdirSync("public/optimized_images")
+  const targets = fs.readdirSync(sourceDir)
     .filter(name => /\.(webp|jpe?g|png)$/i.test(name) && !/^logo/i.test(name));
   fs.mkdirSync(outputDir, { recursive: true });
   const widths = [320, 480, 768, 1200];
@@ -28,11 +16,7 @@ async function main() {
   let totalAfter = 0;
 
   for (const name of targets) {
-    const source = candidates.find(file => path.basename(file).toLowerCase() === name.toLowerCase());
-    if (!source) {
-      console.warn("Archive does not contain " + name + "; leaving original untouched.");
-      continue;
-    }
+    const source = path.join(sourceDir, name);
     const metadata = await sharp(source, { failOn: "none" }).metadata();
     if (!metadata.width || !metadata.height) continue;
     totalBefore += fs.statSync(source).size;
@@ -48,7 +32,7 @@ async function main() {
       created++;
     }
   }
-  if (!created) throw new Error("No responsive image variants were generated. Check the archive contents.");
+  if (!created) throw new Error("No responsive image variants were generated.");
   console.log(JSON.stringify({ createdVariants: created, sourceBytes: totalBefore, variantBytes: totalAfter, outputDir }, null, 2));
 }
 main().catch(error => { console.error(error); process.exitCode = 1; });
