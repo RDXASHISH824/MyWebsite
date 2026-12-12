@@ -35,8 +35,17 @@ export async function onRequestPost({ request, env }) {
 
   const admin = createClient(url, service, clientOptions);
   const ip = request.headers.get('cf-connecting-ip') || 'unknown';
-  const rate = await admin.rpc('hp_rate_limit', { p_key: `inquiry:${userId || ip}`, p_limit: 5, p_window_seconds: 600 });
-  if (rate.error) return json({ error: 'Service temporarily unavailable. Please try again later.' }, 503);
+  let rate;
+  try {
+    rate = await admin.rpc('hp_rate_limit', { p_key: `inquiry:${userId || ip}`, p_limit: 5, p_window_seconds: 600 });
+  } catch (error) {
+    console.error('Inquiry rate-limit request failed', { name: error?.name || 'Error' });
+    return json({ error: 'The enquiry service is temporarily unavailable. Please try again shortly or contact HP INTERIORS directly.' }, 503);
+  }
+  if (rate.error) {
+    console.error('Inquiry rate-limit check failed', { code: rate.error.code || 'database_error' });
+    return json({ error: 'The enquiry service is temporarily unavailable. Please try again shortly or contact HP INTERIORS directly.' }, 503);
+  }
   let rateData = rate.data;
   if (typeof rateData === 'string') {
     try {
@@ -70,10 +79,17 @@ export async function onRequestPost({ request, env }) {
     privacy_accepted_at: new Date().toISOString(),
     client_submission_id: String(body.client_submission_id || '').slice(0, 120) || null,
   };
-  const { data, error } = await admin.from('inquiries').insert(record).select('id').single();
-  if (error) {
-    console.error('Inquiry persistence failed', { code: error.code || 'database_error' });
-    return json({ error: 'Submission failed' }, 500);
+  let saved;
+  try {
+    saved = await admin.from('inquiries').insert(record).select('id').single();
+  } catch (error) {
+    console.error('Inquiry persistence request failed', { name: error?.name || 'Error' });
+    return json({ error: 'We could not save your enquiry right now. Please try again or contact HP INTERIORS directly.' }, 500);
   }
-  return json({ ok: true, id: data.id }, 200);
+  if (saved.error) {
+    console.error('Inquiry persistence failed', { code: saved.error.code || 'database_error' });
+    if (saved.error.code === '23505') return json({ error: 'This enquiry has already been received. If you need help, contact HP INTERIORS directly.' }, 409);
+    return json({ error: 'We could not save your enquiry right now. Please try again or contact HP INTERIORS directly.' }, 500);
+  }
+  return json({ ok: true, id: saved.data.id }, 200);
 }
