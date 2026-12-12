@@ -5652,3 +5652,36 @@ header .logo span {
 /* Keep hover lift independent from the reveal animation transform. */
 .service-card:hover { translate: 0 -7px; transform: none; }
 .process-step:hover { translate: 0 -6px; transform: none; }
+
+/* HP INTERIORS — unified premium panel system */
+.service-container,.custom-work-grid,.why-grid,.process-timeline,.style-grid{align-items:stretch;grid-auto-rows:1fr}
+.service-card,.custom-work-card,.why-card,.process-step,.style-card{
+ box-sizing:border-box;min-height:300px;height:100%;border:1px solid rgba(212,175,55,.24);border-radius:18px;
+ background:radial-gradient(circle at 50% 0%,rgba(212,175,55,.055),transparent 58%),linear-gradient(145deg,rgba(255,255,255,.045),rgba(255,255,255,.012)),#141414;
+ box-shadow:inset 0 1px 0 rgba(255,255,255,.035),0 12px 30px rgba(0,0,0,.18);
+ transition:translate .4s cubic-bezier(.22,1,.36,1),border-color .35s ease,box-shadow .35s ease
+}
+.service-card,.custom-work-card,.why-card,.process-step{display:flex;flex-direction:column}
+.service-card:hover,.custom-work-card:hover,.why-card:hover,.process-step:hover,.style-card:hover{
+ translate:0 -6px;border-color:rgba(234,210,138,.78);box-shadow:0 18px 40px rgba(0,0,0,.3),0 8px 25px rgba(212,175,55,.08)
+}
+.style-card{position:relative;min-height:300px;overflow:hidden;background-color:#141414;text-align:left}
+.style-card img{filter:saturate(.82) brightness(.78);transition:transform .65s cubic-bezier(.22,1,.36,1),filter .45s ease}
+.style-card:after{background:linear-gradient(180deg,rgba(12,12,12,.04) 8%,rgba(12,12,12,.28) 42%,rgba(8,8,8,.94) 100%)}
+.style-card:hover img{transform:scale(1.055);filter:saturate(.95) brightness(.9)}
+.style-card>span{bottom:55px;left:20px;right:18px;font-family:var(--hp-serif);font-size:21px;line-height:1.15}
+.style-card>small{position:absolute;z-index:2;left:20px;right:18px;bottom:17px;color:rgba(245,241,231,.78);font-size:11px;line-height:1.45}
+.style-card--text{display:flex;align-items:flex-end;padding:24px;text-align:left;background:radial-gradient(circle at 90% 10%,rgba(212,175,55,.13),transparent 42%),linear-gradient(145deg,rgba(255,255,255,.05),rgba(255,255,255,.01)),#141414}
+.style-card--text:after{background:linear-gradient(135deg,transparent 35%,rgba(0,0,0,.22))}
+.style-card-copy{position:relative;z-index:2;display:flex;flex-direction:column;align-items:flex-start;gap:13px}
+.style-card--text .style-card-copy small{position:static;color:var(--hp-gold-soft);font-size:10px;font-style:normal;font-weight:700;letter-spacing:.2em}
+.style-card--text .style-card-copy strong{color:#f3eee3;font-family:var(--hp-serif);font-size:clamp(22px,2vw,28px);font-weight:600;line-height:1.12}
+.style-card--text .style-card-copy em{color:#c9c4ba;font-size:13px;font-style:normal;line-height:1.7}
+@media(prefers-reduced-motion:no-preference){.panel-card{opacity:0;transform:translateY(24px);animation:none!important}.panel-card.is-visible{opacity:1;transform:none;animation:hpPanelReveal .72s cubic-bezier(.22,1,.36,1) both!important}}
+@keyframes hpPanelReveal{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:900px){.service-card,.custom-work-card,.why-card,.process-step,.style-card{min-height:280px}}
+@media(max-width:620px){.service-card,.custom-work-card,.why-card,.process-step,.style-card{min-height:250px}.style-card--text{padding:22px}}
+@media(prefers-reduced-motion:reduce){.panel-card,.panel-card.is-visible{opacity:1!important;transform:none!important;animation:none!important;transition:none!important}}
+
+/* Keep the text-only style cards' copy in normal card flow. */
+.style-card--text > .style-card-copy { position: relative; inset: auto; display: flex; flex-direction: column; align-items: flex-start; gap: 13px; }
