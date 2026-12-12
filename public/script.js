@@ -257,7 +257,7 @@ if (enquiryForm) {
                 status.textContent = error.message;
                 status.className = "inquiry-status is-error";
             }
-        }        } finally {
+        } finally {
             submitButton.disabled = false;
             submitButton.textContent = originalLabel;
             enquiryForm.removeAttribute("aria-busy");
