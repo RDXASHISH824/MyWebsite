@@ -6521,3 +6521,19 @@ select:focus-visible, textarea:focus-visible {
     scroll-behavior: auto !important;
   }
 }
+
+
+/* Responsive hero background: serve a smaller image to phones and tablets. */
+@media (max-width: 800px) {
+    .hero {
+        background-image:
+            linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.75)),
+            url("optimized_images/responsive/interior-bg-768.webp");
+    }
+
+    .hero-bg-parallax {
+        background-image:
+            linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.75)),
+            url("optimized_images/responsive/interior-bg-768.webp");
+    }
+}
