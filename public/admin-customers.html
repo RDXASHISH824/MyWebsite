@@ -1,0 +1,39 @@
+﻿<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Admin customer management page for HP INTERIORS."><meta name="robots" content="noindex, nofollow, noarchive"><title>Admin Customers | HP INTERIORS</title><link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png"><link rel="stylesheet" href="style.css"></head>
+<body class="admin-body">
+<a href="#adminMain" class="skip-link">Skip to content</a>
+<header class="admin-header"><a href="index.html#home" class="logo"><img src="optimized_images/logo-icon.webp" alt="HP INTERIORS" loading="eager"><span>HP INTERIORS</span></a>
+<nav class="admin-nav"><a href="admin.html">Dashboard</a><a href="admin-customers.html" aria-current="page">Customers</a><a href="admin-inquiries.html">Inquiries</a><a href="admin-quotes.html">Quotes</a><a href="admin-activity.html">Activity</a><a href="#" id="logout">Logout</a></nav></header>
+<main id="adminMain" class="admin-main"><div id="msg" class="acct-msg" hidden></div><h1>Customer <span style="color:var(--gold)">Management</span></h1>
+<div class="admin-filters"><input id="q" type="search" placeholder="Search name or phone" aria-label="Search customers by name or phone"><button class="button" id="search" type="button">Search</button></div>
+<div id="detail" class="acct-card" hidden></div>
+<section class="acct-card" style="margin-top:14px"><div id="list"></div></section>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="js/supabase-config.js"></script><script src="js/supabase-client.js"></script><script src="js/admin-auth.js"></script><script src="js/admin.js"></script>
+<script>(async()=>{
+const msg=document.getElementById('msg'),A=HP_ADMIN,esc=HP_ACCOUNT.esc; const admin=await A.requireAdminPage(msg); if(!admin) return;
+document.getElementById('logout').onclick=async e=>{e.preventDefault(); await HP_SUPABASE.getClient().auth.signOut(); location.href='admin-login.html';};
+async function load(){
+  const d=await A.api('customers',{query:{q:q.value}}); const rows=d.customers||[];
+  document.getElementById('list').innerHTML=rows.length?`<table class="acct-table"><thead><tr><th>Created</th><th>Name</th><th>Phone</th><th>Preferred</th><th></th></tr></thead><tbody>${rows.map(r=>`<tr><td>${A.fmtDate(r.created_at)}</td><td>${esc(r.full_name||'-')}</td><td>${esc(r.phone||'-')}</td><td>${esc(r.preferred_contact||'-')}</td><td><button class="button" data-open="${esc(r.id)}">Open</button></td></tr>`).join('')}</tbody></table>`:'<p class="acct-note">No customers found. Data shown only from database records; passwords/tokens never displayed.</p>';
+  document.querySelectorAll('[data-open]').forEach(b=>b.onclick=()=>openCust(b.dataset.open));
+}
+async function openCust(id){
+  const d=await A.api('customer',{query:{id}}); const c=d.customer||{};
+  document.getElementById('detail').hidden=false;
+  document.getElementById('detail').innerHTML=`<h2>Customer Record</h2>
+  <div class="admin-detail-grid"><div><strong>Name</strong><p>${esc(c.full_name||'-')}</p></div><div><strong>Phone</strong><p>${esc(c.phone||'-')}</p></div><div><strong>Preferred contact</strong><p>${esc(c.preferred_contact||'-')}</p></div><div><strong>ID</strong><p class="acct-note">${esc(c.id||id)}</p></div></div>
+  <h3>Enquiry History</h3>${(d.inquiries||[]).length?`<table class="acct-table"><thead><tr><th>Date</th><th>Category</th><th>Status</th><th></th></tr></thead><tbody>${d.inquiries.map(i=>`<tr><td>${A.fmtDate(i.created_at)}</td><td>${esc(i.product_category||'-')}</td><td>${esc(i.status)}</td><td><a class="button" href="admin-inquiries.html?id=${encodeURIComponent(i.id)}">Open</a></td></tr>`).join('')}</tbody></table>`:'<p class="acct-note">No enquiries.</p>'}
+  <h3>Saved Furniture Designs</h3>${(d.saved_designs||[]).length?`<table class="acct-table"><thead><tr><th>Updated</th><th>Name</th><th>Product</th><th>Model</th></tr></thead><tbody>${d.saved_designs.map(s=>`<tr><td>${A.fmtDate(s.updated_at)}</td><td>${esc(s.design_name)}</td><td>${esc(s.product_name||'-')}</td><td>${esc(s.furniture_model_id)}</td></tr>`).join('')}</tbody></table>`:'<p class="acct-note">No saved designs.</p>'}`;
+}
+document.getElementById('search').onclick=load; await load();
+})();</script><footer class="site-footer">
+  <div class="footer-content">
+    <div class="footer-brand"><h2>HP <span>INTERIORS</span></h2></div>
+    <div class="footer-contact"><p>📞 9657826473</p><a href="https://wa.me/919657826473" target="_blank" rel="noopener">WhatsApp Us</a></div>
+  </div>
+  <div class="footer-bottom"><p>© 2026 HP INTERIORS. All Rights Reserved.</p></div>
+</footer>
+</body></html>

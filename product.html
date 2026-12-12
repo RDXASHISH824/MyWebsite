@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="View furniture product details from HP INTERIORS. Custom options available. Enquire on WhatsApp.">
+  <meta name="robots" content="index, follow">
+    <title>Product Details | HP INTERIORS</title>
+    <link rel="canonical" href="https://hpinteriors.com/product.html">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Product Details | HP INTERIORS">
+    <meta property="og:description" content="View furniture product details from HP INTERIORS. Custom options available. Enquire on WhatsApp.">
+    <meta property="og:url" content="https://hpinteriors.com/product.html">
+    <meta property="og:image" content="https://hpinteriors.com/optimized_images/logo-icon.webp">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Product Details | HP INTERIORS">
+    <meta name="twitter:description" content="View furniture product details from HP INTERIORS. Custom options available. Enquire on WhatsApp.">
+    <meta name="twitter:image" content="https://hpinteriors.com/optimized_images/logo-icon.webp">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a href="#productMain" class="skip-link">Skip to content</a>
+  <header>
+    <a href="index.html#home" class="logo">
+      <img src="optimized_images/logo-icon.webp" alt="HP INTERIORS — premium architectural monogram logo" loading="eager">
+      <span>HP INTERIORS</span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false">☰</button>
+    <nav class="luxury-nav" id="mainNav" aria-label="Main navigation">
+      <a href="index.html#home">Home</a>
+      <a href="index.html#about">About</a>
+      <a href="index.html#services">Services</a>
+      <div class="nav-dropdown">
+        <a href="furniture.html" class="nav-dropdown-toggle" aria-haspopup="true" aria-expanded="false">Furniture</a>
+        <div class="nav-dropdown-menu" id="furnitureMenu" aria-label="Furniture categories"></div>
+      </div>
+      <a href="index.html#custom-work">Custom Carpentry</a>
+      <a href="index.html#process">Our Process</a>
+      <a href="index.html#gallery">Gallery</a>
+      <a href="index.html#contact">Contact</a>
+        <div class="nav-dropdown nav-account">
+          <a href="account.html" class="nav-dropdown-toggle" aria-haspopup="true" aria-expanded="false" data-auth-label>Sign In</a>
+          <div class="nav-dropdown-menu" aria-label="Account">
+            <a href="account.html" data-auth="out">Sign In / Create Account</a>
+            <a href="profile.html" data-auth="in" hidden>My Profile</a>
+            <a href="wishlist.html" data-auth="in" hidden>My Wishlist</a>
+            <a href="saved-designs.html" data-auth="in" hidden>Saved Designs</a>
+            <a href="quote.html">Request a Quote</a>
+          </div>
+        </div>
+    </nav>
+    <a href="index.html#enquiry" class="premium-button">Get Quote</a>
+  </header>
+
+  <main id="productMain" class="product-page">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="index.html">Home</a> / <a href="furniture.html">Furniture</a> / <span id="breadcrumbName">Product</span>
+    </nav>
+    <section class="product-detail" id="productDetail">
+      <h1>Loading product details…</h1>
+    </section>
+    <section class="section related-products" id="relatedSection" hidden>
+      <p class="eyebrow">YOU MAY ALSO LIKE</p>
+      <h2>Related <span>Furniture</span></h2>
+      <div class="product-grid" id="relatedGrid"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-content">
+      <div class="footer-brand">
+        <h2>HP <span>INTERIORS</span></h2>
+        <p>Premium carpentry and interior solutions for homes, offices and commercial spaces.</p>
+      </div>
+      <div class="footer-links">
+        <h3>Furniture</h3>
+        <a href="furniture.html">Catalogue</a>
+        <a href="index.html#contact">Contact</a>
+      </div>
+      <div class="footer-contact">
+        <h3>Contact</h3>
+        <p>📞 9657826473</p>
+        <a href="tel:9657826473">Call Us</a>
+        <a href="https://wa.me/919657826473" target="_blank" rel="noopener">WhatsApp Us</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 HP INTERIORS. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script src="furniture-data.js"></script>
+  <script src="visualizer-data.js"></script>
+  <script src="product.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/supabase-config.js"></script>
+  <script src="js/supabase-client.js"></script>
+  <script src="js/account.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

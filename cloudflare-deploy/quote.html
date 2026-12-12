@@ -1,0 +1,68 @@
+﻿<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="Request a furniture or interior design quote from HP INTERIORS."><meta name="robots" content="index, follow">
+<title>Request a Quote | HP INTERIORS</title><link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png"><link rel="stylesheet" href="style.css"></head>
+<body>
+<a href="#quoteMain" class="skip-link">Skip to content</a>
+<header><a href="index.html#home" class="logo"><img src="optimized_images/logo-icon.webp" alt="HP INTERIORS logo"><span>HP INTERIORS</span></a>
+<button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false">☰</button>
+<nav class="luxury-nav" id="mainNav"><a href="index.html#home">Home</a><a href="furniture.html">Furniture</a><a href="index.html#contact">Contact</a>
+</nav><a href="index.html#enquiry" class="premium-button">Get Quote</a></header>
+<main id="quoteMain" class="enquiry-page section"><p class="eyebrow">CUSTOMER ENQUIRY</p><h1>Request a <span>Quote</span></h1>
+<p class="section-intro">Existing furniture, custom furniture, wardrobes, modular kitchens, or interior projects. Send your requirements and HP INTERIORS will respond using your preferred contact method.</p>
+<div id="msg" class="acct-msg" hidden></div>
+<form id="quoteForm" class="enquiry-form" novalidate>
+  <div class="form-group">
+    <label for="qName">Customer name <span class="required">*</span></label>
+    <input id="qName" name="customer_name" type="text" required maxlength="120" autocomplete="name" placeholder="John Doe">
+  </div>
+  <div class="form-group">
+    <label for="qContact">Email or WhatsApp contact <span class="required">*</span></label>
+    <input id="qContact" name="contact" type="tel" required maxlength="160" autocomplete="email" placeholder="john@example.com or +91 96578 26473">
+  </div>
+  <div class="form-group">
+    <label for="qPref">Preferred contact method <span class="required">*</span></label>
+    <select id="qPref" name="preferred_contact" required><option value="">Select contact method</option><option value="whatsapp">WhatsApp</option><option value="email">Email</option><option value="phone">Phone call</option></select>
+  </div>
+  <div class="form-group">
+    <label for="qCat">Product or category</label>
+    <select id="qCat" name="product_category"><option value="">Select category (optional)</option><option>Existing furniture product</option><option>Custom furniture</option><option>Wardrobe</option><option>Modular kitchen</option><option>Interior project</option><option>Other</option></select>
+  </div>
+  <div class="form-group">
+    <label for="qProduct">Product reference</label>
+    <input id="qProduct" name="product_ref" type="text" maxlength="200" placeholder="e.g. Luxury Modular Sofa or product name">
+  </div>
+  <div class="form-group full-width">
+    <label for="qDesc">Description and requirements <span class="required">*</span></label>
+    <textarea id="qDesc" name="description" required minlength="10" maxlength="4000" rows="5" placeholder="Describe your space, measurements if known, style, materials, timeline, and materials and timeline."></textarea>
+  </div>
+  <div class="form-group">
+    <label class="privacy-check"><input id="qPrivacy" type="checkbox" required> <span>I acknowledge the privacy notice: HP INTERIORS will use this information only to respond to my enquiry. I will not submit payment-card details or identity documents. <span class="required">*</span></span></label>
+  </div>
+  <input type="hidden" id="qSubmissionId" name="client_submission_id">
+  <button class="premium-button submit-btn" id="qSubmit" type="submit">Submit Quote Request</button>
+</form>
+<div id="qSuccess" class="success-card" hidden><div class="success-icon">✓</div><h2>Request Submitted</h2><p id="qRef"></p><div class="product-actions"><a id="qWa" class="button whatsapp-button" href="#" target="_blank" rel="noopener">Continue on WhatsApp</a><a class="button" href="furniture.html">Browse Furniture</a></div></div>
+</main>
+<footer class="site-footer">
+  <div class="footer-content">
+    <div class="footer-brand"><h2>HP <span>INTERIORS</span></h2></div>
+    <div class="footer-contact"><p>📞 9657826473</p><a href="https://wa.me/919657826473" target="_blank" rel="noopener">WhatsApp Us</a></div>
+  </div>
+  <div class="footer-bottom"><p>© 2026 HP INTERIORS. All Rights Reserved.</p></div>
+</footer>
+<script src="script.js"></script>
+<script>(()=>{
+const m=document.getElementById('msg'),f=document.getElementById('quoteForm'),p=new URLSearchParams(location.search),prod=document.getElementById('qProduct');
+if(p.get('product'))prod.value=p.get('product');
+const uid=()=>crypto.randomUUID?crypto.randomUUID():('id-'+Date.now()+'-'+Math.random().toString(16).slice(2));
+qSubmissionId.value=uid();let busy=false;
+f.onsubmit=async e=>{e.preventDefault();if(busy)return;m.textContent='';m.hidden=true;if(!f.checkValidity()){m.className='acct-msg error';m.textContent='Please complete required fields and accept the privacy notice.';m.hidden=false;f.reportValidity();return;}
+busy=true;qSubmit.disabled=true;qSubmit.textContent='Submitting…';
+const payload={client_submission_id:qSubmissionId.value,customer_name:qName.value.trim(),contact:qContact.value.trim(),preferred_contact:qPref.value,product_category:qCat.value||null,description:(prod.value?('Reference: '+prod.value+'\n\n'):'')+qDesc.value.trim(),privacy_accepted:qPrivacy.checked,source:'quote-form'};
+try{const resp=await fetch('/api/inquiries',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(payload)});const data=await resp.json().catch(()=>({}));
+if(resp.ok&&data.ok){f.hidden=true;qSuccess.hidden=false;qRef.textContent='Reference: '+data.id+'. We will respond using your preferred contact method.';qWa.href='https://wa.me/919657826473?text='+encodeURIComponent('Hello HP INTERIORS, I submitted a quote request (ref '+data.id+').');qSubmissionId.value=uid();return;}
+m.className='acct-msg error';m.textContent=data.error||'Online submission is temporarily unavailable. Please try again or contact HP INTERIORS via WhatsApp.';m.hidden=false;
+}catch(_){m.className='acct-msg warn';m.textContent='Online submission is temporarily unavailable. Please contact HP INTERIORS via WhatsApp.';m.hidden=false;}
+finally{busy=false;qSubmit.disabled=false;qSubmit.textContent='Submit Quote Request';}};
+})();</script></body></html>

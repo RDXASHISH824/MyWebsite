@@ -1,0 +1,702 @@
+[
+  {
+    "page": "index.html",
+    "url": "http://localhost:8000/",
+    "loadStatus": "error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8000/\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8000/\", waiting until \"load\"\u001b[22m\n",
+    "consoleErrors": [],
+    "networkFailures": [
+      {
+        "url": "http://localhost:8000/",
+        "error": "net::ERR_CONNECTION_REFUSED"
+      },
+      {
+        "url": "http://localhost:8000/",
+        "error": "net::ERR_CONNECTION_REFUSED"
+      }
+    ],
+    "screenshot": "C:\\Users\\Asus\\OneDrive\\Desktop\\MyWebsite\\qa\\screenshots\\home.png"
+  },
+  {
+    "page": "furniture.html",
+    "url": "http://localhost:8000/furniture.html",
+    "loadStatus": "error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8000/furniture.html\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8000/furniture.html\", waiting until \"load\"\u001b[22m\n",
+    "consoleErrors": [],
+    "networkFailures": [
+      {
+        "url": "http://localhost:8000/furniture.html",
+        "error": "net::ERR_CONNECTION_REFUSED"
+      },
+      {
+        "url": "http://localhost:8000/furniture.html",
+        "error": "net::ERR_CONNECTION_REFUSED"
+      }
+    ],
+    "screenshot": "C:\\Users\\Asus\\OneDrive\\Desktop\\MyWebsite\\qa\\screenshots\\furniture_html.png"
+  },
+  {
+    "page": "product.html",
+    "url": "http://localhost:8000/product.html",
+    "loadStatus": "error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8000/product.html\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8000/product.html\", waiting until \"load\"\u001b[22m\n",
+    "consoleErrors": [],
+    "networkFailures": [
+      {
+        "url": "http://localhost:8000/product.html",
+        "error": "net::ERR_CONNECTION_REFUSED"
+      },
+      {
+        "url": "http://localhost:8000/product.html",
+        "error": "net::ERR_ABORTED"
+      }
+    ],
+    "screenshot": "C:\\Users\\Asus\\OneDrive\\Desktop\\MyWebsite\\qa\\screenshots\\product_html.png"
+  },
+  {
+    "page": "visualizer.html",
+    "url": "http://localhost:8000/visualizer.html",
+    "loadStatus": "error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8000/visualizer.html\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8000/visualizer.html\", waiting until \"load\"\u001b[22m\n",
+    "consoleErrors": [],
+    "networkFailures": [
+      {
+        "url": "http://localhost:8000/visualizer.html",
+        "error": "net::ERR_CONNECTION_REFUSED"
+      },
+      {
+        "url": "http://localhost:8000/visualizer.html",
+        "error": "net::ERR_CONNECTION_REFUSED"
+      }
+    ],
+    "screenshot": "C:\\Users\\Asus\\OneDrive\\Desktop\\MyWebsite\\qa\\screenshots\\visualizer_html.png"
+  },
+  {
+    "page": "account.html",
+    "url": "http://localhost:8000/account.html",
+    "loadStatus": "error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8000/account.html\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8000/account.html\", waiting until \"load\"\u001b[22m\n",
+    "consoleErrors": [],
+    "networkFailures": [
+      {
+        "url": "http://localhost:8000/account.html",
+        "error": "net::ERR_CONNECTION_REFUSED"
+      }
+    ],
+    "screenshot": "C:\\Users\\Asus\\OneDrive\\Desktop\\MyWebsite\\qa\\screenshots\\account_html.png"
+  },
+  {
+    "page": "profile.html",
+    "url": "http://localhost:8000/profile.html",
+    "loadStatus": "error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8000/profile.html\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8000/profile.html\", waiting until \"load\"\u001b[22m\n",
+    "consoleErrors": [],
+    "networkFailures": [
+      {
+        "url": "http://localhost:8000/profile.html",
+        "error": "net::ERR_CONNECTION_REFUSED"
+      },
+      {
+        "url": "http://localhost:8000/profile.html",
+        "error": "net::ERR_CONNECTION_REFUSED"
+      }
+    ],
+    "screenshot": "C:\\Users\\Asus\\OneDrive\\Desktop\\MyWebsite\\qa\\screenshots\\profile_html.png"
+  },
+  {
+    "page": "wishlist.html",
+    "url": "http://localhost:8000/wishlist.html",
+    "loadStatus": "error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8000/wishlist.html\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8000/wishlist.html\", waiting until \"load\"\u001b[22m\n",
+    "consoleErrors": [],
+    "networkFailures": [
+      {
+        "url": "http://localhost:8000/wishlist.html",
+        "error": "net::ERR_CONNECTION_REFUSED"
+      }
+    ],
+    "screenshot": "C:\\Users\\Asus\\OneDrive\\Desktop\\MyWebsite\\qa\\screenshots\\wishlist_html.png"
+  },
+  {
+    "page": "saved-designs.html",
+    "url": "http://localhost:8000/saved-designs.html",
+    "loadStatus": "error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8000/saved-designs.html\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8000/saved-designs.html\", waiting until \"load\"\u001b[22m\n",
+    "consoleErrors": [],
+    "networkFailures": [
+      {
+        "url": "http://localhost:8000/saved-designs.html",
+        "error": "net::ERR_CONNECTION_REFUSED"
+      }
+    ],
+    "screenshot": "C:\\Users\\Asus\\OneDrive\\Desktop\\MyWebsite\\qa\\screenshots\\saved-designs_html.png"
+  },
+  {
+    "page": "quote.html",
+    "url": "http://localhost:8000/quote.html",
+    "loadStatus": "error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8000/quote.html\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8000/quote.html\", waiting until \"load\"\u001b[22m\n",
+    "consoleErrors": [],
+    "networkFailures": [
+      {
+        "url": "http://localhost:8000/quote.html",
+        "error": "net::ERR_CONNECTION_REFUSED"
+      },
+      {
+        "url": "http://localhost:8000/quote.html",
+        "error": "net::ERR_CONNECTION_REFUSED"
+      }
+    ],
+    "screenshot": "C:\\Users\\Asus\\OneDrive\\Desktop\\MyWebsite\\qa\\screenshots\\quote_html.png"
+  },
+  {
+    "page": "reset-password.html",
+    "url": "http://localhost:8000/reset-password.html",
+    "loadStatus": "error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8000/reset-password.html\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8000/reset-password.html\", waiting until \"load\"\u001b[22m\n",
+    "consoleErrors": [],
+    "networkFailures": [
+      {
+        "url": "http://localhost:8000/reset-password.html",
+        "error": "net::ERR_CONNECTION_REFUSED"
+      },
+      {
+        "url": "http://localhost:8000/reset-password.html",
+        "error": "net::ERR_CONNECTION_REFUSED"
+      }
+    ],
+    "screenshot": "C:\\Users\\Asus\\OneDrive\\Desktop\\MyWebsite\\qa\\screenshots\\reset-password_html.png"
+  },
+  {
+    "page": "admin.html",
+    "url": "http://localhost:8000/admin.html",
+    "loadStatus": "error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8000/admin.html\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8000/admin.html\", waiting until \"load\"\u001b[22m\n",
+    "consoleErrors": [],
+    "networkFailures": [
+      {
+        "url": "http://localhost:8000/admin.html",
+        "error": "net::ERR_CONNECTION_REFUSED"
+      }
+    ],
+    "screenshot": "C:\\Users\\Asus\\OneDrive\\Desktop\\MyWebsite\\qa\\screenshots\\admin_html.png"
+  },
+  {
+    "page": "admin-login.html",
+    "url": "http://localhost:8000/admin-login.html",
+    "loadStatus": "error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8000/admin-login.html\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8000/admin-login.html\", waiting until \"load\"\u001b[22m\n",
+    "consoleErrors": [],
+    "networkFailures": [
+      {
+        "url": "http://localhost:8000/admin-login.html",
+        "error": "net::ERR_CONNECTION_REFUSED"
+      }
+    ],
+    "screenshot": "C:\\Users\\Asus\\OneDrive\\Desktop\\MyWebsite\\qa\\screenshots\\admin-login_html.png"
+  },
+  {
+    "page": "admin-customers.html",
+    "url": "http://localhost:8000/admin-customers.html",
+    "loadStatus": "error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8000/admin-customers.html\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8000/admin-customers.html\", waiting until \"load\"\u001b[22m\n",
+    "consoleErrors": [],
+    "networkFailures": [
+      {
+        "url": "http://localhost:8000/admin-customers.html",
+        "error": "net::ERR_CONNECTION_REFUSED"
+      }
+    ],
+    "screenshot": "C:\\Users\\Asus\\OneDrive\\Desktop\\MyWebsite\\qa\\screenshots\\admin-customers_html.png"
+  },
+  {
+    "page": "admin-inquiries.html",
+    "url": "http://localhost:8000/admin-inquiries.html",
+    "loadStatus": "error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8000/admin-inquiries.html\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8000/admin-inquiries.html\", waiting until \"load\"\u001b[22m\n",
+    "consoleErrors": [],
+    "networkFailures": [
+      {
+        "url": "http://localhost:8000/admin-inquiries.html",
+        "error": "net::ERR_CONNECTION_REFUSED"
+      }
+    ],
+    "screenshot": "C:\\Users\\Asus\\OneDrive\\Desktop\\MyWebsite\\qa\\screenshots\\admin-inquiries_html.png"
+  },
+  {
+    "page": "admin-quotes.html",
+    "url": "http://localhost:8000/admin-quotes.html",
+    "loadStatus": "error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8000/admin-quotes.html\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8000/admin-quotes.html\", waiting until \"load\"\u001b[22m\n",
+    "consoleErrors": [],
+    "networkFailures": [
+      {
+        "url": "http://localhost:8000/admin-quotes.html",
+        "error": "net::ERR_CONNECTION_REFUSED"
+      },
+      {
+        "url": "http://localhost:8000/admin-quotes.html",
+        "error": "net::ERR_CONNECTION_REFUSED"
+      }
+    ],
+    "screenshot": "C:\\Users\\Asus\\OneDrive\\Desktop\\MyWebsite\\qa\\screenshots\\admin-quotes_html.png"
+  },
+  {
+    "page": "admin-activity.html",
+    "url": "http://localhost:8000/admin-activity.html",
+    "loadStatus": "error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8000/admin-activity.html\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8000/admin-activity.html\", waiting until \"load\"\u001b[22m\n",
+    "consoleErrors": [],
+    "networkFailures": [
+      {
+        "url": "http://localhost:8000/admin-activity.html",
+        "error": "net::ERR_CONNECTION_REFUSED"
+      }
+    ],
+    "screenshot": "C:\\Users\\Asus\\OneDrive\\Desktop\\MyWebsite\\qa\\screenshots\\admin-activity_html.png"
+  },
+  {
+    "page": "index.html",
+    "viewport": "320x800",
+    "url": "http://localhost:8000/index.html",
+    "loadStatus": "error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8000/index.html\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8000/index.html\", waiting until \"load\"\u001b[22m\n",
+    "consoleErrors": [],
+    "networkFailures": [
+      {
+        "url": "http://localhost:8000/index.html",
+        "error": "net::ERR_CONNECTION_REFUSED"
+      }
+    ],
+    "screenshot": "C:\\Users\\Asus\\OneDrive\\Desktop\\MyWebsite\\qa\\screenshots\\index_html_320x800.png"
+  },
+  {
+    "page": "furniture.html",
+    "viewport": "320x800",
+    "url": "http://localhost:8000/furniture.html",
+    "loadStatus": "error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8000/furniture.html\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8000/furniture.html\", waiting until \"load\"\u001b[22m\n",
+    "consoleErrors": [],
+    "networkFailures": [
+      {
+        "url": "http://localhost:8000/furniture.html",
+        "error": "net::ERR_CONNECTION_REFUSED"
+      }
+    ],
+    "screenshot": "C:\\Users\\Asus\\OneDrive\\Desktop\\MyWebsite\\qa\\screenshots\\furniture_html_320x800.png"
+  },
+  {
+    "page": "product.html",
+    "viewport": "320x800",
+    "url": "http://localhost:8000/product.html",
+    "loadStatus": "error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8000/product.html\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8000/product.html\", waiting until \"load\"\u001b[22m\n",
+    "consoleErrors": [],
+    "networkFailures": [
+      {
+        "url": "http://localhost:8000/product.html",
+        "error": "net::ERR_CONNECTION_REFUSED"
+      },
+      {
+        "url": "http://localhost:8000/product.html",
+        "error": "net::ERR_CONNECTION_REFUSED"
+      }
+    ],
+    "screenshot": "C:\\Users\\Asus\\OneDrive\\Desktop\\MyWebsite\\qa\\screenshots\\product_html_320x800.png"
+  },
+  {
+    "page": "visualizer.html",
+    "viewport": "320x800",
+    "url": "http://localhost:8000/visualizer.html",
+    "loadStatus": "error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8000/visualizer.html\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8000/visualizer.html\", waiting until \"load\"\u001b[22m\n",
+    "consoleErrors": [],
+    "networkFailures": [
+      {
+        "url": "http://localhost:8000/visualizer.html",
+        "error": "net::ERR_CONNECTION_REFUSED"
+      }
+    ],
+    "screenshot": "C:\\Users\\Asus\\OneDrive\\Desktop\\MyWebsite\\qa\\screenshots\\visualizer_html_320x800.png"
+  },
+  {
+    "page": "quote.html",
+    "viewport": "320x800",
+    "url": "http://localhost:8000/quote.html",
+    "loadStatus": "error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8000/quote.html\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8000/quote.html\", waiting until \"load\"\u001b[22m\n",
+    "consoleErrors": [],
+    "networkFailures": [
+      {
+        "url": "http://localhost:8000/quote.html",
+        "error": "net::ERR_CONNECTION_REFUSED"
+      },
+      {
+        "url": "http://localhost:8000/quote.html",
+        "error": "net::ERR_CONNECTION_REFUSED"
+      }
+    ],
+    "screenshot": "C:\\Users\\Asus\\OneDrive\\Desktop\\MyWebsite\\qa\\screenshots\\quote_html_320x800.png"
+  },
+  {
+    "page": "admin-login.html",
+    "viewport": "320x800",
+    "url": "http://localhost:8000/admin-login.html",
+    "loadStatus": "error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8000/admin-login.html\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8000/admin-login.html\", waiting until \"load\"\u001b[22m\n",
+    "consoleErrors": [],
+    "networkFailures": [
+      {
+        "url": "http://localhost:8000/admin-login.html",
+        "error": "net::ERR_CONNECTION_REFUSED"
+      }
+    ],
+    "screenshot": "C:\\Users\\Asus\\OneDrive\\Desktop\\MyWebsite\\qa\\screenshots\\admin-login_html_320x800.png"
+  },
+  {
+    "page": "index.html",
+    "viewport": "375x812",
+    "url": "http://localhost:8000/index.html",
+    "loadStatus": "error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8000/index.html\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8000/index.html\", waiting until \"load\"\u001b[22m\n",
+    "consoleErrors": [],
+    "networkFailures": [
+      {
+        "url": "http://localhost:8000/index.html",
+        "error": "net::ERR_CONNECTION_REFUSED"
+      }
+    ],
+    "screenshot": "C:\\Users\\Asus\\OneDrive\\Desktop\\MyWebsite\\qa\\screenshots\\index_html_375x812.png"
+  },
+  {
+    "page": "furniture.html",
+    "viewport": "375x812",
+    "url": "http://localhost:8000/furniture.html",
+    "loadStatus": "error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8000/furniture.html\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8000/furniture.html\", waiting until \"load\"\u001b[22m\n",
+    "consoleErrors": [],
+    "networkFailures": [
+      {
+        "url": "http://localhost:8000/furniture.html",
+        "error": "net::ERR_CONNECTION_REFUSED"
+      },
+      {
+        "url": "http://localhost:8000/furniture.html",
+        "error": "net::ERR_CONNECTION_REFUSED"
+      }
+    ],
+    "screenshot": "C:\\Users\\Asus\\OneDrive\\Desktop\\MyWebsite\\qa\\screenshots\\furniture_html_375x812.png"
+  },
+  {
+    "page": "product.html",
+    "viewport": "375x812",
+    "url": "http://localhost:8000/product.html",
+    "loadStatus": "error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8000/product.html\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8000/product.html\", waiting until \"load\"\u001b[22m\n",
+    "consoleErrors": [],
+    "networkFailures": [
+      {
+        "url": "http://localhost:8000/product.html",
+        "error": "net::ERR_CONNECTION_REFUSED"
+      },
+      {
+        "url": "http://localhost:8000/product.html",
+        "error": "net::ERR_CONNECTION_REFUSED"
+      }
+    ],
+    "screenshot": "C:\\Users\\Asus\\OneDrive\\Desktop\\MyWebsite\\qa\\screenshots\\product_html_375x812.png"
+  },
+  {
+    "page": "visualizer.html",
+    "viewport": "375x812",
+    "url": "http://localhost:8000/visualizer.html",
+    "loadStatus": "error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8000/visualizer.html\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8000/visualizer.html\", waiting until \"load\"\u001b[22m\n",
+    "consoleErrors": [],
+    "networkFailures": [
+      {
+        "url": "http://localhost:8000/visualizer.html",
+        "error": "net::ERR_CONNECTION_REFUSED"
+      }
+    ],
+    "screenshot": "C:\\Users\\Asus\\OneDrive\\Desktop\\MyWebsite\\qa\\screenshots\\visualizer_html_375x812.png"
+  },
+  {
+    "page": "quote.html",
+    "viewport": "375x812",
+    "url": "http://localhost:8000/quote.html",
+    "loadStatus": "error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8000/quote.html\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8000/quote.html\", waiting until \"load\"\u001b[22m\n",
+    "consoleErrors": [],
+    "networkFailures": [
+      {
+        "url": "http://localhost:8000/quote.html",
+        "error": "net::ERR_CONNECTION_REFUSED"
+      }
+    ],
+    "screenshot": "C:\\Users\\Asus\\OneDrive\\Desktop\\MyWebsite\\qa\\screenshots\\quote_html_375x812.png"
+  },
+  {
+    "page": "admin-login.html",
+    "viewport": "375x812",
+    "url": "http://localhost:8000/admin-login.html",
+    "loadStatus": "error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8000/admin-login.html\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8000/admin-login.html\", waiting until \"load\"\u001b[22m\n",
+    "consoleErrors": [],
+    "networkFailures": [
+      {
+        "url": "http://localhost:8000/admin-login.html",
+        "error": "net::ERR_CONNECTION_REFUSED"
+      },
+      {
+        "url": "http://localhost:8000/admin-login.html",
+        "error": "net::ERR_ABORTED"
+      }
+    ],
+    "screenshot": "C:\\Users\\Asus\\OneDrive\\Desktop\\MyWebsite\\qa\\screenshots\\admin-login_html_375x812.png"
+  },
+  {
+    "page": "index.html",
+    "viewport": "768x1024",
+    "url": "http://localhost:8000/index.html",
+    "loadStatus": "error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8000/index.html\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8000/index.html\", waiting until \"load\"\u001b[22m\n",
+    "consoleErrors": [],
+    "networkFailures": [
+      {
+        "url": "http://localhost:8000/index.html",
+        "error": "net::ERR_CONNECTION_REFUSED"
+      }
+    ],
+    "screenshot": "C:\\Users\\Asus\\OneDrive\\Desktop\\MyWebsite\\qa\\screenshots\\index_html_768x1024.png"
+  },
+  {
+    "page": "furniture.html",
+    "viewport": "768x1024",
+    "url": "http://localhost:8000/furniture.html",
+    "loadStatus": "error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8000/furniture.html\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8000/furniture.html\", waiting until \"load\"\u001b[22m\n",
+    "consoleErrors": [],
+    "networkFailures": [
+      {
+        "url": "http://localhost:8000/furniture.html",
+        "error": "net::ERR_CONNECTION_REFUSED"
+      }
+    ],
+    "screenshot": "C:\\Users\\Asus\\OneDrive\\Desktop\\MyWebsite\\qa\\screenshots\\furniture_html_768x1024.png"
+  },
+  {
+    "page": "product.html",
+    "viewport": "768x1024",
+    "url": "http://localhost:8000/product.html",
+    "loadStatus": "error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8000/product.html\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8000/product.html\", waiting until \"load\"\u001b[22m\n",
+    "consoleErrors": [],
+    "networkFailures": [
+      {
+        "url": "http://localhost:8000/product.html",
+        "error": "net::ERR_CONNECTION_REFUSED"
+      }
+    ],
+    "screenshot": "C:\\Users\\Asus\\OneDrive\\Desktop\\MyWebsite\\qa\\screenshots\\product_html_768x1024.png"
+  },
+  {
+    "page": "visualizer.html",
+    "viewport": "768x1024",
+    "url": "http://localhost:8000/visualizer.html",
+    "loadStatus": "error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8000/visualizer.html\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8000/visualizer.html\", waiting until \"load\"\u001b[22m\n",
+    "consoleErrors": [],
+    "networkFailures": [
+      {
+        "url": "http://localhost:8000/visualizer.html",
+        "error": "net::ERR_CONNECTION_REFUSED"
+      },
+      {
+        "url": "http://localhost:8000/visualizer.html",
+        "error": "net::ERR_CONNECTION_REFUSED"
+      }
+    ],
+    "screenshot": "C:\\Users\\Asus\\OneDrive\\Desktop\\MyWebsite\\qa\\screenshots\\visualizer_html_768x1024.png"
+  },
+  {
+    "page": "quote.html",
+    "viewport": "768x1024",
+    "url": "http://localhost:8000/quote.html",
+    "loadStatus": "error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8000/quote.html\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8000/quote.html\", waiting until \"load\"\u001b[22m\n",
+    "consoleErrors": [],
+    "networkFailures": [
+      {
+        "url": "http://localhost:8000/quote.html",
+        "error": "net::ERR_CONNECTION_REFUSED"
+      }
+    ],
+    "screenshot": "C:\\Users\\Asus\\OneDrive\\Desktop\\MyWebsite\\qa\\screenshots\\quote_html_768x1024.png"
+  },
+  {
+    "page": "admin-login.html",
+    "viewport": "768x1024",
+    "url": "http://localhost:8000/admin-login.html",
+    "loadStatus": "error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8000/admin-login.html\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8000/admin-login.html\", waiting until \"load\"\u001b[22m\n",
+    "consoleErrors": [],
+    "networkFailures": [
+      {
+        "url": "http://localhost:8000/admin-login.html",
+        "error": "net::ERR_CONNECTION_REFUSED"
+      },
+      {
+        "url": "http://localhost:8000/admin-login.html",
+        "error": "net::ERR_CONNECTION_REFUSED"
+      }
+    ],
+    "screenshot": "C:\\Users\\Asus\\OneDrive\\Desktop\\MyWebsite\\qa\\screenshots\\admin-login_html_768x1024.png"
+  },
+  {
+    "page": "index.html",
+    "viewport": "1024x768",
+    "url": "http://localhost:8000/index.html",
+    "loadStatus": "error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8000/index.html\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8000/index.html\", waiting until \"load\"\u001b[22m\n",
+    "consoleErrors": [],
+    "networkFailures": [
+      {
+        "url": "http://localhost:8000/index.html",
+        "error": "net::ERR_CONNECTION_REFUSED"
+      },
+      {
+        "url": "http://localhost:8000/index.html",
+        "error": "net::ERR_CONNECTION_REFUSED"
+      }
+    ],
+    "screenshot": "C:\\Users\\Asus\\OneDrive\\Desktop\\MyWebsite\\qa\\screenshots\\index_html_1024x768.png"
+  },
+  {
+    "page": "furniture.html",
+    "viewport": "1024x768",
+    "url": "http://localhost:8000/furniture.html",
+    "loadStatus": "error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8000/furniture.html\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8000/furniture.html\", waiting until \"load\"\u001b[22m\n",
+    "consoleErrors": [],
+    "networkFailures": [
+      {
+        "url": "http://localhost:8000/furniture.html",
+        "error": "net::ERR_CONNECTION_REFUSED"
+      }
+    ],
+    "screenshot": "C:\\Users\\Asus\\OneDrive\\Desktop\\MyWebsite\\qa\\screenshots\\furniture_html_1024x768.png"
+  },
+  {
+    "page": "product.html",
+    "viewport": "1024x768",
+    "url": "http://localhost:8000/product.html",
+    "loadStatus": "error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8000/product.html\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8000/product.html\", waiting until \"load\"\u001b[22m\n",
+    "consoleErrors": [],
+    "networkFailures": [
+      {
+        "url": "http://localhost:8000/product.html",
+        "error": "net::ERR_CONNECTION_REFUSED"
+      }
+    ],
+    "screenshot": "C:\\Users\\Asus\\OneDrive\\Desktop\\MyWebsite\\qa\\screenshots\\product_html_1024x768.png"
+  },
+  {
+    "page": "visualizer.html",
+    "viewport": "1024x768",
+    "url": "http://localhost:8000/visualizer.html",
+    "loadStatus": "error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8000/visualizer.html\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8000/visualizer.html\", waiting until \"load\"\u001b[22m\n",
+    "consoleErrors": [],
+    "networkFailures": [
+      {
+        "url": "http://localhost:8000/visualizer.html",
+        "error": "net::ERR_CONNECTION_REFUSED"
+      },
+      {
+        "url": "http://localhost:8000/visualizer.html",
+        "error": "net::ERR_CONNECTION_REFUSED"
+      }
+    ],
+    "screenshot": "C:\\Users\\Asus\\OneDrive\\Desktop\\MyWebsite\\qa\\screenshots\\visualizer_html_1024x768.png"
+  },
+  {
+    "page": "quote.html",
+    "viewport": "1024x768",
+    "url": "http://localhost:8000/quote.html",
+    "loadStatus": "error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8000/quote.html\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8000/quote.html\", waiting until \"load\"\u001b[22m\n",
+    "consoleErrors": [],
+    "networkFailures": [
+      {
+        "url": "http://localhost:8000/quote.html",
+        "error": "net::ERR_CONNECTION_REFUSED"
+      }
+    ],
+    "screenshot": "C:\\Users\\Asus\\OneDrive\\Desktop\\MyWebsite\\qa\\screenshots\\quote_html_1024x768.png"
+  },
+  {
+    "page": "admin-login.html",
+    "viewport": "1024x768",
+    "url": "http://localhost:8000/admin-login.html",
+    "loadStatus": "error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8000/admin-login.html\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8000/admin-login.html\", waiting until \"load\"\u001b[22m\n",
+    "consoleErrors": [],
+    "networkFailures": [
+      {
+        "url": "http://localhost:8000/admin-login.html",
+        "error": "net::ERR_CONNECTION_REFUSED"
+      }
+    ],
+    "screenshot": "C:\\Users\\Asus\\OneDrive\\Desktop\\MyWebsite\\qa\\screenshots\\admin-login_html_1024x768.png"
+  },
+  {
+    "page": "index.html",
+    "viewport": "1440x900",
+    "url": "http://localhost:8000/index.html",
+    "loadStatus": "error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8000/index.html\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8000/index.html\", waiting until \"load\"\u001b[22m\n",
+    "consoleErrors": [],
+    "networkFailures": [
+      {
+        "url": "http://localhost:8000/index.html",
+        "error": "net::ERR_CONNECTION_REFUSED"
+      },
+      {
+        "url": "http://localhost:8000/index.html",
+        "error": "net::ERR_ABORTED"
+      }
+    ],
+    "screenshot": "C:\\Users\\Asus\\OneDrive\\Desktop\\MyWebsite\\qa\\screenshots\\index_html_1440x900.png"
+  },
+  {
+    "page": "furniture.html",
+    "viewport": "1440x900",
+    "url": "http://localhost:8000/furniture.html",
+    "loadStatus": "error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8000/furniture.html\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8000/furniture.html\", waiting until \"load\"\u001b[22m\n",
+    "consoleErrors": [],
+    "networkFailures": [
+      {
+        "url": "http://localhost:8000/furniture.html",
+        "error": "net::ERR_CONNECTION_REFUSED"
+      }
+    ],
+    "screenshot": "C:\\Users\\Asus\\OneDrive\\Desktop\\MyWebsite\\qa\\screenshots\\furniture_html_1440x900.png"
+  },
+  {
+    "page": "product.html",
+    "viewport": "1440x900",
+    "url": "http://localhost:8000/product.html",
+    "loadStatus": "error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8000/product.html\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8000/product.html\", waiting until \"load\"\u001b[22m\n",
+    "consoleErrors": [],
+    "networkFailures": [
+      {
+        "url": "http://localhost:8000/product.html",
+        "error": "net::ERR_CONNECTION_REFUSED"
+      }
+    ],
+    "screenshot": "C:\\Users\\Asus\\OneDrive\\Desktop\\MyWebsite\\qa\\screenshots\\product_html_1440x900.png"
+  },
+  {
+    "page": "visualizer.html",
+    "viewport": "1440x900",
+    "url": "http://localhost:8000/visualizer.html",
+    "loadStatus": "error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8000/visualizer.html\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8000/visualizer.html\", waiting until \"load\"\u001b[22m\n",
+    "consoleErrors": [],
+    "networkFailures": [
+      {
+        "url": "http://localhost:8000/visualizer.html",
+        "error": "net::ERR_CONNECTION_REFUSED"
+      }
+    ],
+    "screenshot": "C:\\Users\\Asus\\OneDrive\\Desktop\\MyWebsite\\qa\\screenshots\\visualizer_html_1440x900.png"
+  },
+  {
+    "page": "quote.html",
+    "viewport": "1440x900",
+    "url": "http://localhost:8000/quote.html",
+    "loadStatus": "error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8000/quote.html\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8000/quote.html\", waiting until \"load\"\u001b[22m\n",
+    "consoleErrors": [],
+    "networkFailures": [
+      {
+        "url": "http://localhost:8000/quote.html",
+        "error": "net::ERR_CONNECTION_REFUSED"
+      }
+    ],
+    "screenshot": "C:\\Users\\Asus\\OneDrive\\Desktop\\MyWebsite\\qa\\screenshots\\quote_html_1440x900.png"
+  },
+  {
+    "page": "admin-login.html",
+    "viewport": "1440x900",
+    "url": "http://localhost:8000/admin-login.html",
+    "loadStatus": "error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8000/admin-login.html\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8000/admin-login.html\", waiting until \"load\"\u001b[22m\n",
+    "consoleErrors": [],
+    "networkFailures": [
+      {
+        "url": "http://localhost:8000/admin-login.html",
+        "error": "net::ERR_CONNECTION_REFUSED"
+      }
+    ],
+    "screenshot": "C:\\Users\\Asus\\OneDrive\\Desktop\\MyWebsite\\qa\\screenshots\\admin-login_html_1440x900.png"
+  }
+]

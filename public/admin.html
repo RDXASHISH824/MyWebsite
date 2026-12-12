@@ -1,0 +1,37 @@
+﻿<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Admin dashboard for HP INTERIORS business management."><meta name="robots" content="noindex, nofollow, noarchive"><title>Admin Dashboard | HP INTERIORS</title><link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png"><link rel="stylesheet" href="style.css"></head>
+<body class="admin-body">
+<a href="#adminMain" class="skip-link">Skip to content</a>
+<header class="admin-header"><a href="index.html#home" class="logo"><img src="optimized_images/logo-icon.webp" alt="HP INTERIORS" loading="eager"><span>HP INTERIORS</span></a>
+<nav class="admin-nav"><a href="admin.html" aria-current="page">Dashboard</a><a href="admin-customers.html">Customers</a><a href="admin-inquiries.html">Inquiries</a><a href="admin-quotes.html">Quotes</a><a href="admin-activity.html">Activity</a><a href="#" id="logout">Logout</a></nav></header>
+<main id="adminMain" class="admin-main">
+  <div id="msg" class="acct-msg" hidden></div>
+  <h1>Dashboard <span style="color:var(--gold)">Overview</span></h1>
+  <p class="acct-note">All figures below are loaded from Supabase database records via privileged server-side verification. No fake statistics.</p>
+  <div class="admin-stats" id="stats"></div>
+  <div class="acct-grid" style="margin-top:18px">
+    <section class="acct-card acct-wide"><h2>Recently Submitted Enquiries</h2><div id="recent"></div></section>
+    <section class="acct-card acct-wide"><h2>Recent Administrative Activity</h2><div id="activity"></div></section>
+  </div>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="js/supabase-config.js"></script><script src="js/supabase-client.js"></script><script src="js/admin-auth.js"></script><script src="js/admin.js"></script>
+<script>(async()=>{
+const msg=document.getElementById('msg'),A=HP_ADMIN; const admin=await A.requireAdminPage(msg); if(!admin) return;
+document.getElementById('logout').onclick=async e=>{e.preventDefault(); await HP_SUPABASE.getClient().auth.signOut(); location.href='admin-login.html';};
+try{
+  const d=await A.api('stats'); const s=d.stats||{};
+  const cards=[['Total registered customers',s.customers],['Total enquiries',s.inquiries],['New enquiries',s.new],['Reviewing',s.reviewing],['Quotations sent',s.quotation_sent],['Completed enquiries',s.completed]];
+  document.getElementById('stats').innerHTML=cards.map(c=>`<div class="admin-stat"><div class="n">${Number(c[1]||0)}</div><div class="l">${HP_ACCOUNT.esc(c[0])}</div></div>`).join('');
+  const rows=d.recent||[]; document.getElementById('recent').innerHTML=rows.length?`<table class="acct-table"><thead><tr><th>Date</th><th>Customer</th><th>Category</th><th>Status</th><th></th></tr></thead><tbody>${rows.map(r=>`<tr><td>${A.fmtDate(r.created_at)}</td><td>${HP_ACCOUNT.esc(r.customer_name)}</td><td>${HP_ACCOUNT.esc(r.product_category||'-')}</td><td>${HP_ACCOUNT.esc(r.status)}</td><td><a class="button" href="admin-inquiries.html?id=${encodeURIComponent(r.id)}">Open</a></td></tr>`).join('')}</tbody></table>`:'<p class="acct-note">No enquiries yet.</p>';
+  const act=d.activity||[]; document.getElementById('activity').innerHTML=act.length?`<table class="acct-table"><thead><tr><th>Date</th><th>Action</th><th>Entity</th></tr></thead><tbody>${act.map(a=>`<tr><td>${A.fmtDate(a.created_at)}</td><td>${HP_ACCOUNT.esc(a.action)}</td><td>${HP_ACCOUNT.esc((a.entity_type||'')+' '+(a.entity_id||''))}</td></tr>`).join('')}</tbody></table>`:'<p class="acct-note">No administrative activity recorded yet.</p>';
+}catch(e){ HP_ACCOUNT.msg(msg,'error',e.message); }
+})();</script><footer class="site-footer">
+  <div class="footer-content">
+    <div class="footer-brand"><h2>HP <span>INTERIORS</span></h2></div>
+    <div class="footer-contact"><p>📞 9657826473</p><a href="https://wa.me/919657826473" target="_blank" rel="noopener">WhatsApp Us</a></div>
+  </div>
+  <div class="footer-bottom"><p>© 2026 HP INTERIORS. All Rights Reserved.</p></div>
+</footer>
+</body></html>

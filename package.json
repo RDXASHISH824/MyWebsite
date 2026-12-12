@@ -1,0 +1,13 @@
+{
+  "type": "module",
+  "name": "hp-interiors",
+  "version": "1.0.0",
+  "description": "HP INTERIORS website functions",
+  "main": "index.html",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.119.2"
+  },
+  "devDependencies": {
+    "playwright": "^1.65.1"
+  }
+}

@@ -1,0 +1,1775 @@
+[
+  {
+    "page": "index.html",
+    "viewport": "320x800",
+    "url": "http://localhost:8000/",
+    "overflow": {
+      "viewportWidth": 320,
+      "maxContentWidth": 320,
+      "hasHorizontalOverflow": false,
+      "overflowAmount": 0
+    },
+    "elementsBeyondViewport": 2,
+    "elementsBeyondDetail": [
+      {
+        "tag": "A",
+        "class": "skip-link",
+        "id": "",
+        "right": -9843.4375,
+        "left": -9999
+      },
+      {
+        "tag": "IMG",
+        "class": "",
+        "id": "",
+        "right": 716,
+        "left": 16
+      }
+    ],
+    "status": "ISSUE"
+  },
+  {
+    "page": "furniture.html",
+    "viewport": "320x800",
+    "url": "http://localhost:8000/furniture.html",
+    "overflow": {
+      "viewportWidth": 320,
+      "maxContentWidth": 320,
+      "hasHorizontalOverflow": false,
+      "overflowAmount": 0
+    },
+    "elementsBeyondViewport": 1,
+    "elementsBeyondDetail": [
+      {
+        "tag": "A",
+        "class": "skip-link",
+        "id": "",
+        "right": -9843.4375,
+        "left": -9999
+      }
+    ],
+    "status": "ISSUE"
+  },
+  {
+    "page": "product.html?id=modern-sofa",
+    "viewport": "320x800",
+    "url": "http://localhost:8000/product.html?id=modern-sofa",
+    "overflow": {
+      "viewportWidth": 320,
+      "maxContentWidth": 320,
+      "hasHorizontalOverflow": false,
+      "overflowAmount": 0
+    },
+    "elementsBeyondViewport": 1,
+    "elementsBeyondDetail": [
+      {
+        "tag": "A",
+        "class": "skip-link",
+        "id": "",
+        "right": -9843.4375,
+        "left": -9999
+      }
+    ],
+    "status": "ISSUE"
+  },
+  {
+    "page": "visualizer.html",
+    "viewport": "320x800",
+    "url": "http://localhost:8000/visualizer.html",
+    "overflow": {
+      "viewportWidth": 320,
+      "maxContentWidth": 320,
+      "hasHorizontalOverflow": false,
+      "overflowAmount": 0
+    },
+    "elementsBeyondViewport": 1,
+    "elementsBeyondDetail": [
+      {
+        "tag": "A",
+        "class": "skip-link",
+        "id": "",
+        "right": -9843.4375,
+        "left": -9999
+      }
+    ],
+    "status": "ISSUE"
+  },
+  {
+    "page": "quote.html",
+    "viewport": "320x800",
+    "url": "http://localhost:8000/quote.html",
+    "overflow": {
+      "viewportWidth": 320,
+      "maxContentWidth": 320,
+      "hasHorizontalOverflow": false,
+      "overflowAmount": 0
+    },
+    "elementsBeyondViewport": 1,
+    "elementsBeyondDetail": [
+      {
+        "tag": "A",
+        "class": "skip-link",
+        "id": "",
+        "right": -9843.4375,
+        "left": -9999
+      }
+    ],
+    "status": "ISSUE"
+  },
+  {
+    "page": "account.html",
+    "viewport": "320x800",
+    "url": "http://localhost:8000/account.html",
+    "overflow": {
+      "viewportWidth": 320,
+      "maxContentWidth": 320,
+      "hasHorizontalOverflow": false,
+      "overflowAmount": 0
+    },
+    "elementsBeyondViewport": 1,
+    "elementsBeyondDetail": [
+      {
+        "tag": "A",
+        "class": "skip-link",
+        "id": "",
+        "right": -9843.4375,
+        "left": -9999
+      }
+    ],
+    "status": "ISSUE"
+  },
+  {
+    "page": "admin-login.html",
+    "viewport": "320x800",
+    "url": "http://localhost:8000/admin-login.html",
+    "overflow": {
+      "viewportWidth": 320,
+      "maxContentWidth": 320,
+      "hasHorizontalOverflow": false,
+      "overflowAmount": 0
+    },
+    "elementsBeyondViewport": 1,
+    "elementsBeyondDetail": [
+      {
+        "tag": "A",
+        "class": "skip-link",
+        "id": "",
+        "right": -9843.4375,
+        "left": -9999
+      }
+    ],
+    "status": "ISSUE"
+  },
+  {
+    "page": "saved-designs.html",
+    "viewport": "320x800",
+    "url": "http://localhost:8000/saved-designs.html",
+    "overflow": {
+      "viewportWidth": 320,
+      "maxContentWidth": 320,
+      "hasHorizontalOverflow": false,
+      "overflowAmount": 0
+    },
+    "elementsBeyondViewport": 1,
+    "elementsBeyondDetail": [
+      {
+        "tag": "A",
+        "class": "skip-link",
+        "id": "",
+        "right": -9843.4375,
+        "left": -9999
+      }
+    ],
+    "status": "ISSUE"
+  },
+  {
+    "page": "wishlist.html",
+    "viewport": "320x800",
+    "url": "http://localhost:8000/wishlist.html",
+    "overflow": {
+      "viewportWidth": 320,
+      "maxContentWidth": 320,
+      "hasHorizontalOverflow": false,
+      "overflowAmount": 0
+    },
+    "elementsBeyondViewport": 1,
+    "elementsBeyondDetail": [
+      {
+        "tag": "A",
+        "class": "skip-link",
+        "id": "",
+        "right": -9843.4375,
+        "left": -9999
+      }
+    ],
+    "status": "ISSUE"
+  },
+  {
+    "page": "profile.html",
+    "viewport": "320x800",
+    "url": "http://localhost:8000/profile.html",
+    "overflow": {
+      "viewportWidth": 320,
+      "maxContentWidth": 320,
+      "hasHorizontalOverflow": false,
+      "overflowAmount": 0
+    },
+    "elementsBeyondViewport": 1,
+    "elementsBeyondDetail": [
+      {
+        "tag": "A",
+        "class": "skip-link",
+        "id": "",
+        "right": -9843.4375,
+        "left": -9999
+      }
+    ],
+    "status": "ISSUE"
+  },
+  {
+    "page": "index.html",
+    "viewport": "375x812",
+    "url": "http://localhost:8000/",
+    "overflow": {
+      "viewportWidth": 375,
+      "maxContentWidth": 375,
+      "hasHorizontalOverflow": false,
+      "overflowAmount": 0
+    },
+    "elementsBeyondViewport": 2,
+    "elementsBeyondDetail": [
+      {
+        "tag": "A",
+        "class": "skip-link",
+        "id": "",
+        "right": -9843.4375,
+        "left": -9999
+      },
+      {
+        "tag": "IMG",
+        "class": "",
+        "id": "",
+        "right": 716,
+        "left": 16
+      }
+    ],
+    "status": "ISSUE"
+  },
+  {
+    "page": "furniture.html",
+    "viewport": "375x812",
+    "url": "http://localhost:8000/furniture.html",
+    "overflow": {
+      "viewportWidth": 375,
+      "maxContentWidth": 375,
+      "hasHorizontalOverflow": false,
+      "overflowAmount": 0
+    },
+    "elementsBeyondViewport": 1,
+    "elementsBeyondDetail": [
+      {
+        "tag": "A",
+        "class": "skip-link",
+        "id": "",
+        "right": -9843.4375,
+        "left": -9999
+      }
+    ],
+    "status": "ISSUE"
+  },
+  {
+    "page": "product.html?id=modern-sofa",
+    "viewport": "375x812",
+    "url": "http://localhost:8000/product.html?id=modern-sofa",
+    "overflow": {
+      "viewportWidth": 375,
+      "maxContentWidth": 375,
+      "hasHorizontalOverflow": false,
+      "overflowAmount": 0
+    },
+    "elementsBeyondViewport": 1,
+    "elementsBeyondDetail": [
+      {
+        "tag": "A",
+        "class": "skip-link",
+        "id": "",
+        "right": -9843.4375,
+        "left": -9999
+      }
+    ],
+    "status": "ISSUE"
+  },
+  {
+    "page": "visualizer.html",
+    "viewport": "375x812",
+    "url": "http://localhost:8000/visualizer.html",
+    "overflow": {
+      "viewportWidth": 375,
+      "maxContentWidth": 375,
+      "hasHorizontalOverflow": false,
+      "overflowAmount": 0
+    },
+    "elementsBeyondViewport": 1,
+    "elementsBeyondDetail": [
+      {
+        "tag": "A",
+        "class": "skip-link",
+        "id": "",
+        "right": -9843.4375,
+        "left": -9999
+      }
+    ],
+    "status": "ISSUE"
+  },
+  {
+    "page": "quote.html",
+    "viewport": "375x812",
+    "url": "http://localhost:8000/quote.html",
+    "overflow": {
+      "viewportWidth": 375,
+      "maxContentWidth": 375,
+      "hasHorizontalOverflow": false,
+      "overflowAmount": 0
+    },
+    "elementsBeyondViewport": 1,
+    "elementsBeyondDetail": [
+      {
+        "tag": "A",
+        "class": "skip-link",
+        "id": "",
+        "right": -9843.4375,
+        "left": -9999
+      }
+    ],
+    "status": "ISSUE"
+  },
+  {
+    "page": "account.html",
+    "viewport": "375x812",
+    "url": "http://localhost:8000/account.html",
+    "overflow": {
+      "viewportWidth": 375,
+      "maxContentWidth": 375,
+      "hasHorizontalOverflow": false,
+      "overflowAmount": 0
+    },
+    "elementsBeyondViewport": 1,
+    "elementsBeyondDetail": [
+      {
+        "tag": "A",
+        "class": "skip-link",
+        "id": "",
+        "right": -9843.4375,
+        "left": -9999
+      }
+    ],
+    "status": "ISSUE"
+  },
+  {
+    "page": "admin-login.html",
+    "viewport": "375x812",
+    "url": "http://localhost:8000/admin-login.html",
+    "overflow": {
+      "viewportWidth": 375,
+      "maxContentWidth": 375,
+      "hasHorizontalOverflow": false,
+      "overflowAmount": 0
+    },
+    "elementsBeyondViewport": 1,
+    "elementsBeyondDetail": [
+      {
+        "tag": "A",
+        "class": "skip-link",
+        "id": "",
+        "right": -9843.4375,
+        "left": -9999
+      }
+    ],
+    "status": "ISSUE"
+  },
+  {
+    "page": "saved-designs.html",
+    "viewport": "375x812",
+    "url": "http://localhost:8000/saved-designs.html",
+    "overflow": {
+      "viewportWidth": 375,
+      "maxContentWidth": 375,
+      "hasHorizontalOverflow": false,
+      "overflowAmount": 0
+    },
+    "elementsBeyondViewport": 1,
+    "elementsBeyondDetail": [
+      {
+        "tag": "A",
+        "class": "skip-link",
+        "id": "",
+        "right": -9843.4375,
+        "left": -9999
+      }
+    ],
+    "status": "ISSUE"
+  },
+  {
+    "page": "wishlist.html",
+    "viewport": "375x812",
+    "url": "http://localhost:8000/wishlist.html",
+    "overflow": {
+      "viewportWidth": 375,
+      "maxContentWidth": 375,
+      "hasHorizontalOverflow": false,
+      "overflowAmount": 0
+    },
+    "elementsBeyondViewport": 1,
+    "elementsBeyondDetail": [
+      {
+        "tag": "A",
+        "class": "skip-link",
+        "id": "",
+        "right": -9843.4375,
+        "left": -9999
+      }
+    ],
+    "status": "ISSUE"
+  },
+  {
+    "page": "profile.html",
+    "viewport": "375x812",
+    "url": "http://localhost:8000/profile.html",
+    "overflow": {
+      "viewportWidth": 375,
+      "maxContentWidth": 375,
+      "hasHorizontalOverflow": false,
+      "overflowAmount": 0
+    },
+    "elementsBeyondViewport": 1,
+    "elementsBeyondDetail": [
+      {
+        "tag": "A",
+        "class": "skip-link",
+        "id": "",
+        "right": -9843.4375,
+        "left": -9999
+      }
+    ],
+    "status": "ISSUE"
+  },
+  {
+    "page": "index.html",
+    "viewport": "390x844",
+    "url": "http://localhost:8000/",
+    "overflow": {
+      "viewportWidth": 390,
+      "maxContentWidth": 390,
+      "hasHorizontalOverflow": false,
+      "overflowAmount": 0
+    },
+    "elementsBeyondViewport": 2,
+    "elementsBeyondDetail": [
+      {
+        "tag": "A",
+        "class": "skip-link",
+        "id": "",
+        "right": -9843.4375,
+        "left": -9999
+      },
+      {
+        "tag": "IMG",
+        "class": "",
+        "id": "",
+        "right": 716,
+        "left": 16
+      }
+    ],
+    "status": "ISSUE"
+  },
+  {
+    "page": "furniture.html",
+    "viewport": "390x844",
+    "url": "http://localhost:8000/furniture.html",
+    "overflow": {
+      "viewportWidth": 390,
+      "maxContentWidth": 390,
+      "hasHorizontalOverflow": false,
+      "overflowAmount": 0
+    },
+    "elementsBeyondViewport": 1,
+    "elementsBeyondDetail": [
+      {
+        "tag": "A",
+        "class": "skip-link",
+        "id": "",
+        "right": -9843.4375,
+        "left": -9999
+      }
+    ],
+    "status": "ISSUE"
+  },
+  {
+    "page": "product.html?id=modern-sofa",
+    "viewport": "390x844",
+    "url": "http://localhost:8000/product.html?id=modern-sofa",
+    "overflow": {
+      "viewportWidth": 390,
+      "maxContentWidth": 390,
+      "hasHorizontalOverflow": false,
+      "overflowAmount": 0
+    },
+    "elementsBeyondViewport": 1,
+    "elementsBeyondDetail": [
+      {
+        "tag": "A",
+        "class": "skip-link",
+        "id": "",
+        "right": -9843.4375,
+        "left": -9999
+      }
+    ],
+    "status": "ISSUE"
+  },
+  {
+    "page": "visualizer.html",
+    "viewport": "390x844",
+    "url": "http://localhost:8000/visualizer.html",
+    "overflow": {
+      "viewportWidth": 390,
+      "maxContentWidth": 390,
+      "hasHorizontalOverflow": false,
+      "overflowAmount": 0
+    },
+    "elementsBeyondViewport": 1,
+    "elementsBeyondDetail": [
+      {
+        "tag": "A",
+        "class": "skip-link",
+        "id": "",
+        "right": -9843.4375,
+        "left": -9999
+      }
+    ],
+    "status": "ISSUE"
+  },
+  {
+    "page": "quote.html",
+    "viewport": "390x844",
+    "url": "http://localhost:8000/quote.html",
+    "overflow": {
+      "viewportWidth": 390,
+      "maxContentWidth": 390,
+      "hasHorizontalOverflow": false,
+      "overflowAmount": 0
+    },
+    "elementsBeyondViewport": 1,
+    "elementsBeyondDetail": [
+      {
+        "tag": "A",
+        "class": "skip-link",
+        "id": "",
+        "right": -9843.4375,
+        "left": -9999
+      }
+    ],
+    "status": "ISSUE"
+  },
+  {
+    "page": "account.html",
+    "viewport": "390x844",
+    "url": "http://localhost:8000/account.html",
+    "overflow": {
+      "viewportWidth": 390,
+      "maxContentWidth": 390,
+      "hasHorizontalOverflow": false,
+      "overflowAmount": 0
+    },
+    "elementsBeyondViewport": 1,
+    "elementsBeyondDetail": [
+      {
+        "tag": "A",
+        "class": "skip-link",
+        "id": "",
+        "right": -9843.4375,
+        "left": -9999
+      }
+    ],
+    "status": "ISSUE"
+  },
+  {
+    "page": "admin-login.html",
+    "viewport": "390x844",
+    "url": "http://localhost:8000/admin-login.html",
+    "overflow": {
+      "viewportWidth": 390,
+      "maxContentWidth": 390,
+      "hasHorizontalOverflow": false,
+      "overflowAmount": 0
+    },
+    "elementsBeyondViewport": 1,
+    "elementsBeyondDetail": [
+      {
+        "tag": "A",
+        "class": "skip-link",
+        "id": "",
+        "right": -9843.4375,
+        "left": -9999
+      }
+    ],
+    "status": "ISSUE"
+  },
+  {
+    "page": "saved-designs.html",
+    "viewport": "390x844",
+    "url": "http://localhost:8000/saved-designs.html",
+    "overflow": {
+      "viewportWidth": 390,
+      "maxContentWidth": 390,
+      "hasHorizontalOverflow": false,
+      "overflowAmount": 0
+    },
+    "elementsBeyondViewport": 1,
+    "elementsBeyondDetail": [
+      {
+        "tag": "A",
+        "class": "skip-link",
+        "id": "",
+        "right": -9843.4375,
+        "left": -9999
+      }
+    ],
+    "status": "ISSUE"
+  },
+  {
+    "page": "wishlist.html",
+    "viewport": "390x844",
+    "url": "http://localhost:8000/wishlist.html",
+    "overflow": {
+      "viewportWidth": 390,
+      "maxContentWidth": 390,
+      "hasHorizontalOverflow": false,
+      "overflowAmount": 0
+    },
+    "elementsBeyondViewport": 1,
+    "elementsBeyondDetail": [
+      {
+        "tag": "A",
+        "class": "skip-link",
+        "id": "",
+        "right": -9843.4375,
+        "left": -9999
+      }
+    ],
+    "status": "ISSUE"
+  },
+  {
+    "page": "profile.html",
+    "viewport": "390x844",
+    "url": "http://localhost:8000/profile.html",
+    "overflow": {
+      "viewportWidth": 390,
+      "maxContentWidth": 390,
+      "hasHorizontalOverflow": false,
+      "overflowAmount": 0
+    },
+    "elementsBeyondViewport": 1,
+    "elementsBeyondDetail": [
+      {
+        "tag": "A",
+        "class": "skip-link",
+        "id": "",
+        "right": -9843.4375,
+        "left": -9999
+      }
+    ],
+    "status": "ISSUE"
+  },
+  {
+    "page": "index.html",
+    "viewport": "414x896",
+    "url": "http://localhost:8000/",
+    "overflow": {
+      "viewportWidth": 414,
+      "maxContentWidth": 414,
+      "hasHorizontalOverflow": false,
+      "overflowAmount": 0
+    },
+    "elementsBeyondViewport": 2,
+    "elementsBeyondDetail": [
+      {
+        "tag": "A",
+        "class": "skip-link",
+        "id": "",
+        "right": -9843.4375,
+        "left": -9999
+      },
+      {
+        "tag": "IMG",
+        "class": "",
+        "id": "",
+        "right": 716,
+        "left": 16
+      }
+    ],
+    "status": "ISSUE"
+  },
+  {
+    "page": "furniture.html",
+    "viewport": "414x896",
+    "url": "http://localhost:8000/furniture.html",
+    "overflow": {
+      "viewportWidth": 414,
+      "maxContentWidth": 414,
+      "hasHorizontalOverflow": false,
+      "overflowAmount": 0
+    },
+    "elementsBeyondViewport": 1,
+    "elementsBeyondDetail": [
+      {
+        "tag": "A",
+        "class": "skip-link",
+        "id": "",
+        "right": -9843.4375,
+        "left": -9999
+      }
+    ],
+    "status": "ISSUE"
+  },
+  {
+    "page": "product.html?id=modern-sofa",
+    "viewport": "414x896",
+    "url": "http://localhost:8000/product.html?id=modern-sofa",
+    "overflow": {
+      "viewportWidth": 414,
+      "maxContentWidth": 414,
+      "hasHorizontalOverflow": false,
+      "overflowAmount": 0
+    },
+    "elementsBeyondViewport": 1,
+    "elementsBeyondDetail": [
+      {
+        "tag": "A",
+        "class": "skip-link",
+        "id": "",
+        "right": -9843.4375,
+        "left": -9999
+      }
+    ],
+    "status": "ISSUE"
+  },
+  {
+    "page": "visualizer.html",
+    "viewport": "414x896",
+    "url": "http://localhost:8000/visualizer.html",
+    "overflow": {
+      "viewportWidth": 414,
+      "maxContentWidth": 414,
+      "hasHorizontalOverflow": false,
+      "overflowAmount": 0
+    },
+    "elementsBeyondViewport": 1,
+    "elementsBeyondDetail": [
+      {
+        "tag": "A",
+        "class": "skip-link",
+        "id": "",
+        "right": -9843.4375,
+        "left": -9999
+      }
+    ],
+    "status": "ISSUE"
+  },
+  {
+    "page": "quote.html",
+    "viewport": "414x896",
+    "url": "http://localhost:8000/quote.html",
+    "overflow": {
+      "viewportWidth": 414,
+      "maxContentWidth": 414,
+      "hasHorizontalOverflow": false,
+      "overflowAmount": 0
+    },
+    "elementsBeyondViewport": 1,
+    "elementsBeyondDetail": [
+      {
+        "tag": "A",
+        "class": "skip-link",
+        "id": "",
+        "right": -9843.4375,
+        "left": -9999
+      }
+    ],
+    "status": "ISSUE"
+  },
+  {
+    "page": "account.html",
+    "viewport": "414x896",
+    "url": "http://localhost:8000/account.html",
+    "overflow": {
+      "viewportWidth": 414,
+      "maxContentWidth": 414,
+      "hasHorizontalOverflow": false,
+      "overflowAmount": 0
+    },
+    "elementsBeyondViewport": 1,
+    "elementsBeyondDetail": [
+      {
+        "tag": "A",
+        "class": "skip-link",
+        "id": "",
+        "right": -9843.4375,
+        "left": -9999
+      }
+    ],
+    "status": "ISSUE"
+  },
+  {
+    "page": "admin-login.html",
+    "viewport": "414x896",
+    "url": "http://localhost:8000/admin-login.html",
+    "overflow": {
+      "viewportWidth": 414,
+      "maxContentWidth": 414,
+      "hasHorizontalOverflow": false,
+      "overflowAmount": 0
+    },
+    "elementsBeyondViewport": 1,
+    "elementsBeyondDetail": [
+      {
+        "tag": "A",
+        "class": "skip-link",
+        "id": "",
+        "right": -9843.4375,
+        "left": -9999
+      }
+    ],
+    "status": "ISSUE"
+  },
+  {
+    "page": "saved-designs.html",
+    "viewport": "414x896",
+    "url": "http://localhost:8000/saved-designs.html",
+    "overflow": {
+      "viewportWidth": 414,
+      "maxContentWidth": 414,
+      "hasHorizontalOverflow": false,
+      "overflowAmount": 0
+    },
+    "elementsBeyondViewport": 1,
+    "elementsBeyondDetail": [
+      {
+        "tag": "A",
+        "class": "skip-link",
+        "id": "",
+        "right": -9843.4375,
+        "left": -9999
+      }
+    ],
+    "status": "ISSUE"
+  },
+  {
+    "page": "wishlist.html",
+    "viewport": "414x896",
+    "url": "http://localhost:8000/wishlist.html",
+    "overflow": {
+      "viewportWidth": 414,
+      "maxContentWidth": 414,
+      "hasHorizontalOverflow": false,
+      "overflowAmount": 0
+    },
+    "elementsBeyondViewport": 1,
+    "elementsBeyondDetail": [
+      {
+        "tag": "A",
+        "class": "skip-link",
+        "id": "",
+        "right": -9843.4375,
+        "left": -9999
+      }
+    ],
+    "status": "ISSUE"
+  },
+  {
+    "page": "profile.html",
+    "viewport": "414x896",
+    "url": "http://localhost:8000/profile.html",
+    "overflow": {
+      "viewportWidth": 414,
+      "maxContentWidth": 414,
+      "hasHorizontalOverflow": false,
+      "overflowAmount": 0
+    },
+    "elementsBeyondViewport": 1,
+    "elementsBeyondDetail": [
+      {
+        "tag": "A",
+        "class": "skip-link",
+        "id": "",
+        "right": -9843.4375,
+        "left": -9999
+      }
+    ],
+    "status": "ISSUE"
+  },
+  {
+    "page": "index.html",
+    "viewport": "768x1024",
+    "url": "http://localhost:8000/",
+    "overflow": {
+      "viewportWidth": 768,
+      "maxContentWidth": 768,
+      "hasHorizontalOverflow": false,
+      "overflowAmount": 0
+    },
+    "elementsBeyondViewport": 1,
+    "elementsBeyondDetail": [
+      {
+        "tag": "A",
+        "class": "skip-link",
+        "id": "",
+        "right": -9843.4375,
+        "left": -9999
+      }
+    ],
+    "status": "ISSUE"
+  },
+  {
+    "page": "furniture.html",
+    "viewport": "768x1024",
+    "url": "http://localhost:8000/furniture.html",
+    "overflow": {
+      "viewportWidth": 768,
+      "maxContentWidth": 768,
+      "hasHorizontalOverflow": false,
+      "overflowAmount": 0
+    },
+    "elementsBeyondViewport": 1,
+    "elementsBeyondDetail": [
+      {
+        "tag": "A",
+        "class": "skip-link",
+        "id": "",
+        "right": -9843.4375,
+        "left": -9999
+      }
+    ],
+    "status": "ISSUE"
+  },
+  {
+    "page": "product.html?id=modern-sofa",
+    "viewport": "768x1024",
+    "url": "http://localhost:8000/product.html?id=modern-sofa",
+    "overflow": {
+      "viewportWidth": 768,
+      "maxContentWidth": 768,
+      "hasHorizontalOverflow": false,
+      "overflowAmount": 0
+    },
+    "elementsBeyondViewport": 1,
+    "elementsBeyondDetail": [
+      {
+        "tag": "A",
+        "class": "skip-link",
+        "id": "",
+        "right": -9843.4375,
+        "left": -9999
+      }
+    ],
+    "status": "ISSUE"
+  },
+  {
+    "page": "visualizer.html",
+    "viewport": "768x1024",
+    "url": "http://localhost:8000/visualizer.html",
+    "overflow": {
+      "viewportWidth": 768,
+      "maxContentWidth": 768,
+      "hasHorizontalOverflow": false,
+      "overflowAmount": 0
+    },
+    "elementsBeyondViewport": 1,
+    "elementsBeyondDetail": [
+      {
+        "tag": "A",
+        "class": "skip-link",
+        "id": "",
+        "right": -9843.4375,
+        "left": -9999
+      }
+    ],
+    "status": "ISSUE"
+  },
+  {
+    "page": "quote.html",
+    "viewport": "768x1024",
+    "url": "http://localhost:8000/quote.html",
+    "overflow": {
+      "viewportWidth": 768,
+      "maxContentWidth": 768,
+      "hasHorizontalOverflow": false,
+      "overflowAmount": 0
+    },
+    "elementsBeyondViewport": 1,
+    "elementsBeyondDetail": [
+      {
+        "tag": "A",
+        "class": "skip-link",
+        "id": "",
+        "right": -9843.4375,
+        "left": -9999
+      }
+    ],
+    "status": "ISSUE"
+  },
+  {
+    "page": "account.html",
+    "viewport": "768x1024",
+    "url": "http://localhost:8000/account.html",
+    "overflow": {
+      "viewportWidth": 768,
+      "maxContentWidth": 768,
+      "hasHorizontalOverflow": false,
+      "overflowAmount": 0
+    },
+    "elementsBeyondViewport": 1,
+    "elementsBeyondDetail": [
+      {
+        "tag": "A",
+        "class": "skip-link",
+        "id": "",
+        "right": -9843.4375,
+        "left": -9999
+      }
+    ],
+    "status": "ISSUE"
+  },
+  {
+    "page": "admin-login.html",
+    "viewport": "768x1024",
+    "url": "http://localhost:8000/admin-login.html",
+    "overflow": {
+      "viewportWidth": 768,
+      "maxContentWidth": 768,
+      "hasHorizontalOverflow": false,
+      "overflowAmount": 0
+    },
+    "elementsBeyondViewport": 1,
+    "elementsBeyondDetail": [
+      {
+        "tag": "A",
+        "class": "skip-link",
+        "id": "",
+        "right": -9843.4375,
+        "left": -9999
+      }
+    ],
+    "status": "ISSUE"
+  },
+  {
+    "page": "saved-designs.html",
+    "viewport": "768x1024",
+    "url": "http://localhost:8000/saved-designs.html",
+    "overflow": {
+      "viewportWidth": 768,
+      "maxContentWidth": 768,
+      "hasHorizontalOverflow": false,
+      "overflowAmount": 0
+    },
+    "elementsBeyondViewport": 1,
+    "elementsBeyondDetail": [
+      {
+        "tag": "A",
+        "class": "skip-link",
+        "id": "",
+        "right": -9843.4375,
+        "left": -9999
+      }
+    ],
+    "status": "ISSUE"
+  },
+  {
+    "page": "wishlist.html",
+    "viewport": "768x1024",
+    "url": "http://localhost:8000/wishlist.html",
+    "overflow": {
+      "viewportWidth": 768,
+      "maxContentWidth": 768,
+      "hasHorizontalOverflow": false,
+      "overflowAmount": 0
+    },
+    "elementsBeyondViewport": 1,
+    "elementsBeyondDetail": [
+      {
+        "tag": "A",
+        "class": "skip-link",
+        "id": "",
+        "right": -9843.4375,
+        "left": -9999
+      }
+    ],
+    "status": "ISSUE"
+  },
+  {
+    "page": "profile.html",
+    "viewport": "768x1024",
+    "url": "http://localhost:8000/profile.html",
+    "overflow": {
+      "viewportWidth": 768,
+      "maxContentWidth": 768,
+      "hasHorizontalOverflow": false,
+      "overflowAmount": 0
+    },
+    "elementsBeyondViewport": 1,
+    "elementsBeyondDetail": [
+      {
+        "tag": "A",
+        "class": "skip-link",
+        "id": "",
+        "right": -9843.4375,
+        "left": -9999
+      }
+    ],
+    "status": "ISSUE"
+  },
+  {
+    "page": "index.html",
+    "viewport": "1024x768",
+    "url": "http://localhost:8000/",
+    "overflow": {
+      "viewportWidth": 1024,
+      "maxContentWidth": 1024,
+      "hasHorizontalOverflow": false,
+      "overflowAmount": 0
+    },
+    "elementsBeyondViewport": 1,
+    "elementsBeyondDetail": [
+      {
+        "tag": "A",
+        "class": "skip-link",
+        "id": "",
+        "right": -9843.4375,
+        "left": -9999
+      }
+    ],
+    "status": "ISSUE"
+  },
+  {
+    "page": "furniture.html",
+    "viewport": "1024x768",
+    "url": "http://localhost:8000/furniture.html",
+    "overflow": {
+      "viewportWidth": 1024,
+      "maxContentWidth": 1024,
+      "hasHorizontalOverflow": false,
+      "overflowAmount": 0
+    },
+    "elementsBeyondViewport": 1,
+    "elementsBeyondDetail": [
+      {
+        "tag": "A",
+        "class": "skip-link",
+        "id": "",
+        "right": -9843.4375,
+        "left": -9999
+      }
+    ],
+    "status": "ISSUE"
+  },
+  {
+    "page": "product.html?id=modern-sofa",
+    "viewport": "1024x768",
+    "url": "http://localhost:8000/product.html?id=modern-sofa",
+    "overflow": {
+      "viewportWidth": 1024,
+      "maxContentWidth": 1024,
+      "hasHorizontalOverflow": false,
+      "overflowAmount": 0
+    },
+    "elementsBeyondViewport": 1,
+    "elementsBeyondDetail": [
+      {
+        "tag": "A",
+        "class": "skip-link",
+        "id": "",
+        "right": -9843.4375,
+        "left": -9999
+      }
+    ],
+    "status": "ISSUE"
+  },
+  {
+    "page": "visualizer.html",
+    "viewport": "1024x768",
+    "url": "http://localhost:8000/visualizer.html",
+    "overflow": {
+      "viewportWidth": 1024,
+      "maxContentWidth": 1024,
+      "hasHorizontalOverflow": false,
+      "overflowAmount": 0
+    },
+    "elementsBeyondViewport": 1,
+    "elementsBeyondDetail": [
+      {
+        "tag": "A",
+        "class": "skip-link",
+        "id": "",
+        "right": -9843.4375,
+        "left": -9999
+      }
+    ],
+    "status": "ISSUE"
+  },
+  {
+    "page": "quote.html",
+    "viewport": "1024x768",
+    "url": "http://localhost:8000/quote.html",
+    "overflow": {
+      "viewportWidth": 1024,
+      "maxContentWidth": 1024,
+      "hasHorizontalOverflow": false,
+      "overflowAmount": 0
+    },
+    "elementsBeyondViewport": 1,
+    "elementsBeyondDetail": [
+      {
+        "tag": "A",
+        "class": "skip-link",
+        "id": "",
+        "right": -9843.4375,
+        "left": -9999
+      }
+    ],
+    "status": "ISSUE"
+  },
+  {
+    "page": "account.html",
+    "viewport": "1024x768",
+    "url": "http://localhost:8000/account.html",
+    "overflow": {
+      "viewportWidth": 1024,
+      "maxContentWidth": 1024,
+      "hasHorizontalOverflow": false,
+      "overflowAmount": 0
+    },
+    "elementsBeyondViewport": 1,
+    "elementsBeyondDetail": [
+      {
+        "tag": "A",
+        "class": "skip-link",
+        "id": "",
+        "right": -9843.4375,
+        "left": -9999
+      }
+    ],
+    "status": "ISSUE"
+  },
+  {
+    "page": "admin-login.html",
+    "viewport": "1024x768",
+    "url": "http://localhost:8000/admin-login.html",
+    "overflow": {
+      "viewportWidth": 1024,
+      "maxContentWidth": 1024,
+      "hasHorizontalOverflow": false,
+      "overflowAmount": 0
+    },
+    "elementsBeyondViewport": 1,
+    "elementsBeyondDetail": [
+      {
+        "tag": "A",
+        "class": "skip-link",
+        "id": "",
+        "right": -9843.4375,
+        "left": -9999
+      }
+    ],
+    "status": "ISSUE"
+  },
+  {
+    "page": "saved-designs.html",
+    "viewport": "1024x768",
+    "url": "http://localhost:8000/saved-designs.html",
+    "overflow": {
+      "viewportWidth": 1024,
+      "maxContentWidth": 1024,
+      "hasHorizontalOverflow": false,
+      "overflowAmount": 0
+    },
+    "elementsBeyondViewport": 1,
+    "elementsBeyondDetail": [
+      {
+        "tag": "A",
+        "class": "skip-link",
+        "id": "",
+        "right": -9843.4375,
+        "left": -9999
+      }
+    ],
+    "status": "ISSUE"
+  },
+  {
+    "page": "wishlist.html",
+    "viewport": "1024x768",
+    "url": "http://localhost:8000/wishlist.html",
+    "overflow": {
+      "viewportWidth": 1024,
+      "maxContentWidth": 1024,
+      "hasHorizontalOverflow": false,
+      "overflowAmount": 0
+    },
+    "elementsBeyondViewport": 1,
+    "elementsBeyondDetail": [
+      {
+        "tag": "A",
+        "class": "skip-link",
+        "id": "",
+        "right": -9843.4375,
+        "left": -9999
+      }
+    ],
+    "status": "ISSUE"
+  },
+  {
+    "page": "profile.html",
+    "viewport": "1024x768",
+    "url": "http://localhost:8000/profile.html",
+    "overflow": {
+      "viewportWidth": 1024,
+      "maxContentWidth": 1024,
+      "hasHorizontalOverflow": false,
+      "overflowAmount": 0
+    },
+    "elementsBeyondViewport": 1,
+    "elementsBeyondDetail": [
+      {
+        "tag": "A",
+        "class": "skip-link",
+        "id": "",
+        "right": -9843.4375,
+        "left": -9999
+      }
+    ],
+    "status": "ISSUE"
+  },
+  {
+    "page": "index.html",
+    "viewport": "1440x900",
+    "url": "http://localhost:8000/",
+    "overflow": {
+      "viewportWidth": 1440,
+      "maxContentWidth": 1440,
+      "hasHorizontalOverflow": false,
+      "overflowAmount": 0
+    },
+    "elementsBeyondViewport": 1,
+    "elementsBeyondDetail": [
+      {
+        "tag": "A",
+        "class": "skip-link",
+        "id": "",
+        "right": -9843.4375,
+        "left": -9999
+      }
+    ],
+    "status": "ISSUE"
+  },
+  {
+    "page": "furniture.html",
+    "viewport": "1440x900",
+    "url": "http://localhost:8000/furniture.html",
+    "overflow": {
+      "viewportWidth": 1440,
+      "maxContentWidth": 1440,
+      "hasHorizontalOverflow": false,
+      "overflowAmount": 0
+    },
+    "elementsBeyondViewport": 1,
+    "elementsBeyondDetail": [
+      {
+        "tag": "A",
+        "class": "skip-link",
+        "id": "",
+        "right": -9843.4375,
+        "left": -9999
+      }
+    ],
+    "status": "ISSUE"
+  },
+  {
+    "page": "product.html?id=modern-sofa",
+    "viewport": "1440x900",
+    "url": "http://localhost:8000/product.html?id=modern-sofa",
+    "overflow": {
+      "viewportWidth": 1440,
+      "maxContentWidth": 1440,
+      "hasHorizontalOverflow": false,
+      "overflowAmount": 0
+    },
+    "elementsBeyondViewport": 1,
+    "elementsBeyondDetail": [
+      {
+        "tag": "A",
+        "class": "skip-link",
+        "id": "",
+        "right": -9843.4375,
+        "left": -9999
+      }
+    ],
+    "status": "ISSUE"
+  },
+  {
+    "page": "visualizer.html",
+    "viewport": "1440x900",
+    "url": "http://localhost:8000/visualizer.html",
+    "overflow": {
+      "viewportWidth": 1440,
+      "maxContentWidth": 1440,
+      "hasHorizontalOverflow": false,
+      "overflowAmount": 0
+    },
+    "elementsBeyondViewport": 1,
+    "elementsBeyondDetail": [
+      {
+        "tag": "A",
+        "class": "skip-link",
+        "id": "",
+        "right": -9843.4375,
+        "left": -9999
+      }
+    ],
+    "status": "ISSUE"
+  },
+  {
+    "page": "quote.html",
+    "viewport": "1440x900",
+    "url": "http://localhost:8000/quote.html",
+    "overflow": {
+      "viewportWidth": 1440,
+      "maxContentWidth": 1440,
+      "hasHorizontalOverflow": false,
+      "overflowAmount": 0
+    },
+    "elementsBeyondViewport": 1,
+    "elementsBeyondDetail": [
+      {
+        "tag": "A",
+        "class": "skip-link",
+        "id": "",
+        "right": -9843.4375,
+        "left": -9999
+      }
+    ],
+    "status": "ISSUE"
+  },
+  {
+    "page": "account.html",
+    "viewport": "1440x900",
+    "url": "http://localhost:8000/account.html",
+    "overflow": {
+      "viewportWidth": 1440,
+      "maxContentWidth": 1440,
+      "hasHorizontalOverflow": false,
+      "overflowAmount": 0
+    },
+    "elementsBeyondViewport": 1,
+    "elementsBeyondDetail": [
+      {
+        "tag": "A",
+        "class": "skip-link",
+        "id": "",
+        "right": -9843.4375,
+        "left": -9999
+      }
+    ],
+    "status": "ISSUE"
+  },
+  {
+    "page": "admin-login.html",
+    "viewport": "1440x900",
+    "url": "http://localhost:8000/admin-login.html",
+    "overflow": {
+      "viewportWidth": 1440,
+      "maxContentWidth": 1440,
+      "hasHorizontalOverflow": false,
+      "overflowAmount": 0
+    },
+    "elementsBeyondViewport": 1,
+    "elementsBeyondDetail": [
+      {
+        "tag": "A",
+        "class": "skip-link",
+        "id": "",
+        "right": -9843.4375,
+        "left": -9999
+      }
+    ],
+    "status": "ISSUE"
+  },
+  {
+    "page": "saved-designs.html",
+    "viewport": "1440x900",
+    "url": "http://localhost:8000/saved-designs.html",
+    "overflow": {
+      "viewportWidth": 1440,
+      "maxContentWidth": 1440,
+      "hasHorizontalOverflow": false,
+      "overflowAmount": 0
+    },
+    "elementsBeyondViewport": 1,
+    "elementsBeyondDetail": [
+      {
+        "tag": "A",
+        "class": "skip-link",
+        "id": "",
+        "right": -9843.4375,
+        "left": -9999
+      }
+    ],
+    "status": "ISSUE"
+  },
+  {
+    "page": "wishlist.html",
+    "viewport": "1440x900",
+    "url": "http://localhost:8000/wishlist.html",
+    "overflow": {
+      "viewportWidth": 1440,
+      "maxContentWidth": 1440,
+      "hasHorizontalOverflow": false,
+      "overflowAmount": 0
+    },
+    "elementsBeyondViewport": 1,
+    "elementsBeyondDetail": [
+      {
+        "tag": "A",
+        "class": "skip-link",
+        "id": "",
+        "right": -9843.4375,
+        "left": -9999
+      }
+    ],
+    "status": "ISSUE"
+  },
+  {
+    "page": "profile.html",
+    "viewport": "1440x900",
+    "url": "http://localhost:8000/profile.html",
+    "overflow": {
+      "viewportWidth": 1440,
+      "maxContentWidth": 1440,
+      "hasHorizontalOverflow": false,
+      "overflowAmount": 0
+    },
+    "elementsBeyondViewport": 1,
+    "elementsBeyondDetail": [
+      {
+        "tag": "A",
+        "class": "skip-link",
+        "id": "",
+        "right": -9843.4375,
+        "left": -9999
+      }
+    ],
+    "status": "ISSUE"
+  },
+  {
+    "page": "index.html",
+    "viewport": "1920x1080",
+    "url": "http://localhost:8000/",
+    "overflow": {
+      "viewportWidth": 1920,
+      "maxContentWidth": 1920,
+      "hasHorizontalOverflow": false,
+      "overflowAmount": 0
+    },
+    "elementsBeyondViewport": 1,
+    "elementsBeyondDetail": [
+      {
+        "tag": "A",
+        "class": "skip-link",
+        "id": "",
+        "right": -9843.4375,
+        "left": -9999
+      }
+    ],
+    "status": "ISSUE"
+  },
+  {
+    "page": "furniture.html",
+    "viewport": "1920x1080",
+    "url": "http://localhost:8000/furniture.html",
+    "overflow": {
+      "viewportWidth": 1920,
+      "maxContentWidth": 1920,
+      "hasHorizontalOverflow": false,
+      "overflowAmount": 0
+    },
+    "elementsBeyondViewport": 1,
+    "elementsBeyondDetail": [
+      {
+        "tag": "A",
+        "class": "skip-link",
+        "id": "",
+        "right": -9843.4375,
+        "left": -9999
+      }
+    ],
+    "status": "ISSUE"
+  },
+  {
+    "page": "product.html?id=modern-sofa",
+    "viewport": "1920x1080",
+    "url": "http://localhost:8000/product.html?id=modern-sofa",
+    "overflow": {
+      "viewportWidth": 1920,
+      "maxContentWidth": 1920,
+      "hasHorizontalOverflow": false,
+      "overflowAmount": 0
+    },
+    "elementsBeyondViewport": 1,
+    "elementsBeyondDetail": [
+      {
+        "tag": "A",
+        "class": "skip-link",
+        "id": "",
+        "right": -9843.4375,
+        "left": -9999
+      }
+    ],
+    "status": "ISSUE"
+  },
+  {
+    "page": "visualizer.html",
+    "viewport": "1920x1080",
+    "url": "http://localhost:8000/visualizer.html",
+    "status": "ERROR",
+    "error": "page.goto: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8000/visualizer.html\", waiting until \"load\"\u001b[22m\n"
+  },
+  {
+    "page": "quote.html",
+    "viewport": "1920x1080",
+    "url": "http://localhost:8000/quote.html",
+    "overflow": {
+      "viewportWidth": 1920,
+      "maxContentWidth": 1920,
+      "hasHorizontalOverflow": false,
+      "overflowAmount": 0
+    },
+    "elementsBeyondViewport": 1,
+    "elementsBeyondDetail": [
+      {
+        "tag": "A",
+        "class": "skip-link",
+        "id": "",
+        "right": -9843.4375,
+        "left": -9999
+      }
+    ],
+    "status": "ISSUE"
+  },
+  {
+    "page": "account.html",
+    "viewport": "1920x1080",
+    "url": "http://localhost:8000/account.html",
+    "overflow": {
+      "viewportWidth": 1920,
+      "maxContentWidth": 1920,
+      "hasHorizontalOverflow": false,
+      "overflowAmount": 0
+    },
+    "elementsBeyondViewport": 1,
+    "elementsBeyondDetail": [
+      {
+        "tag": "A",
+        "class": "skip-link",
+        "id": "",
+        "right": -9843.4375,
+        "left": -9999
+      }
+    ],
+    "status": "ISSUE"
+  },
+  {
+    "page": "admin-login.html",
+    "viewport": "1920x1080",
+    "url": "http://localhost:8000/admin-login.html",
+    "overflow": {
+      "viewportWidth": 1920,
+      "maxContentWidth": 1920,
+      "hasHorizontalOverflow": false,
+      "overflowAmount": 0
+    },
+    "elementsBeyondViewport": 1,
+    "elementsBeyondDetail": [
+      {
+        "tag": "A",
+        "class": "skip-link",
+        "id": "",
+        "right": -9843.4375,
+        "left": -9999
+      }
+    ],
+    "status": "ISSUE"
+  },
+  {
+    "page": "saved-designs.html",
+    "viewport": "1920x1080",
+    "url": "http://localhost:8000/saved-designs.html",
+    "overflow": {
+      "viewportWidth": 1920,
+      "maxContentWidth": 1920,
+      "hasHorizontalOverflow": false,
+      "overflowAmount": 0
+    },
+    "elementsBeyondViewport": 1,
+    "elementsBeyondDetail": [
+      {
+        "tag": "A",
+        "class": "skip-link",
+        "id": "",
+        "right": -9843.4375,
+        "left": -9999
+      }
+    ],
+    "status": "ISSUE"
+  },
+  {
+    "page": "wishlist.html",
+    "viewport": "1920x1080",
+    "url": "http://localhost:8000/wishlist.html",
+    "overflow": {
+      "viewportWidth": 1920,
+      "maxContentWidth": 1920,
+      "hasHorizontalOverflow": false,
+      "overflowAmount": 0
+    },
+    "elementsBeyondViewport": 1,
+    "elementsBeyondDetail": [
+      {
+        "tag": "A",
+        "class": "skip-link",
+        "id": "",
+        "right": -9843.4375,
+        "left": -9999
+      }
+    ],
+    "status": "ISSUE"
+  },
+  {
+    "page": "profile.html",
+    "viewport": "1920x1080",
+    "url": "http://localhost:8000/profile.html",
+    "overflow": {
+      "viewportWidth": 1920,
+      "maxContentWidth": 1920,
+      "hasHorizontalOverflow": false,
+      "overflowAmount": 0
+    },
+    "elementsBeyondViewport": 1,
+    "elementsBeyondDetail": [
+      {
+        "tag": "A",
+        "class": "skip-link",
+        "id": "",
+        "right": -9843.4375,
+        "left": -9999
+      }
+    ],
+    "status": "ISSUE"
+  }
+]

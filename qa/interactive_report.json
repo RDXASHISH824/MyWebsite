@@ -1,0 +1,262 @@
+[
+  {
+    "step": "load_homepage",
+    "status": "success",
+    "consoleErrors": [],
+    "networkFailures": [],
+    "screenshot": "C:\\Users\\Asus\\OneDrive\\Desktop\\MyWebsite\\qa\\interactive_screenshots\\homepage.png"
+  },
+  {
+    "step": "nav_0_Home",
+    "status": "success",
+    "url": "http://localhost:8000/#home",
+    "consoleErrors": [],
+    "networkFailures": [],
+    "screenshot": "C:\\Users\\Asus\\OneDrive\\Desktop\\MyWebsite\\qa\\interactive_screenshots\\nav_0_Home.png"
+  },
+  {
+    "step": "nav_1_About",
+    "status": "success",
+    "url": "http://localhost:8000/#about",
+    "consoleErrors": [],
+    "networkFailures": [],
+    "screenshot": "C:\\Users\\Asus\\OneDrive\\Desktop\\MyWebsite\\qa\\interactive_screenshots\\nav_1_About.png"
+  },
+  {
+    "step": "nav_2_Services",
+    "status": "success",
+    "url": "http://localhost:8000/#services",
+    "consoleErrors": [],
+    "networkFailures": [],
+    "screenshot": "C:\\Users\\Asus\\OneDrive\\Desktop\\MyWebsite\\qa\\interactive_screenshots\\nav_2_Services.png"
+  },
+  {
+    "step": "nav_3_Furniture",
+    "status": "success",
+    "url": "http://localhost:8000/furniture.html",
+    "consoleErrors": [],
+    "networkFailures": [],
+    "screenshot": "C:\\Users\\Asus\\OneDrive\\Desktop\\MyWebsite\\qa\\interactive_screenshots\\nav_3_Furniture.png"
+  },
+  {
+    "step": "nav_4_Sofas_&_Seating",
+    "status": "success",
+    "url": "http://localhost:8000/furniture.html?category=sofas-seating#products",
+    "consoleErrors": [],
+    "networkFailures": [],
+    "screenshot": "C:\\Users\\Asus\\OneDrive\\Desktop\\MyWebsite\\qa\\interactive_screenshots\\nav_4_Sofas_&_Seating.png"
+  },
+  {
+    "step": "nav_5_Beds_&_Bedroom_Furniture",
+    "status": "success",
+    "url": "http://localhost:8000/furniture.html?category=beds-bedroom#products",
+    "consoleErrors": [],
+    "networkFailures": [],
+    "screenshot": "C:\\Users\\Asus\\OneDrive\\Desktop\\MyWebsite\\qa\\interactive_screenshots\\nav_5_Beds_&_Bedroom_Furniture.png"
+  },
+  {
+    "step": "nav_6_Wardrobes_&_Storage",
+    "status": "success",
+    "url": "http://localhost:8000/furniture.html?category=wardrobes-storage#products",
+    "consoleErrors": [],
+    "networkFailures": [],
+    "screenshot": "C:\\Users\\Asus\\OneDrive\\Desktop\\MyWebsite\\qa\\interactive_screenshots\\nav_6_Wardrobes_&_Storage.png"
+  },
+  {
+    "step": "nav_7_Dining_Tables_&_Chairs",
+    "status": "success",
+    "url": "http://localhost:8000/furniture.html?category=dining-tables-chairs#products",
+    "consoleErrors": [],
+    "networkFailures": [],
+    "screenshot": "C:\\Users\\Asus\\OneDrive\\Desktop\\MyWebsite\\qa\\interactive_screenshots\\nav_7_Dining_Tables_&_Chairs.png"
+  },
+  {
+    "step": "nav_8_TV_Units_&_Living_Room_Furniture",
+    "status": "success",
+    "url": "http://localhost:8000/furniture.html?category=tv-units-living#products",
+    "consoleErrors": [],
+    "networkFailures": [],
+    "screenshot": "C:\\Users\\Asus\\OneDrive\\Desktop\\MyWebsite\\qa\\interactive_screenshots\\nav_8_TV_Units_&_Living_Room_Furniture.png"
+  },
+  {
+    "step": "nav_9_Modular_Kitchen_Furniture",
+    "status": "success",
+    "url": "http://localhost:8000/furniture.html?category=modular-kitchen#products",
+    "consoleErrors": [],
+    "networkFailures": [],
+    "screenshot": "C:\\Users\\Asus\\OneDrive\\Desktop\\MyWebsite\\qa\\interactive_screenshots\\nav_9_Modular_Kitchen_Furniture.png"
+  },
+  {
+    "step": "nav_10_Custom_Furniture",
+    "status": "success",
+    "url": "http://localhost:8000/furniture.html?category=custom-furniture#products",
+    "consoleErrors": [],
+    "networkFailures": [],
+    "screenshot": "C:\\Users\\Asus\\OneDrive\\Desktop\\MyWebsite\\qa\\interactive_screenshots\\nav_10_Custom_Furniture.png"
+  },
+  {
+    "step": "nav_11_Custom_Carpentry",
+    "status": "success",
+    "url": "http://localhost:8000/#custom-work",
+    "consoleErrors": [],
+    "networkFailures": [],
+    "screenshot": "C:\\Users\\Asus\\OneDrive\\Desktop\\MyWebsite\\qa\\interactive_screenshots\\nav_11_Custom_Carpentry.png"
+  },
+  {
+    "step": "nav_12_Our_Process",
+    "status": "success",
+    "url": "http://localhost:8000/#process",
+    "consoleErrors": [],
+    "networkFailures": [],
+    "screenshot": "C:\\Users\\Asus\\OneDrive\\Desktop\\MyWebsite\\qa\\interactive_screenshots\\nav_12_Our_Process.png"
+  },
+  {
+    "step": "nav_13_Gallery",
+    "status": "success",
+    "url": "http://localhost:8000/#gallery",
+    "consoleErrors": [],
+    "networkFailures": [],
+    "screenshot": "C:\\Users\\Asus\\OneDrive\\Desktop\\MyWebsite\\qa\\interactive_screenshots\\nav_13_Gallery.png"
+  },
+  {
+    "step": "nav_14_Contact",
+    "status": "success",
+    "url": "http://localhost:8000/#contact",
+    "consoleErrors": [],
+    "networkFailures": [],
+    "screenshot": "C:\\Users\\Asus\\OneDrive\\Desktop\\MyWebsite\\qa\\interactive_screenshots\\nav_14_Contact.png"
+  },
+  {
+    "step": "nav_15_Sign_In",
+    "status": "success",
+    "url": "http://localhost:8000/account.html",
+    "consoleErrors": [],
+    "networkFailures": [],
+    "screenshot": "C:\\Users\\Asus\\OneDrive\\Desktop\\MyWebsite\\qa\\interactive_screenshots\\nav_15_Sign_In.png"
+  },
+  {
+    "step": "nav_16_Sign_In_/_Create_Account",
+    "status": "success",
+    "url": "http://localhost:8000/account.html",
+    "consoleErrors": [],
+    "networkFailures": [],
+    "screenshot": "C:\\Users\\Asus\\OneDrive\\Desktop\\MyWebsite\\qa\\interactive_screenshots\\nav_16_Sign_In_\\_Create_Account.png"
+  },
+  {
+    "step": "nav_17_My_Profile",
+    "status": "success",
+    "url": "http://localhost:8000/profile.html",
+    "consoleErrors": [],
+    "networkFailures": [],
+    "screenshot": "C:\\Users\\Asus\\OneDrive\\Desktop\\MyWebsite\\qa\\interactive_screenshots\\nav_17_My_Profile.png"
+  },
+  {
+    "step": "nav_18_My_Wishlist",
+    "status": "success",
+    "url": "http://localhost:8000/wishlist.html",
+    "consoleErrors": [],
+    "networkFailures": [],
+    "screenshot": "C:\\Users\\Asus\\OneDrive\\Desktop\\MyWebsite\\qa\\interactive_screenshots\\nav_18_My_Wishlist.png"
+  },
+  {
+    "step": "nav_19_Saved_Designs",
+    "status": "success",
+    "url": "http://localhost:8000/saved-designs.html",
+    "consoleErrors": [],
+    "networkFailures": [],
+    "screenshot": "C:\\Users\\Asus\\OneDrive\\Desktop\\MyWebsite\\qa\\interactive_screenshots\\nav_19_Saved_Designs.png"
+  },
+  {
+    "step": "nav_20_Request_a_Quote",
+    "status": "success",
+    "url": "http://localhost:8000/quote.html",
+    "consoleErrors": [],
+    "networkFailures": [],
+    "screenshot": "C:\\Users\\Asus\\OneDrive\\Desktop\\MyWebsite\\qa\\interactive_screenshots\\nav_20_Request_a_Quote.png"
+  },
+  {
+    "step": "load_furniture",
+    "status": "success",
+    "consoleErrors": [],
+    "networkFailures": [],
+    "screenshot": "C:\\Users\\Asus\\OneDrive\\Desktop\\MyWebsite\\qa\\interactive_screenshots\\furniture_page.png"
+  },
+  {
+    "step": "open_product_from_catalog",
+    "status": "success",
+    "url": "http://localhost:8000/product.html?id=modern-sofa",
+    "consoleErrors": [],
+    "networkFailures": [],
+    "screenshot": "C:\\Users\\Asus\\OneDrive\\Desktop\\MyWebsite\\qa\\interactive_screenshots\\product_from_catalog.png"
+  },
+  {
+    "step": "load_product",
+    "status": "success",
+    "consoleErrors": [],
+    "networkFailures": [],
+    "screenshot": "C:\\Users\\Asus\\OneDrive\\Desktop\\MyWebsite\\qa\\interactive_screenshots\\product_page.png"
+  },
+  {
+    "step": "product_back_click",
+    "status": "success",
+    "consoleErrors": [],
+    "networkFailures": [],
+    "screenshot": "C:\\Users\\Asus\\OneDrive\\Desktop\\MyWebsite\\qa\\interactive_screenshots\\product_back_clicked.png"
+  },
+  {
+    "step": "load_visualizer",
+    "status": "success",
+    "consoleErrors": [],
+    "networkFailures": [],
+    "screenshot": "C:\\Users\\Asus\\OneDrive\\Desktop\\MyWebsite\\qa\\interactive_screenshots\\visualizer_page.png"
+  },
+  {
+    "step": "load_quote",
+    "status": "success",
+    "consoleErrors": [],
+    "networkFailures": [],
+    "screenshot": "C:\\Users\\Asus\\OneDrive\\Desktop\\MyWebsite\\qa\\interactive_screenshots\\quote_page.png"
+  },
+  {
+    "step": "quote_submit",
+    "status": "success",
+    "consoleErrors": [],
+    "networkFailures": [],
+    "screenshot": "C:\\Users\\Asus\\OneDrive\\Desktop\\MyWebsite\\qa\\interactive_screenshots\\quote_submit.png"
+  },
+  {
+    "step": "load_account",
+    "status": "success",
+    "consoleErrors": [],
+    "networkFailures": [],
+    "screenshot": "C:\\Users\\Asus\\OneDrive\\Desktop\\MyWebsite\\qa\\interactive_screenshots\\account_page.png"
+  },
+  {
+    "step": "account_login_attempt",
+    "status": "success",
+    "consoleErrors": [],
+    "networkFailures": [],
+    "screenshot": "C:\\Users\\Asus\\OneDrive\\Desktop\\MyWebsite\\qa\\interactive_screenshots\\account_login_attempt.png"
+  },
+  {
+    "step": "load_wishlist",
+    "status": "success",
+    "consoleErrors": [],
+    "networkFailures": [],
+    "screenshot": "C:\\Users\\Asus\\OneDrive\\Desktop\\MyWebsite\\qa\\interactive_screenshots\\wishlist_page.png"
+  },
+  {
+    "step": "load_admin_login",
+    "status": "success",
+    "consoleErrors": [],
+    "networkFailures": [],
+    "screenshot": "C:\\Users\\Asus\\OneDrive\\Desktop\\MyWebsite\\qa\\interactive_screenshots\\admin_login_page.png"
+  },
+  {
+    "step": "admin_login_attempt",
+    "status": "success",
+    "consoleErrors": [],
+    "networkFailures": [],
+    "screenshot": "C:\\Users\\Asus\\OneDrive\\Desktop\\MyWebsite\\qa\\interactive_screenshots\\admin_login_attempt.png"
+  }
+]

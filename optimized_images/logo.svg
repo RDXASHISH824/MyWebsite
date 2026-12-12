@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 200" width="800" height="200">
+  <defs>
+    <style>
+      .gold { fill: #D4AF37; }
+      .black { fill: #080808; }
+      .tag { fill: #C9A45C; }
+    </style>
+  </defs>
+
+  <!-- Architectural HP monogram: H + P sharing a roofline -->
+  <g class="gold">
+    <!-- Roofline triangle spanning the monogram -->
+    <polygon points="120,20 200,8 280,20" />
+    <!-- H left vertical -->
+    <rect x="128" y="22" width="22" height="118" />
+    <!-- H right vertical -->
+    <rect x="230" y="22" width="22" height="118" />
+    <!-- H crossbar -->
+    <rect x="128" y="72" width="124" height="18" />
+    <!-- P vertical stem (shares H right column alignment) -->
+    <rect x="240" y="22" width="22" height="118" />
+    <!-- P bowl - doorway arch -->
+    <path d="M262,22 H336 A36,36 0 0 1 336,94 H262 Z" />
+    <!-- P inner cutout -->
+    <path d="M272,32 H326 A24,24 0 0 1 326,80 H272 Z" fill="#080808" />
+  </g>
+
+  <!-- Wordmark -->
+  <g class="black">
+    <text x="380" y="92" font-family="Georgia, 'Times New Roman', serif"
+          font-size="64" font-weight="700" letter-spacing="6">HP INTERIORS</text>
+  </g>
+
+  <!-- Tagline -->
+  <g class="tag">
+    <text x="380" y="130" font-family="Arial, Helvetica, sans-serif"
+          font-size="15" font-weight="700" letter-spacing="5">CRAFTING SPACES  ·  CREATING DREAMS</text>
+  </g>
+</svg>

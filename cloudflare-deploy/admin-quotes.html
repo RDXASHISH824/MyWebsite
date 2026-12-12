@@ -1,0 +1,46 @@
+﻿<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Admin quote management page for HP INTERIORS."><meta name="robots" content="noindex, nofollow, noarchive"><title>Admin Quotes | HP INTERIORS</title><link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png"><link rel="stylesheet" href="style.css"></head>
+<body class="admin-body">
+<a href="#adminMain" class="skip-link">Skip to content</a>
+<header class="admin-header"><a href="index.html#home" class="logo"><img src="optimized_images/logo-icon.webp" alt="HP INTERIORS" loading="eager"><span>HP INTERIORS</span></a>
+<nav class="admin-nav"><a href="admin.html">Dashboard</a><a href="admin-customers.html">Customers</a><a href="admin-inquiries.html">Inquiries</a><a href="admin-quotes.html" aria-current="page">Quotes</a><a href="admin-activity.html">Activity</a><a href="#" id="logout">Logout</a></nav></header>
+<main id="adminMain" class="admin-main"><div id="msg" class="acct-msg" hidden></div><h1>Quotation <span style="color:var(--gold)">Management</span></h1>
+<p class="acct-note">Quote requests from the same inquiry records. No prices invented or promised automatically. Administrators only.</p>
+<div class="admin-filters"><input id="q" type="search" placeholder="Search" aria-label="Search quote requests"><select id="status" aria-label="Filter by status"><option value="">All statuses</option><option>new</option><option>reviewing</option><option>contacted</option><option>quotation_sent</option><option>completed</option><option>closed</option><option>spam</option></select><button class="button" id="search" type="button">Search</button></div>
+<div id="detail" class="acct-card" hidden></div>
+<section class="acct-card" style="margin-top:14px"><div id="list"></div></section>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="js/supabase-config.js"></script><script src="js/supabase-client.js"></script><script src="js/admin-auth.js"></script><script src="js/admin.js"></script>
+<script>(async()=>{
+const msg=document.getElementById('msg'),A=HP_ADMIN,esc=HP_ACCOUNT.esc; const admin=await A.requireAdminPage(msg); if(!admin) return;
+document.getElementById('logout').onclick=async e=>{e.preventDefault(); await HP_SUPABASE.getClient().auth.signOut(); location.href='admin-login.html';};
+async function load(){
+  const d=await A.api('quotes',{query:{q:q.value,status:status.value}}); const rows=d.inquiries||[];
+  document.getElementById('list').innerHTML=rows.length?`<table class="acct-table"><thead><tr><th>Date</th><th>Customer</th><th>Category/Product</th><th>Status</th><th></th></tr></thead><tbody>${rows.map(r=>`<tr><td>${A.fmtDate(r.created_at)}</td><td>${esc(r.customer_name)}</td><td>${esc(r.product_category||'-')}</td><td>${esc(r.status)}</td><td><button class="button" data-open="${esc(r.id)}">Open</button></td></tr>`).join('')}</tbody></table>`:'<p class="acct-note">No quote requests found.</p>';
+  document.querySelectorAll('[data-open]').forEach(b=>b.onclick=()=>openQuote(b.dataset.open));
+}
+async function openQuote(id){
+  const d=await A.api('inquiry',{query:{id}}); const r=d.inquiry; if(!r) return;
+  const wa=A.waContact(r.contact,`Hello ${r.customer_name}, this is HP INTERIORS following up on your quotation request (${r.product_category||'furniture/interior'}). Reference: ${r.id}`);
+  document.getElementById('detail').hidden=false;
+  document.getElementById('detail').innerHTML=`<h2>Quote Request ${esc(r.id)}</h2>
+  <div class="admin-detail-grid"><div><strong>Customer</strong><p>${esc(r.customer_name)}</p></div><div><strong>Contact</strong><p>${esc(r.contact)}</p></div><div><strong>Product/Category</strong><p>${esc(r.product_category||'-')}</p></div><div><strong>Status</strong><p>${esc(r.status)}</p></div></div>
+  <p><strong>Customer requirements</strong></p><p class="acct-note" style="white-space:pre-wrap">${esc(r.description||'')}</p>
+  ${d.saved_design?`<p><strong>Saved configuration details</strong></p><pre class="admin-pre">${esc(JSON.stringify(d.saved_design,null,2))}</pre>`:''}
+  <div class="admin-filters" style="margin-top:12px"><select id="newStatus" aria-label="Update quote status">${['new','reviewing','contacted','quotation_sent','completed','closed','spam'].map(s=>`<option value="${s}" ${s===r.status?'selected':''}>${s}</option>`).join('')}</select><button class="premium-button" id="saveStatus" type="button">Save Status</button><a class="button whatsapp-button" href="${wa}" target="_blank" rel="noopener">WhatsApp Customer</a><a class="button" href="admin-inquiries.html?id=${encodeURIComponent(r.id)}">Full Inquiry</a></div>
+  <h3 style="margin-top:16px">Internal Notes / Follow-up</h3><div id="notes">${(d.notes||[]).map(n=>`<div class="admin-note"><div class="acct-note">${A.fmtDate(n.created_at)}</div><div style="white-space:pre-wrap">${esc(n.note)}</div></div>`).join('')||'<p class="acct-note">No internal notes.</p>'}</div>
+  <label for="noteText">Add internal note</label><textarea id="noteText" rows="3" maxlength="4000" placeholder="Quotation/follow-up notes (internal only)" aria-label="Add internal note"></textarea><button class="button" id="addNote" type="button">Add Note</button>`;
+  document.getElementById('saveStatus').onclick=async()=>{ try{ await A.api('update_inquiry',{method:'POST',body:{id:r.id,status:document.getElementById('newStatus').value}}); HP_ACCOUNT.msg(msg,'ok','Status updated.'); await openQuote(r.id); await load(); }catch(e){ HP_ACCOUNT.msg(msg,'error',e.message);} };
+  document.getElementById('addNote').onclick=async()=>{ const note=document.getElementById('noteText').value.trim(); if(!note) return; try{ await A.api('add_note',{method:'POST',body:{inquiry_id:r.id,note}}); await openQuote(r.id);}catch(e){ HP_ACCOUNT.msg(msg,'error',e.message);} };
+}
+document.getElementById('search').onclick=load; await load();
+})();</script><footer class="site-footer">
+  <div class="footer-content">
+    <div class="footer-brand"><h2>HP <span>INTERIORS</span></h2></div>
+    <div class="footer-contact"><p>📞 9657826473</p><a href="https://wa.me/919657826473" target="_blank" rel="noopener">WhatsApp Us</a></div>
+  </div>
+  <div class="footer-bottom"><p>© 2026 HP INTERIORS. All Rights Reserved.</p></div>
+</footer>
+</body></html>

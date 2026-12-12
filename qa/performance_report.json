@@ -1,0 +1,503 @@
+[
+  {
+    "page": "index.html",
+    "url": "http://localhost:8000/",
+    "measuredLoadTimeMs": 3440,
+    "navigation": {
+      "domContentLoadedMs": 3404,
+      "loadTimeMs": 3408,
+      "ttfbMs": 4,
+      "domReadyMs": 3393
+    },
+    "lcp": null,
+    "cls": 0,
+    "tbt": 0,
+    "totalWeightBytes": 2799398,
+    "imgWeightBytes": 47558,
+    "jsWeightBytes": 261050,
+    "cssWeightBytes": 105828,
+    "fontWeightBytes": 0,
+    "requestCount": 12,
+    "renderBlockingCount": 8,
+    "largestAssets": [
+      {
+        "name": "interior-bg.png",
+        "type": "css",
+        "size": 2378403,
+        "duration": 403
+      },
+      {
+        "name": "supabase-js@2",
+        "type": "script",
+        "size": 221709,
+        "duration": 3339
+      },
+      {
+        "name": "style.css",
+        "type": "link",
+        "size": 105828,
+        "duration": 37
+      },
+      {
+        "name": "interior.jpg",
+        "type": "img",
+        "size": 43844,
+        "duration": 6
+      },
+      {
+        "name": "script.js",
+        "type": "script",
+        "size": 19006,
+        "duration": 46
+      }
+    ],
+    "consoleErrors": [],
+    "status": "OK"
+  },
+  {
+    "page": "furniture.html",
+    "url": "http://localhost:8000/furniture.html",
+    "measuredLoadTimeMs": 3741,
+    "navigation": {
+      "domContentLoadedMs": 3681,
+      "loadTimeMs": 3688,
+      "ttfbMs": 6,
+      "domReadyMs": 3664
+    },
+    "lcp": null,
+    "cls": 0,
+    "tbt": 0,
+    "totalWeightBytes": 2805973,
+    "imgWeightBytes": 2432536,
+    "jsWeightBytes": 261050,
+    "cssWeightBytes": 105828,
+    "fontWeightBytes": 0,
+    "requestCount": 19,
+    "renderBlockingCount": 8,
+    "largestAssets": [
+      {
+        "name": "wardrobe.webp",
+        "type": "img",
+        "size": 881094,
+        "duration": 89
+      },
+      {
+        "name": "sofa.webp",
+        "type": "img",
+        "size": 621894,
+        "duration": 77
+      },
+      {
+        "name": "bed.webp",
+        "type": "img",
+        "size": 239876,
+        "duration": 51
+      },
+      {
+        "name": "supabase-js@2",
+        "type": "script",
+        "size": 221709,
+        "duration": 3587
+      },
+      {
+        "name": "interior-bg.webp",
+        "type": "img",
+        "size": 193000,
+        "duration": 87
+      }
+    ],
+    "consoleErrors": [],
+    "status": "OK"
+  },
+  {
+    "page": "product.html?id=modern-sofa",
+    "url": "http://localhost:8000/product.html?id=modern-sofa",
+    "status": "ERROR",
+    "error": "page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8000/product.html?id=modern-sofa\", waiting until \"load\"\u001b[22m\n"
+  },
+  {
+    "page": "visualizer.html",
+    "url": "http://localhost:8000/visualizer.html",
+    "measuredLoadTimeMs": 11539,
+    "navigation": {
+      "domContentLoadedMs": 11488,
+      "loadTimeMs": 11522,
+      "ttfbMs": 2,
+      "domReadyMs": 9918
+    },
+    "lcp": null,
+    "cls": 0,
+    "tbt": 0,
+    "totalWeightBytes": 1356218,
+    "imgWeightBytes": 3714,
+    "jsWeightBytes": 1240117,
+    "cssWeightBytes": 105828,
+    "fontWeightBytes": 0,
+    "requestCount": 13,
+    "renderBlockingCount": 11,
+    "largestAssets": [
+      {
+        "name": "model-viewer.min.js",
+        "type": "script",
+        "size": 955556,
+        "duration": 10702
+      },
+      {
+        "name": "supabase-js@2",
+        "type": "script",
+        "size": 221709,
+        "duration": 9875
+      },
+      {
+        "name": "style.css",
+        "type": "link",
+        "size": 105828,
+        "duration": 32
+      },
+      {
+        "name": "script.js",
+        "type": "script",
+        "size": 19006,
+        "duration": 67
+      },
+      {
+        "name": "visualizer-data.js",
+        "type": "script",
+        "size": 12846,
+        "duration": 51
+      }
+    ],
+    "consoleErrors": [],
+    "status": "OK"
+  },
+  {
+    "page": "quote.html",
+    "url": "http://localhost:8000/quote.html",
+    "measuredLoadTimeMs": 1240,
+    "navigation": {
+      "domContentLoadedMs": 1220,
+      "loadTimeMs": 1224,
+      "ttfbMs": 2,
+      "domReadyMs": 1204
+    },
+    "lcp": null,
+    "cls": 0,
+    "tbt": 0,
+    "totalWeightBytes": 367465,
+    "imgWeightBytes": 3714,
+    "jsWeightBytes": 251364,
+    "cssWeightBytes": 105828,
+    "fontWeightBytes": 0,
+    "requestCount": 8,
+    "renderBlockingCount": 6,
+    "largestAssets": [
+      {
+        "name": "supabase-js@2",
+        "type": "script",
+        "size": 221709,
+        "duration": 1154
+      },
+      {
+        "name": "style.css",
+        "type": "link",
+        "size": 105828,
+        "duration": 23
+      },
+      {
+        "name": "script.js",
+        "type": "script",
+        "size": 19006,
+        "duration": 54
+      },
+      {
+        "name": "account.js",
+        "type": "script",
+        "size": 9286,
+        "duration": 54
+      },
+      {
+        "name": "favicon.ico",
+        "type": "other",
+        "size": 6559,
+        "duration": 4
+      }
+    ],
+    "consoleErrors": [],
+    "status": "OK"
+  },
+  {
+    "page": "account.html",
+    "url": "http://localhost:8000/account.html",
+    "measuredLoadTimeMs": 4858,
+    "navigation": {
+      "domContentLoadedMs": 4274,
+      "loadTimeMs": 4829,
+      "ttfbMs": 9,
+      "domReadyMs": 4257
+    },
+    "lcp": null,
+    "cls": 0,
+    "tbt": 0,
+    "totalWeightBytes": 367465,
+    "imgWeightBytes": 3714,
+    "jsWeightBytes": 251364,
+    "cssWeightBytes": 105828,
+    "fontWeightBytes": 0,
+    "requestCount": 8,
+    "renderBlockingCount": 6,
+    "largestAssets": [
+      {
+        "name": "supabase-js@2",
+        "type": "script",
+        "size": 221709,
+        "duration": 4180
+      },
+      {
+        "name": "style.css",
+        "type": "link",
+        "size": 105828,
+        "duration": 33
+      },
+      {
+        "name": "script.js",
+        "type": "script",
+        "size": 19006,
+        "duration": 43
+      },
+      {
+        "name": "account.js",
+        "type": "script",
+        "size": 9286,
+        "duration": 43
+      },
+      {
+        "name": "favicon.ico",
+        "type": "other",
+        "size": 6559,
+        "duration": 13
+      }
+    ],
+    "consoleErrors": [],
+    "status": "OK"
+  },
+  {
+    "page": "admin-login.html",
+    "url": "http://localhost:8000/admin-login.html",
+    "measuredLoadTimeMs": 3005,
+    "navigation": {
+      "domContentLoadedMs": 2982,
+      "loadTimeMs": 2986,
+      "ttfbMs": 17,
+      "domReadyMs": 2966
+    },
+    "lcp": null,
+    "cls": 0,
+    "tbt": 0,
+    "totalWeightBytes": 350598,
+    "imgWeightBytes": 3714,
+    "jsWeightBytes": 234497,
+    "cssWeightBytes": 105828,
+    "fontWeightBytes": 0,
+    "requestCount": 8,
+    "renderBlockingCount": 6,
+    "largestAssets": [
+      {
+        "name": "supabase-js@2",
+        "type": "script",
+        "size": 221709,
+        "duration": 2858
+      },
+      {
+        "name": "style.css",
+        "type": "link",
+        "size": 105828,
+        "duration": 29
+      },
+      {
+        "name": "account.js",
+        "type": "script",
+        "size": 9286,
+        "duration": 33
+      },
+      {
+        "name": "favicon.ico",
+        "type": "other",
+        "size": 6559,
+        "duration": 6
+      },
+      {
+        "name": "logo-icon.webp",
+        "type": "img",
+        "size": 3714,
+        "duration": 32
+      }
+    ],
+    "consoleErrors": [],
+    "status": "OK"
+  },
+  {
+    "page": "saved-designs.html",
+    "url": "http://localhost:8000/saved-designs.html",
+    "measuredLoadTimeMs": 4248,
+    "navigation": {
+      "domContentLoadedMs": 225,
+      "loadTimeMs": 235,
+      "ttfbMs": 5,
+      "domReadyMs": 220
+    },
+    "lcp": null,
+    "cls": 0,
+    "tbt": 0,
+    "totalWeightBytes": 367465,
+    "imgWeightBytes": 3714,
+    "jsWeightBytes": 251364,
+    "cssWeightBytes": 105828,
+    "fontWeightBytes": 0,
+    "requestCount": 17,
+    "renderBlockingCount": 6,
+    "largestAssets": [
+      {
+        "name": "supabase-js@2",
+        "type": "script",
+        "size": 221709,
+        "duration": 0
+      },
+      {
+        "name": "style.css",
+        "type": "link",
+        "size": 105828,
+        "duration": 28
+      },
+      {
+        "name": "script.js",
+        "type": "script",
+        "size": 19006,
+        "duration": 48
+      },
+      {
+        "name": "account.js",
+        "type": "script",
+        "size": 9286,
+        "duration": 48
+      },
+      {
+        "name": "favicon.ico",
+        "type": "other",
+        "size": 6559,
+        "duration": 17
+      }
+    ],
+    "consoleErrors": [],
+    "status": "OK"
+  },
+  {
+    "page": "wishlist.html",
+    "url": "http://localhost:8000/wishlist.html",
+    "measuredLoadTimeMs": 4552,
+    "navigation": {
+      "domContentLoadedMs": 82,
+      "loadTimeMs": 150,
+      "ttfbMs": 2,
+      "domReadyMs": 76
+    },
+    "lcp": null,
+    "cls": 0,
+    "tbt": 0,
+    "totalWeightBytes": 367465,
+    "imgWeightBytes": 3714,
+    "jsWeightBytes": 251364,
+    "cssWeightBytes": 105828,
+    "fontWeightBytes": 0,
+    "requestCount": 17,
+    "renderBlockingCount": 6,
+    "largestAssets": [
+      {
+        "name": "supabase-js@2",
+        "type": "script",
+        "size": 221709,
+        "duration": 0
+      },
+      {
+        "name": "style.css",
+        "type": "link",
+        "size": 105828,
+        "duration": 13
+      },
+      {
+        "name": "script.js",
+        "type": "script",
+        "size": 19006,
+        "duration": 26
+      },
+      {
+        "name": "account.js",
+        "type": "script",
+        "size": 9286,
+        "duration": 24
+      },
+      {
+        "name": "favicon.ico",
+        "type": "other",
+        "size": 6559,
+        "duration": 13
+      }
+    ],
+    "consoleErrors": [],
+    "status": "OK"
+  },
+  {
+    "page": "profile.html",
+    "url": "http://localhost:8000/profile.html",
+    "measuredLoadTimeMs": 3353,
+    "navigation": {
+      "domContentLoadedMs": 254,
+      "loadTimeMs": 260,
+      "ttfbMs": 1,
+      "domReadyMs": 249
+    },
+    "lcp": null,
+    "cls": 0,
+    "tbt": 0,
+    "totalWeightBytes": 367465,
+    "imgWeightBytes": 3714,
+    "jsWeightBytes": 251364,
+    "cssWeightBytes": 105828,
+    "fontWeightBytes": 0,
+    "requestCount": 16,
+    "renderBlockingCount": 6,
+    "largestAssets": [
+      {
+        "name": "supabase-js@2",
+        "type": "script",
+        "size": 221709,
+        "duration": 0
+      },
+      {
+        "name": "style.css",
+        "type": "link",
+        "size": 105828,
+        "duration": 31
+      },
+      {
+        "name": "script.js",
+        "type": "script",
+        "size": 19006,
+        "duration": 38
+      },
+      {
+        "name": "account.js",
+        "type": "script",
+        "size": 9286,
+        "duration": 38
+      },
+      {
+        "name": "favicon.ico",
+        "type": "other",
+        "size": 6559,
+        "duration": 17
+      }
+    ],
+    "consoleErrors": [],
+    "status": "OK"
+  }
+]

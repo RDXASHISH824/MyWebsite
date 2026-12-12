@@ -1,0 +1,36 @@
+﻿<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Admin login page for HP INTERIORS business management."><meta name="robots" content="noindex, nofollow, noarchive"><title>Admin Login | HP INTERIORS</title><link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png"><link rel="stylesheet" href="style.css"></head>
+<body class="admin-body">
+<a href="#adminMain" class="skip-link">Skip to content</a>
+<header class="admin-header"><a href="index.html#home" class="logo"><img src="optimized_images/logo-icon.webp" alt="HP INTERIORS" loading="eager"><span>HP INTERIORS</span></a><span class="admin-badge">Administration</span></header>
+<main id="adminMain" class="acct-page section"><p class="eyebrow">SECURE ACCESS</p><h1>Administrator <span>Login</span></h1>
+<p class="section-intro">Authenticated via Supabase Auth and verified against the owner-managed <code>admin_users</code> allowlist. Ordinary customer accounts are rejected.</p>
+<div id="msg" class="acct-msg" hidden></div>
+<form id="login" class="acct-card acct-form" style="max-width:520px"><label for="email">Admin email</label><input id="email" type="email" required autocomplete="username"><label for="password">Password</label><input id="password" type="password" required autocomplete="current-password"><button class="premium-button" type="submit">Sign In</button></form>
+<p class="acct-note">No public admin registration. First administrator must be added by a trusted owner-controlled SQL/setup process (see <code>ADMIN_SETUP.md</code>). This page does not grant admin access by itself.</p>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="js/supabase-config.js"></script><script src="js/supabase-client.js"></script><script src="js/admin-auth.js"></script><script src="js/admin.js"></script>
+<script>(async()=>{
+const A=HP_ACCOUNT,msg=document.getElementById('msg');
+const ALLOWED_PAGES=['admin.html','admin-customers.html','admin-inquiries.html','admin-quotes.html','admin-activity.html'];
+function resolveNext(raw){
+  if(!raw)return 'admin.html';
+  try{
+    const u=new URL(raw,window.location.origin);
+    if(u.origin!==window.location.origin)return 'admin.html';
+    const b=u.pathname.split('/').pop();
+    return ALLOWED_PAGES.includes(b)?b:'admin.html';
+  }catch{return 'admin.html';}
+}
+const next=resolveNext(new URLSearchParams(location.search).get('next'));
+document.getElementById('login').onsubmit=async e=>{e.preventDefault(); if(!A.configured()){A.msg(msg,'warn','Supabase not configured.'); return;} const c=HP_SUPABASE.getClient(); const {error}=await c.auth.signInWithPassword({email:email.value,password:password.value}); if(error){A.msg(msg,'error',error.message); return;} try{ await HP_ADMIN.api('me'); location.href=next; } catch(er){ await c.auth.signOut(); A.msg(msg,'error',er.message.includes('Administrator')?'This account is authenticated but is not an administrator.':'Unable to verify administrator access: '+er.message); } };
+})();</script><footer class="site-footer">
+  <div class="footer-content">
+    <div class="footer-brand"><h2>HP <span>INTERIORS</span></h2></div>
+    <div class="footer-contact"><p>📞 9657826473</p><a href="https://wa.me/919657826473" target="_blank" rel="noopener">WhatsApp Us</a></div>
+  </div>
+  <div class="footer-bottom"><p>© 2026 HP INTERIORS. All Rights Reserved.</p></div>
+</footer>
+</body></html>

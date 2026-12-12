@@ -1,0 +1,33 @@
+# HP INTERIORS — robots.txt
+# Public pages allowed; private/admin/staging pages excluded.
+
+User-agent: *
+Allow: /index.html
+Allow: /furniture.html
+Allow: /product.html
+
+Disallow: /admin-login.html
+Disallow: /admin.html
+Disallow: /admin-customers.html
+Disallow: /admin-inquiries.html
+Disallow: /admin-quotes.html
+Disallow: /admin-activity.html
+Disallow: /netlify/
+Disallow: /supabase/
+Disallow: /models/
+Disallow: /model_previews/
+Disallow: /models_upgraded/
+Disallow: /model_previews_upgraded/
+Disallow: /models_task2_staging/
+Disallow: /model_previews_task2_staging/
+Disallow: /models_texture_test_v2/
+Disallow: /model_previews_texture_test_v2/
+Disallow: /textures_task2_staging/
+Disallow: /blender_scripts/
+Disallow: /blender_scripts_upgraded/
+Disallow: /blender_scripts_task2/
+Disallow: /*.json
+Disallow: /*.glb
+Disallow: /*.blend
+
+Sitemap: https://hpinteriors.com/sitemap.xml

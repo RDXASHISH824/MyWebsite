@@ -1,0 +1,18 @@
+{
+  "project": "HP INTERIORS",
+  "generated_with": "Blender 3.6.23 (procedural Python scripts)",
+  "note": "Models are original procedural concepts for visualization/catalogue integration. They are not claimed as manufactured HP INTERIORS products. Separate editable material slots are included per model; visualizer colour mapping depends on GLB material names and may require slot-name alignment in visualizer-data.js for full fidelity.",
+  "models": [
+    {"slug":"luxury-modular-sofa","name":"Luxury Modular Three-Seat Sofa","category":"Sofas & Seating","glb":"models/luxury-modular-sofa.glb","blend":"models/luxury-modular-sofa.blend","preview":"model_previews/luxury-modular-sofa.png","materials":["Upholstery","Legs","Frame"]},
+    {"slug":"curved-chaise-sofa","name":"Curved Chaise Sofa","category":"Sofas & Seating","glb":"models/curved-chaise-sofa.glb","blend":"models/curved-chaise-sofa.blend","preview":"model_previews/curved-chaise-sofa.png","materials":["Upholstery","Legs"]},
+    {"slug":"designer-armchair","name":"Designer Armchair","category":"Sofas & Seating","glb":"models/designer-armchair.glb","blend":"models/designer-armchair.blend","preview":"model_previews/designer-armchair.png","materials":["Upholstery","Legs"]},
+    {"slug":"upholstered-platform-bed","name":"Upholstered Platform Bed","category":"Beds & Bedroom Furniture","glb":"models/upholstered-platform-bed.glb","blend":"models/upholstered-platform-bed.blend","preview":"model_previews/upholstered-platform-bed.png","materials":["Headboard","Frame","Bedding"]},
+    {"slug":"modern-wingback-bed","name":"Modern Wingback Bed","category":"Beds & Bedroom Furniture","glb":"models/modern-wingback-bed.glb","blend":"models/modern-wingback-bed.blend","preview":"model_previews/modern-wingback-bed.png","materials":["Headboard","Frame","Bedding"]},
+    {"slug":"four-door-luxury-wardrobe","name":"Four-Door Luxury Wardrobe","category":"Wardrobes & Storage","glb":"models/four-door-luxury-wardrobe.glb","blend":"models/four-door-luxury-wardrobe.blend","preview":"model_previews/four-door-luxury-wardrobe.png","materials":["Shutters","Body","Handles"]},
+    {"slug":"three-panel-sliding-wardrobe","name":"Three-Panel Sliding Wardrobe","category":"Wardrobes & Storage","glb":"models/three-panel-sliding-wardrobe.glb","blend":"models/three-panel-sliding-wardrobe.blend","preview":"model_previews/three-panel-sliding-wardrobe.png","materials":["Shutters","Body","Handles"]},
+    {"slug":"six-seat-dining-set","name":"Six-Seat Dining Set","category":"Dining Tables & Chairs","glb":"models/six-seat-dining-set.glb","blend":"models/six-seat-dining-set.blend","preview":"model_previews/six-seat-dining-set.png","materials":["TableWood","SeatFabric"]},
+    {"slug":"floating-walnut-tv-unit","name":"Floating Walnut TV Unit","category":"TV Units & Living Room Furniture","glb":"models/floating-walnut-tv-unit.glb","blend":"models/floating-walnut-tv-unit.blend","preview":"model_previews/floating-walnut-tv-unit.png","materials":["Wood","FrontPanels","Hardware"]},
+    {"slug":"l-shaped-modular-kitchen","name":"Detailed L-Shaped Modular Kitchen","category":"Modular Kitchen Furniture","glb":"models/l-shaped-modular-kitchen.glb","blend":"models/l-shaped-modular-kitchen.blend","preview":"model_previews/l-shaped-modular-kitchen.png","materials":["CabinetBody","Shutters","Countertop","Backsplash"]},
+    {"slug":"premium-fluted-sideboard","name":"Premium Fluted Sideboard","category":"TV Units & Living Room Furniture","glb":"models/premium-fluted-sideboard.glb","blend":"models/premium-fluted-sideboard.blend","preview":"model_previews/premium-fluted-sideboard.png","materials":["Body","FlutedFront","Top","Handles"]}
+  ]
+}

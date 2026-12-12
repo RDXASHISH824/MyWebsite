@@ -1,0 +1,609 @@
+{
+  "engine": "PostgreSQL 18.7 (PGlite 0.5.17)",
+  "isolation": "PGlite in-process in-memory; no host/socket/connection-string; no external DB",
+  "pgcryptoSkipped": 1,
+  "migrations": [
+    {
+      "order": 1,
+      "file": "20261106_000001_customer_account_system.sql",
+      "stmts": 67,
+      "ok": 66,
+      "fail": 0,
+      "skip": 1,
+      "errs": [],
+      "pass": true
+    },
+    {
+      "order": 2,
+      "file": "20261106_000002_admin_system.sql",
+      "stmts": 38,
+      "ok": 38,
+      "fail": 0,
+      "skip": 0,
+      "errs": [],
+      "pass": true
+    },
+    {
+      "order": 3,
+      "file": "20261121_000003_inquiries_security_hardening.sql",
+      "stmts": 4,
+      "ok": 4,
+      "fail": 0,
+      "skip": 0,
+      "errs": [],
+      "pass": true
+    },
+    {
+      "order": 4,
+      "file": "20261122_000004_rate_limiting.sql",
+      "stmts": 12,
+      "ok": 12,
+      "fail": 0,
+      "skip": 0,
+      "errs": [],
+      "pass": true
+    },
+    {
+      "order": 5,
+      "file": "20261122_000005_rate_limit_atomic.sql",
+      "stmts": 4,
+      "ok": 4,
+      "fail": 0,
+      "skip": 0,
+      "errs": [],
+      "pass": true
+    },
+    {
+      "order": 6,
+      "file": "20261122_000006_saved_design_ownership.sql",
+      "stmts": 7,
+      "ok": 7,
+      "fail": 0,
+      "skip": 0,
+      "errs": [],
+      "pass": true
+    },
+    {
+      "order": 7,
+      "file": "20261122_000007_lock_inquiries_insert.sql",
+      "stmts": 4,
+      "ok": 4,
+      "fail": 0,
+      "skip": 0,
+      "errs": [],
+      "pass": true
+    }
+  ],
+  "summary": {
+    "total": 52,
+    "pass": 52,
+    "fail": 0
+  },
+  "bySection": {
+    "Setup": {
+      "total": 1,
+      "pass": 1,
+      "fail": 0
+    },
+    "Schema": {
+      "total": 6,
+      "pass": 6,
+      "fail": 0
+    },
+    "Functions": {
+      "total": 4,
+      "pass": 4,
+      "fail": 0
+    },
+    "Triggers": {
+      "total": 1,
+      "pass": 1,
+      "fail": 0
+    },
+    "RLS": {
+      "total": 8,
+      "pass": 8,
+      "fail": 0
+    },
+    "Grants": {
+      "total": 9,
+      "pass": 9,
+      "fail": 0
+    },
+    "Trigger": {
+      "total": 2,
+      "pass": 2,
+      "fail": 0
+    },
+    "InquirySec": {
+      "total": 7,
+      "pass": 7,
+      "fail": 0
+    },
+    "Ownership": {
+      "total": 4,
+      "pass": 4,
+      "fail": 0
+    },
+    "Admin": {
+      "total": 2,
+      "pass": 2,
+      "fail": 0
+    },
+    "RateLimit": {
+      "total": 8,
+      "pass": 8,
+      "fail": 0
+    }
+  },
+  "records": [
+    {
+      "section": "Setup",
+      "name": "Supabase-default roles + auth schema + auth.uid()",
+      "objective": "Establish isolated role/auth baseline mirroring Supabase defaults",
+      "pass": true,
+      "expected": "3 roles",
+      "actual": "3 roles",
+      "detail": ""
+    },
+    {
+      "section": "Schema",
+      "name": "expected tables exist",
+      "objective": "Verify all 8 expected tables created",
+      "pass": true,
+      "expected": "all 8 present",
+      "actual": "all present",
+      "detail": ""
+    },
+    {
+      "section": "Schema",
+      "name": "no unexpected public tables",
+      "objective": "Ensure migration did not create extra tables",
+      "pass": true,
+      "expected": "none",
+      "actual": "none",
+      "detail": ""
+    },
+    {
+      "section": "Schema",
+      "name": "inquiries columns/types/defaults",
+      "objective": "Verify inquiries column definitions match 000001",
+      "pass": true,
+      "expected": "11 columns match",
+      "actual": "match",
+      "detail": ""
+    },
+    {
+      "section": "Schema",
+      "name": "inquiries.status widened (000002)",
+      "objective": "Verify widened status check constraint",
+      "pass": true,
+      "expected": "widened set",
+      "actual": "CHECK ((status = ANY (ARRAY['new'::text, 'reviewing'::text, 'in_review'::text, 'contacted'::text, 'quotation_sent'::text, 'quoted'::text, 'completed'::text, 'cl",
+      "detail": ""
+    },
+    {
+      "section": "Schema",
+      "name": "indexes present",
+      "objective": "Verify expected indexes on inquiries",
+      "pass": true,
+      "expected": "user/created/unique",
+      "actual": "ok",
+      "detail": ""
+    },
+    {
+      "section": "Schema",
+      "name": "primary/foreign/unique/check constraints",
+      "objective": "Verify key constraints exist",
+      "pass": true,
+      "expected": "pkey+fkey+check",
+      "actual": "present",
+      "detail": ""
+    },
+    {
+      "section": "Functions",
+      "name": "all functions exist",
+      "objective": "Verify 6 public functions created",
+      "pass": true,
+      "expected": "6 functions",
+      "actual": "all present",
+      "detail": ""
+    },
+    {
+      "section": "Functions",
+      "name": "security-definer + search_path properties",
+      "objective": "Verify security properties of key functions",
+      "pass": true,
+      "expected": "definer + empty search_path",
+      "actual": "ok",
+      "detail": ""
+    },
+    {
+      "section": "Triggers",
+      "name": "expected triggers exist",
+      "objective": "Verify 4 triggers across public + auth",
+      "pass": true,
+      "expected": "4 triggers",
+      "actual": "all present",
+      "detail": "auth.users.on_auth_user_created | public.profiles.profiles_updated_at | public.saved_designs.saved_designs_updated_at | public.inquiries.inquiries_enforce_saved_design"
+    },
+    {
+      "section": "RLS",
+      "name": "RLS enabled on all 8 tables",
+      "objective": "Verify row level security enabled",
+      "pass": true,
+      "expected": "8 RLS tables",
+      "actual": "8 tables, not-rls: none",
+      "detail": ""
+    },
+    {
+      "section": "RLS",
+      "name": "inquiries policies reflect 000007 lockdown",
+      "objective": "After 000007: insert policy dropped; select_own + admin_select remain",
+      "pass": true,
+      "expected": "no insert policy; select_own + admin_select present",
+      "actual": "insert=false select_own=true admin_select=true [inquiries_select_own,inquiries_admin_select,inquiries_admin_update,inquiries_admin_delete]",
+      "detail": ""
+    },
+    {
+      "section": "Grants",
+      "name": "anon CANNOT insert inquiries",
+      "objective": "000007 revoked INSERT from anon",
+      "pass": true,
+      "expected": "denied",
+      "actual": "false",
+      "detail": ""
+    },
+    {
+      "section": "Grants",
+      "name": "authenticated CANNOT insert inquiries",
+      "objective": "000007 revoked INSERT from authenticated",
+      "pass": true,
+      "expected": "denied",
+      "actual": "false",
+      "detail": ""
+    },
+    {
+      "section": "Grants",
+      "name": "authenticated CAN select inquiries",
+      "objective": "customer history select preserved",
+      "pass": true,
+      "expected": "allowed",
+      "actual": "true",
+      "detail": ""
+    },
+    {
+      "section": "Grants",
+      "name": "anon CANNOT select rate_limits",
+      "objective": "rate_limits service-role only",
+      "pass": true,
+      "expected": "denied",
+      "actual": "false",
+      "detail": ""
+    },
+    {
+      "section": "Grants",
+      "name": "authenticated CANNOT select rate_limits",
+      "objective": "rate_limits service-role only",
+      "pass": true,
+      "expected": "denied",
+      "actual": "false",
+      "detail": ""
+    },
+    {
+      "section": "Grants",
+      "name": "anon CANNOT select admin_users",
+      "objective": "admin allowlist not public",
+      "pass": true,
+      "expected": "denied",
+      "actual": "false",
+      "detail": ""
+    },
+    {
+      "section": "Grants",
+      "name": "service_role can execute hp_rate_limit",
+      "objective": "RPC granted to service_role only",
+      "pass": true,
+      "expected": "allowed",
+      "actual": "true",
+      "detail": ""
+    },
+    {
+      "section": "Grants",
+      "name": "anon CANNOT execute hp_rate_limit",
+      "objective": "RPC revoked from anon",
+      "pass": true,
+      "expected": "denied",
+      "actual": "false",
+      "detail": ""
+    },
+    {
+      "section": "Grants",
+      "name": "authenticated CANNOT execute hp_rate_limit",
+      "objective": "RPC revoked from authenticated",
+      "pass": true,
+      "expected": "denied",
+      "actual": "false",
+      "detail": ""
+    },
+    {
+      "section": "Trigger",
+      "name": "handle_new_user creates profile on signup",
+      "objective": "Insert into auth.users -> profile row",
+      "pass": true,
+      "expected": "3 profiles",
+      "actual": "3 profiles",
+      "detail": ""
+    },
+    {
+      "section": "InquirySec",
+      "name": "anon direct INSERT denied",
+      "objective": " anon cannot insert (grant revoked 000007)",
+      "pass": true,
+      "expected": "permission denied",
+      "actual": "permission denied for table inquiries",
+      "detail": ""
+    },
+    {
+      "section": "InquirySec",
+      "name": "authenticated direct INSERT denied",
+      "objective": "auth user cannot insert directly (000007)",
+      "pass": true,
+      "expected": "permission denied",
+      "actual": "permission denied for table inquiries",
+      "detail": ""
+    },
+    {
+      "section": "InquirySec",
+      "name": "anon spoofed user_id INSERT denied",
+      "objective": "anon cannot spoof user_id (grant revoked)",
+      "pass": true,
+      "expected": "permission denied",
+      "actual": "permission denied for table inquiries",
+      "detail": ""
+    },
+    {
+      "section": "InquirySec",
+      "name": "service_role guest INSERT succeeds",
+      "objective": "server-side path inserts guest inquiry",
+      "pass": true,
+      "expected": "row inserted",
+      "actual": "id returned",
+      "detail": ""
+    },
+    {
+      "section": "InquirySec",
+      "name": "service_role invalid status rejected",
+      "objective": "status check constraint enforced",
+      "pass": true,
+      "expected": "check violation",
+      "actual": "23514",
+      "detail": ""
+    },
+    {
+      "section": "InquirySec",
+      "name": "service_role missing required field rejected",
+      "objective": "not-null constraint enforced",
+      "pass": true,
+      "expected": "not-null violation",
+      "actual": "23502",
+      "detail": ""
+    },
+    {
+      "section": "InquirySec",
+      "name": "duplicate client_submission_id rejected",
+      "objective": "unique idempotency index enforced",
+      "pass": true,
+      "expected": "unique violation",
+      "actual": "23505",
+      "detail": ""
+    },
+    {
+      "section": "Ownership",
+      "name": "owner referencing own saved_design succeeds",
+      "objective": "positive ownership case",
+      "pass": true,
+      "expected": "insert ok",
+      "actual": "insert ok",
+      "detail": ""
+    },
+    {
+      "section": "Ownership",
+      "name": "non-owner saved_design reference rejected (42501)",
+      "objective": "DB-enforced ownership invariant",
+      "pass": true,
+      "expected": "42501",
+      "actual": "42501",
+      "detail": ""
+    },
+    {
+      "section": "Ownership",
+      "name": "guest referencing saved_design rejected (42501)",
+      "objective": "guests cannot reference designs",
+      "pass": true,
+      "expected": "42501",
+      "actual": "42501",
+      "detail": ""
+    },
+    {
+      "section": "Ownership",
+      "name": "non-existent saved_design rejected (42501)",
+      "objective": "no existence leak; fail closed",
+      "pass": true,
+      "expected": "42501",
+      "actual": "42501",
+      "detail": ""
+    },
+    {
+      "section": "RLS",
+      "name": "auth user sees only own inquiries",
+      "objective": "RLS select isolation",
+      "pass": true,
+      "expected": "only U_A rows",
+      "actual": "2 rows, distinct=11111111-1111-1111-1111-111111111111",
+      "detail": ""
+    },
+    {
+      "section": "RLS",
+      "name": "auth user sees only own profile",
+      "objective": "RLS select isolation",
+      "pass": true,
+      "expected": "1 own profile",
+      "actual": "1 rows",
+      "detail": ""
+    },
+    {
+      "section": "RLS",
+      "name": "auth user sees only own saved_designs",
+      "objective": "RLS select isolation",
+      "pass": true,
+      "expected": "only U_A",
+      "actual": "11111111-1111-1111-1111-111111111111",
+      "detail": ""
+    },
+    {
+      "section": "RLS",
+      "name": "auth user sees only own favourites",
+      "objective": "RLS select isolation",
+      "pass": true,
+      "expected": "only U_A",
+      "actual": "11111111-1111-1111-1111-111111111111",
+      "detail": ""
+    },
+    {
+      "section": "RLS",
+      "name": "auth user CANNOT read admin_users",
+      "objective": "admin allowlist protected at grant level",
+      "pass": true,
+      "expected": "permission denied",
+      "actual": "permission denied for table admin_users",
+      "detail": ""
+    },
+    {
+      "section": "RLS",
+      "name": "service_role CAN read admin_users",
+      "objective": "server-side admin access (bypassrls)",
+      "pass": true,
+      "expected": ">=1",
+      "actual": 1,
+      "detail": ""
+    },
+    {
+      "section": "Functions",
+      "name": "is_admin(admin)=true",
+      "objective": "admin identification",
+      "pass": true,
+      "expected": "true",
+      "actual": "true",
+      "detail": ""
+    },
+    {
+      "section": "Functions",
+      "name": "is_admin(non-admin)=false",
+      "objective": "non-admin not privileged",
+      "pass": true,
+      "expected": "false",
+      "actual": "false",
+      "detail": ""
+    },
+    {
+      "section": "Admin",
+      "name": "non-admin cannot insert inquiry_notes",
+      "objective": "RLS admin-only insert",
+      "pass": true,
+      "expected": "RLS violation",
+      "actual": "new row violates row-level security policy for table \"inquiry_notes\"",
+      "detail": ""
+    },
+    {
+      "section": "Admin",
+      "name": "admin can insert inquiry_notes",
+      "objective": "admin workflow allowed",
+      "pass": true,
+      "expected": "insert ok",
+      "actual": "insert ok",
+      "detail": ""
+    },
+    {
+      "section": "RateLimit",
+      "name": "5 allowed then 429-equivalent",
+      "objective": "fixed window limit=5",
+      "pass": true,
+      "expected": "5 ok / 2 deny",
+      "actual": "5 ok / 2 deny",
+      "detail": "retryAfterSec=600"
+    },
+    {
+      "section": "RateLimit",
+      "name": "boundary: request limit+1 denied",
+      "objective": "off-by-one check",
+      "pass": true,
+      "expected": "exactly 5",
+      "actual": "5",
+      "detail": ""
+    },
+    {
+      "section": "RateLimit",
+      "name": "invalid: negative limit fail-closed",
+      "objective": "guard invalid input",
+      "pass": true,
+      "expected": "ok=false",
+      "actual": "{\"ok\":false,\"count\":0,\"retryAfterSec\":600}",
+      "detail": ""
+    },
+    {
+      "section": "RateLimit",
+      "name": "invalid: zero window fail-closed",
+      "objective": "guard invalid input",
+      "pass": true,
+      "expected": "ok=false",
+      "actual": "{\"ok\":false,\"count\":0,\"retryAfterSec\":0}",
+      "detail": ""
+    },
+    {
+      "section": "RateLimit",
+      "name": "invalid: null limit fail-closed",
+      "objective": "guard invalid input",
+      "pass": true,
+      "expected": "ok=false",
+      "actual": "{\"ok\":false,\"count\":0,\"retryAfterSec\":600}",
+      "detail": ""
+    },
+    {
+      "section": "RateLimit",
+      "name": "independent keys isolated",
+      "objective": "key isolation",
+      "pass": true,
+      "expected": "other key ok=true",
+      "actual": "{\"ok\":true,\"count\":1,\"retryAfterSec\":600}",
+      "detail": ""
+    },
+    {
+      "section": "RateLimit",
+      "name": "window expiry resets counter",
+      "objective": "simulate expired window by backdating window_start",
+      "pass": true,
+      "expected": "ok=true count=1",
+      "actual": "{\"ok\":true,\"count\":1,\"retryAfterSec\":600}",
+      "detail": ""
+    },
+    {
+      "section": "RateLimit",
+      "name": "concurrency: 20 concurrent -> exactly 5 allowed",
+      "objective": "atomic upsert under concurrency",
+      "pass": true,
+      "expected": "exactly 5",
+      "actual": "5",
+      "detail": ""
+    },
+    {
+      "section": "Trigger",
+      "name": "profiles.updated_at changes on update",
+      "objective": "set_updated_at trigger",
+      "pass": true,
+      "expected": "updated_at advanced",
+      "actual": "Sun Nov 22 2026 20:58:32 GMT+0530 (India Standard Time) -> Sun Nov 22 2026 20:58:32 GMT+0530 (India Standard Time)",
+      "detail": ""
+    }
+  ]
+}

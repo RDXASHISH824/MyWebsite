@@ -1,0 +1,88 @@
+﻿<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="Request a furniture or interior design quote from HP INTERIORS."><meta name="robots" content="index, follow">
+<title>Request a Quote | HP INTERIORS</title><link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png"><link rel="stylesheet" href="style.css"></head>
+<body>
+<a href="#quoteMain" class="skip-link">Skip to content</a>
+<header><a href="index.html#home" class="logo"><img src="optimized_images/logo-icon.webp" alt="HP INTERIORS logo"><span>HP INTERIORS</span></a>
+<button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false">☰</button>
+<nav class="luxury-nav" id="mainNav"><a href="index.html#home">Home</a><a href="furniture.html">Furniture</a><a href="index.html#contact">Contact</a>
+<div class="nav-dropdown nav-account"><a href="account.html" class="nav-dropdown-toggle" data-auth-label>Sign In</a><div class="nav-dropdown-menu"><a href="account.html" data-auth="out">Sign In / Create Account</a><a href="profile.html" data-auth="in" hidden>My Profile</a><a href="wishlist.html" data-auth="in" hidden>My Wishlist</a><a href="saved-designs.html" data-auth="in" hidden>Saved Designs</a><a href="quote.html">Request a Quote</a></div></div></nav><a href="index.html#enquiry" class="premium-button">Get Quote</a></header>
+<main id="quoteMain" class="enquiry-page section"><p class="eyebrow">CUSTOMER ENQUIRY</p><h1>Request a <span>Quote</span></h1>
+<p class="section-intro">Existing furniture, custom furniture, wardrobes, modular kitchens, interior projects, or saved 3D designs. Registered customers and guests can submit enquiries.</p>
+<div id="msg" class="acct-msg" hidden></div>
+<form id="quoteForm" class="enquiry-form" novalidate>
+  <div class="form-group">
+    <label for="qName">Customer name <span class="required">*</span></label>
+    <input id="qName" name="customer_name" type="text" required maxlength="120" autocomplete="name" placeholder="John Doe">
+  </div>
+  <div class="form-group">
+    <label for="qContact">Email or WhatsApp contact <span class="required">*</span></label>
+    <input id="qContact" name="contact" type="tel" required maxlength="160" autocomplete="email" placeholder="john@example.com or +91 96578 26473">
+  </div>
+  <div class="form-group">
+    <label for="qPref">Preferred contact method <span class="required">*</span></label>
+    <select id="qPref" name="preferred_contact" required><option value="">Select contact method</option><option value="whatsapp">WhatsApp</option><option value="email">Email</option><option value="phone">Phone call</option></select>
+  </div>
+  <div class="form-group">
+    <label for="qCat">Product or category</label>
+    <select id="qCat" name="product_category"><option value="">Select category (optional)</option><option>Existing furniture product</option><option>Custom furniture</option><option>Wardrobe</option><option>Modular kitchen</option><option>Interior project</option><option>Saved 3D furniture design</option><option>Other</option></select>
+  </div>
+  <div class="form-group">
+    <label for="qProduct">Product / saved design reference</label>
+    <input id="qProduct" name="product_ref" type="text" maxlength="200" placeholder="e.g. Luxury Modular Sofa or Saved Design #123">
+  </div>
+  <div class="form-group full-width">
+    <label for="qDesc">Description and requirements <span class="required">*</span></label>
+    <textarea id="qDesc" name="description" required minlength="10" maxlength="4000" rows="5" placeholder="Describe your space, measurements if known, style, materials, timeline, and any saved design details."></textarea>
+  </div>
+  <div class="form-group">
+    <label class="privacy-check"><input id="qPrivacy" type="checkbox" required> <span>I acknowledge the privacy notice: HP INTERIORS will use this information only to respond to my enquiry. I will not submit payment-card details or identity documents. <span class="required">*</span></span></label>
+  </div>
+  <input type="hidden" id="qSubmissionId" name="client_submission_id">
+  <button class="premium-button submit-btn" id="qSubmit" type="submit">Submit Quote Request</button>
+</form>
+<div id="qSuccess" class="success-card" hidden><div class="success-icon">✓</div><h2>Request Submitted</h2><p id="qRef"></p><div class="product-actions"><a id="qWa" class="button whatsapp-button" href="#" target="_blank" rel="noopener">Continue on WhatsApp</a><a class="button" href="furniture.html">Browse Furniture</a></div></div>
+</main>
+<footer class="site-footer">
+  <div class="footer-content">
+    <div class="footer-brand"><h2>HP <span>INTERIORS</span></h2></div>
+    <div class="footer-contact"><p>📞 9657826473</p><a href="https://wa.me/919657826473" target="_blank" rel="noopener">WhatsApp Us</a></div>
+  </div>
+  <div class="footer-bottom"><p>© 2026 HP INTERIORS. All Rights Reserved.</p></div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="js/supabase-config.js"></script><script src="js/supabase-client.js"></script><script src="js/account.js"></script><script src="script.js"></script>
+<script>(()=>{
+const A=window.HP_ACCOUNT,m=document.getElementById('msg'),f=document.getElementById('quoteForm');
+const p=new URLSearchParams(location.search); const qProduct=document.getElementById('qProduct');
+if(p.get('product')) qProduct.value=p.get('product'); if(p.get('saved')) qProduct.value=(qProduct.value?qProduct.value+' · ':'')+'Saved design: '+p.get('saved');
+function uuid(){ return (crypto.randomUUID?crypto.randomUUID():('id-'+Date.now()+'-'+Math.random().toString(16).slice(2))); }
+qSubmissionId.value=uuid(); let busy=false;
+  // Fail-closed helper: server submission unavailable -> direct the user to WhatsApp.
+  // Never fall back to a client-side direct insert (that would bypass server-side rate limiting).
+  function unavailable(){
+    m.className='acct-msg warn'; m.hidden=false;
+    m.innerHTML='Online submission is temporarily unavailable. Please send your enquiry via <a href="'+A.waLink('Hello HP INTERIORS, I would like to request a quote.')+'" target="_blank" rel="noopener">WhatsApp</a>, or try again later.';
+  }
+  f.onsubmit=async e=>{ e.preventDefault(); if(busy) return; A.msg(m); if(!f.checkValidity()){ A.msg(m,'error','Please complete required fields and accept the privacy notice.'); f.reportValidity(); return; }
+  busy=true; qSubmit.disabled=true; qSubmit.textContent='Submitting…';
+  const payload={client_submission_id:qSubmissionId.value,customer_name:qName.value.trim(),contact:qContact.value.trim(),preferred_contact:qPref.value,product_category:qCat.value||null,description:(qProduct.value?('Reference: '+qProduct.value+'\n\n'):'')+qDesc.value.trim(),privacy_accepted:qPrivacy.checked,source:'quote-form',saved_design_id:p.get('saved')||null};
+  try{
+    // SECURITY: submit through the server-side workflow (/.netlify/functions/submit-inquiry),
+    // which enforces atomic rate limiting, input validation, verified identity and saved-design ownership.
+    let token=''; try{ const s=await A.getSession(); token=(s&&s.access_token)||''; }catch(_){ token=''; }
+    const headers={'content-type':'application/json'}; if(token) headers['authorization']='Bearer '+token;
+    const resp=await fetch('/.netlify/functions/submit-inquiry',{method:'POST',headers,body:JSON.stringify(payload)});
+    let data={}; try{ data=await resp.json(); }catch(_){ data={}; }
+    if(resp.ok&&data&&data.ok){
+      f.hidden=true; document.getElementById('qSuccess').hidden=false; qRef.textContent='Reference: '+data.id+'. We will respond using your preferred contact method.';
+      const text=`Hello HP INTERIORS, I submitted a quote request (ref ${data.id}).\nName: ${payload.customer_name}\nContact: ${payload.contact}\nCategory: ${payload.product_category||'-'}\nDetails: ${payload.description.slice(0,700)}`;
+      qWa.href=A.waLink(text); qSubmissionId.value=uuid(); return;
+    }
+    if(resp.status===429){ A.msg(m,'error','Too many requests. Please wait a few minutes and try again.'); return; }
+    if(resp.status===400||resp.status===401||resp.status===403){ A.msg(m,'error',(data&&data.error)||'Submission rejected. Please check your details and try again.'); return; }
+    unavailable();
+  }catch(_){ unavailable(); }
+  finally{ busy=false; qSubmit.disabled=false; qSubmit.textContent='Submit Quote Request'; }
+};
+})();</script></body></html>

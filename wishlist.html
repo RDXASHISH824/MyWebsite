@@ -1,0 +1,28 @@
+﻿<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Customer wishlist page for HP INTERIORS saved furniture favourites."><meta name="robots" content="noindex, nofollow"><title>My Wishlist | HP INTERIORS</title><link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png"><link rel="stylesheet" href="style.css"></head>
+<body>
+<a href="#wishlistMain" class="skip-link">Skip to content</a>
+<header><a href="index.html#home" class="logo"><img src="optimized_images/logo-icon.webp" alt="HP INTERIORS logo" loading="eager"><span>HP INTERIORS</span></a>
+<button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false">☰</button>
+<nav class="luxury-nav" id="mainNav"><a href="index.html#home">Home</a><a href="furniture.html">Furniture</a><a href="profile.html" data-auth="in" hidden>My Profile</a><a href="saved-designs.html" data-auth="in" hidden>Saved Designs</a><a href="quote.html">Request a Quote</a>
+<div class="nav-dropdown nav-account"><a href="account.html" class="nav-dropdown-toggle" data-auth-label>Sign In</a><div class="nav-dropdown-menu"><a href="account.html" data-auth="out">Sign In / Create Account</a><a href="profile.html" data-auth="in" hidden>My Profile</a><a href="wishlist.html" data-auth="in" hidden>My Wishlist</a><a href="saved-designs.html" data-auth="in" hidden>Saved Designs</a><a href="quote.html">Request a Quote</a></div></div></nav><a href="quote.html" class="premium-button">Request a Quote</a></header>
+<main id="wishlistMain" class="acct-page section"><p class="eyebrow">MY ACCOUNT</p><h1>My <span>Wishlist</span></h1><div id="msg" class="acct-msg" hidden></div>
+<div id="list" class="product-grid"><p class="acct-note">Loading…</p></div></main>
+<footer class="site-footer">
+  <div class="footer-content">
+    <div class="footer-brand"><h2>HP <span>INTERIORS</span></h2></div>
+    <div class="footer-contact"><p>📞 9657826473</p><a href="https://wa.me/919657826473" target="_blank" rel="noopener">WhatsApp Us</a></div>
+  </div>
+  <div class="footer-bottom"><p>© 2026 HP INTERIORS. All Rights Reserved.</p></div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="js/supabase-config.js"></script><script src="js/supabase-client.js"></script><script src="js/account.js"></script><script src="furniture-data.js"></script><script src="script.js"></script>
+<script>(async()=>{ const A=window.HP_ACCOUNT,m=document.getElementById('msg'),el=document.getElementById('list');
+if(!A.configured()){A.msg(m,'warn','Supabase not configured. See SUPABASE_SETUP.md.'); el.innerHTML=''; return;} A.requireAuthPage(); const u=await A.getUser(); if(!u) return;
+try{ const favs=await A.listFavourites(); if(!favs.length){ el.innerHTML='<div class="acct-card"><h2>Your wishlist is empty</h2><p class="acct-note">Browse the furniture catalogue and tap the heart icon to save favourites.</p><a class="premium-button" href="furniture.html">Browse Furniture</a></div>'; return; }
+const cat=(id)=>((window.HP_FURNITURE||{}).categories||[]).find(c=>c.id===id)?.name||id||'Furniture';
+el.innerHTML=favs.map(f=>`<article class="product-card"><a href="product.html?id=${encodeURIComponent(f.product_id)}" class="product-image-link"><img src="${A.esc(f.product_image||'optimized_images/interior.webp')}" alt="${A.esc(f.product_name)}" loading="lazy"></a><div class="product-body"><span class="product-category">${A.esc(cat(f.category))}</span><h3>${A.esc(f.product_name)}</h3><div class="product-actions"><a class="button" href="product.html?id=${encodeURIComponent(f.product_id)}">View Product</a><button class="button" type="button" data-rm="${A.esc(f.product_id)}">Remove</button></div></div></article>`).join('');
+el.querySelectorAll('[data-rm]').forEach(b=>b.onclick=async()=>{ const res=await A.toggleFavourite({id:b.dataset.rm},m); if(res.ok) location.reload(); });
+}catch(e){A.msg(m,'error','Could not load wishlist: '+e.message); el.innerHTML='';}
+})();</script></body></html>
