@@ -179,6 +179,27 @@ if (enquiryForm) {
         ].filter(Boolean).join("\n");
 
         const originalLabel = submitButton.textContent;
+        const whatsappMessage = [
+            "Hello HP INTERIORS, I would like to enquire about an interior design project.",
+            `Name: ${name}`,
+            `Phone: ${phone}`,
+            email ? `Email: ${email}` : "",
+            description
+        ].filter(Boolean).join("\\n");
+        const whatsappUrl = `https://wa.me/919657826473?text=${encodeURIComponent(whatsappMessage)}`;
+
+        const showWhatsAppAction = (message, stateClass) => {
+            status.replaceChildren(document.createTextNode(message + " "));
+            const link = document.createElement("a");
+            link.className = "inquiry-whatsapp-link";
+            link.href = whatsappUrl;
+            link.target = "_blank";
+            link.rel = "noopener noreferrer";
+            link.textContent = "Open WhatsApp and send your enquiry";
+            status.appendChild(link);
+            status.className = `inquiry-status ${stateClass}`;
+        };
+
         status.textContent = "Sending your inquiry securely…";
         status.className = "inquiry-status";
         submitButton.disabled = true;
@@ -208,24 +229,35 @@ if (enquiryForm) {
 
             if (!response.ok || result.ok !== true) {
                 if (response.status === 429) throw new Error("Too many inquiries were sent from this connection. Please wait a few minutes and try again.");
-                if (response.status === 501 || response.status === 503) throw new Error("Our inquiry service is temporarily unavailable. Please call HP INTERIORS on 9657826473 and we will help you directly.");
+                if (response.status === 501 || response.status === 503) {
+                    showWhatsAppAction(
+                        "We couldn't save your enquiry online. You can still contact HP INTERIORS directly:",
+                        "is-error"
+                    );
+                    return;
+                }
                 throw new Error(result.error || "We could not send your inquiry. Please check your details and try again.");
             }
 
-            status.textContent = "Thank you. Your inquiry has been received. Our team will contact you soon.";
-            status.className = "inquiry-status is-success";
+            showWhatsAppAction(
+                "Your enquiry has been saved. Continue to WhatsApp to send the details:",
+                "is-success"
+            );
             enquiryForm.reset();
             [...styleChoices, ...colourChoices].forEach(choice => choice.setAttribute("aria-pressed", "false"));
-            
-updateSelectionSummary();
-
+            updateSelectionSummary();
 
         } catch (error) {
-            status.textContent = error instanceof TypeError
-                ? "We could not reach the inquiry service. Check your internet connection and try again, or call 9657826473."
-                : error.message;
-            status.className = "inquiry-status is-error";
-        } finally {
+            if (error instanceof TypeError) {
+                showWhatsAppAction(
+                    "We couldn't reach the online enquiry service. You can still send your details directly:",
+                    "is-error"
+                );
+            } else {
+                status.textContent = error.message;
+                status.className = "inquiry-status is-error";
+            }
+        }        } finally {
             submitButton.disabled = false;
             submitButton.textContent = originalLabel;
             enquiryForm.removeAttribute("aria-busy");
