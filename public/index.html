@@ -67,6 +67,33 @@
 
     <div class="hero-bg-parallax"></div>
 
+    <!-- Subtle champagne-gold light trails in the hero background -->
+    <svg class="hero-light-trails" viewBox="0 0 1440 700" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+        <defs>
+            <filter id="heroGoldGlow" x="-100%" y="-100%" width="300%" height="300%">
+                <feGaussianBlur stdDeviation="3" result="blur"/>
+                <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+            </filter>
+        </defs>
+        <g class="trail-base">
+            <path d="M620 570 C760 475 745 365 900 300 S1120 245 1370 90"/>
+            <path d="M825 665 C930 545 1035 550 1135 425 S1285 300 1445 315"/>
+            <path d="M865 115 C980 205 1070 205 1170 300 S1320 465 1435 545"/>
+            <path d="M1010 680 C1090 590 1110 505 1090 420 S1120 255 1245 150"/>
+        </g>
+        <g class="trail-flow" filter="url(#heroGoldGlow)">
+            <path d="M620 570 C760 475 745 365 900 300 S1120 245 1370 90"/>
+            <path d="M825 665 C930 545 1035 550 1135 425 S1285 300 1445 315"/>
+            <path d="M865 115 C980 205 1070 205 1170 300 S1320 465 1435 545"/>
+            <path d="M1010 680 C1090 590 1110 505 1090 420 S1120 255 1245 150"/>
+        </g>
+        <g class="trail-nodes">
+            <circle cx="900" cy="300" r="3"/><circle cx="1135" cy="425" r="3"/>
+            <circle cx="1170" cy="300" r="3"/><circle cx="1090" cy="420" r="3"/>
+            <circle cx="1245" cy="150" r="3"/>
+        </g>
+    </svg>
+
     <div class="hero-content">
 
         <p class="eyebrow">
