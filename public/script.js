@@ -140,7 +140,7 @@ if (enquiryForm) {
             return;
         }
 
-        if (phone.replace(/\\D/g, "").length < 7) {
+        if (phone.replace(/\D/g, "").length < 7) {
             status.textContent = "Please enter a valid phone number so our team can contact you.";
             status.className = "inquiry-status is-error";
             field("customerPhone")?.focus();
@@ -324,6 +324,23 @@ if (!prefersReducedMotion && "IntersectionObserver" in window) {
             { threshold: 0.1 }
         );
         observer.observe(processTimeline);
+    }
+
+    // Service cards — staggered premium reveal.
+    const serviceContainer = document.querySelector(".service-container");
+    if (serviceContainer) {
+        const observer = new IntersectionObserver(
+            (entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add("is-visible");
+                        observer.unobserve(entry.target);
+                    }
+                });
+            },
+            { threshold: 0.1 }
+        );
+        observer.observe(serviceContainer);
     }
 
     // 3. Gallery items — staggered (CSS keyframes animation)
