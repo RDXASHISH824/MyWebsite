@@ -5896,3 +5896,11 @@ section[id],main[id]{scroll-margin-top:104px}
         transition: none !important;
     }
 }
+
+
+.gallery-item.image-unavailable::after,
+.featured-image.image-unavailable::after,
+.about-image.image-unavailable::after {
+    animation: none;
+    background: #1c1c1c;
+}
