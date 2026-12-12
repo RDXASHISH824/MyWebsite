@@ -44,7 +44,7 @@ export async function onRequestPost({ request, env }) {
   }
   if (rate.error) {
     console.error('Inquiry rate-limit check failed', { code: rate.error.code || 'database_error' });
-    return json({ error: 'The enquiry service is temporarily unavailable. Please try again shortly or contact HP INTERIORS directly.' }, 503);
+    return json({ code: 'RATE_LIMIT_RPC_UNAVAILABLE', error: 'The enquiry service is temporarily unavailable. Please try again shortly or contact HP INTERIORS directly.' }, 503);
   }
   let rateData = rate.data;
   if (typeof rateData === 'string') {
