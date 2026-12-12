@@ -15,6 +15,8 @@
     <meta property="og:url" content="https://hpinteriors.pages.dev/">
     <meta property="og:image" content="https://hpinteriors.pages.dev/optimized_images/hp-interiors-monogram.svg">
     <meta name="twitter:card" content="summary_large_image">
+    <link rel="preload" as="image" href="/optimized_images/interior-bg.webp" media="(min-width: 801px)" fetchpriority="high">
+    <link rel="preload" as="image" href="/optimized_images/responsive/interior-bg-768.webp" media="(max-width: 800px)" fetchpriority="high">
     <link rel="stylesheet" href="style.css">
     <link rel="icon" type="image/svg+xml" sizes="any" href="/optimized_images/hp-interiors-monogram.svg">
 </head>
@@ -26,7 +28,7 @@
     <header>
 
     <a href="#home" class="logo">
-        <img src="/optimized_images/hp-interiors-monogram.svg" alt="HP Interiors architectural monogram" width="64" height="64" loading="eager">
+        <img src="/optimized_images/hp-interiors-monogram.svg" alt="HP Interiors architectural monogram" width="64" height="64" loading="eager" decoding="async">
         <span>HP INTERIORS</span>
     </a>
 
@@ -123,7 +125,7 @@
 <section id="about" class="about-section">
 
     <div class="about-image">
-    <img src="optimized_images/interior.webp" alt="HP INTERIORS interior design" width="800" height="450" loading="lazy">
+    <img src="optimized_images/interior.webp" srcset="optimized_images/responsive/interior-320.webp 320w, optimized_images/responsive/interior-480.webp 480w, optimized_images/responsive/interior-768.webp 768w" sizes="(max-width: 800px) 90vw, 45vw" alt="HP INTERIORS interior design" width="800" height="450" loading="lazy" decoding="async">
 </div>
 
     <div class="about-content">
@@ -305,7 +307,7 @@
     <div class="featured-showcase">
 
         <div class="featured-image">
-            <img src="optimized_images/wardrobe.webp" alt="Custom Wardrobe" width="400" height="300" loading="lazy">
+            <img src="optimized_images/wardrobe.webp" srcset="optimized_images/responsive/wardrobe-320.webp 320w, optimized_images/responsive/wardrobe-480.webp 480w, optimized_images/responsive/wardrobe-768.webp 768w, optimized_images/responsive/wardrobe-1200.webp 1200w" sizes="(max-width: 600px) 88vw, (max-width: 1000px) 44vw, 400px" alt="Custom Wardrobe" width="400" height="300" loading="lazy" decoding="async">
         </div>
 
         <div class="featured-content">
@@ -498,7 +500,7 @@
     <div class="gallery-grid">
 
         <div class="gallery-item" data-category="living">
-            <img src="optimized_images/sofa.webp" alt="Modern Sofa" width="400" height="360" loading="lazy">
+            <img src="optimized_images/sofa.webp" srcset="optimized_images/responsive/sofa-320.webp 320w, optimized_images/responsive/sofa-480.webp 480w, optimized_images/responsive/sofa-768.webp 768w, optimized_images/responsive/sofa-1200.webp 1200w" sizes="(max-width: 600px) 88vw, (max-width: 1000px) 44vw, 400px" alt="Modern Sofa" width="400" height="360" loading="lazy" decoding="async">
             <div class="gallery-overlay">
                 <span>01</span>
                 <h3>Luxury Living Room</h3>
@@ -507,7 +509,7 @@
         </div>
 
         <div class="gallery-item" data-category="bedroom">
-            <img src="optimized_images/bed.webp" alt="Bedroom furniture planned for comfort, storage and a coordinated finish." width="400" height="360" loading="lazy">
+            <img src="optimized_images/bed.webp" srcset="optimized_images/responsive/bed-320.webp 320w, optimized_images/responsive/bed-480.webp 480w, optimized_images/responsive/bed-768.webp 768w, optimized_images/responsive/bed-1200.webp 1200w" sizes="(max-width: 600px) 88vw, (max-width: 1000px) 44vw, 400px" alt="Bedroom furniture planned for comfort, storage and a coordinated finish." width="400" height="360" loading="lazy" decoding="async">
             <div class="gallery-overlay">
                 <span>02</span>
                 <h3>Modern Bedroom</h3>
@@ -516,7 +518,7 @@
         </div>
 
         <div class="gallery-item" data-category="wardrobe">
-            <img src="optimized_images/wardrobe.webp" alt="Modern Wardrobe" width="400" height="360" loading="lazy">
+            <img src="optimized_images/wardrobe.webp" srcset="optimized_images/responsive/wardrobe-320.webp 320w, optimized_images/responsive/wardrobe-480.webp 480w, optimized_images/responsive/wardrobe-768.webp 768w, optimized_images/responsive/wardrobe-1200.webp 1200w" sizes="(max-width: 600px) 88vw, (max-width: 1000px) 44vw, 400px" alt="Modern Wardrobe" width="400" height="360" loading="lazy" decoding="async">
             <div class="gallery-overlay">
                 <span>03</span>
                 <h3>Premium Wardrobe</h3>
@@ -525,7 +527,7 @@
         </div>
 
         <div class="gallery-item" data-category="interior">
-            <img src="optimized_images/after.webp" alt="Complete Interior" width="400" height="360" loading="lazy">
+            <img src="optimized_images/after.webp" srcset="optimized_images/responsive/after-320.webp 320w, optimized_images/responsive/after-480.webp 480w, optimized_images/responsive/after-768.webp 768w, optimized_images/responsive/after-1200.webp 1200w" sizes="(max-width: 600px) 88vw, (max-width: 1000px) 44vw, 400px" alt="Complete Interior" width="400" height="360" loading="lazy" decoding="async">
             <div class="gallery-overlay">
                 <span>04</span>
                 <h3>Complete Interior</h3>
@@ -534,7 +536,7 @@
         </div>
 
         <div class="gallery-item" data-category="kitchen">
-            <img src="optimized_images/kitchen1.webp" alt="Modular Kitchen" width="400" height="360" loading="lazy">
+            <img src="optimized_images/kitchen1.webp" srcset="optimized_images/responsive/kitchen1-320.webp 320w, optimized_images/responsive/kitchen1-480.webp 480w, optimized_images/responsive/kitchen1-768.webp 768w, optimized_images/responsive/kitchen1-1200.webp 1200w" sizes="(max-width: 600px) 88vw, (max-width: 1000px) 44vw, 400px" alt="Modular Kitchen" width="400" height="360" loading="lazy" decoding="async">
             <div class="gallery-overlay">
                 <span>05</span>
                 <h3>Modular Kitchen</h3>
@@ -543,7 +545,7 @@
         </div>
 
         <div class="gallery-item" data-category="kitchen">
-            <img src="optimized_images/kitchen2.webp" alt="Kitchen Interior" width="400" height="360" loading="lazy">
+            <img src="optimized_images/kitchen2.webp" srcset="optimized_images/responsive/kitchen2-320.webp 320w, optimized_images/responsive/kitchen2-480.webp 480w, optimized_images/responsive/kitchen2-768.webp 768w, optimized_images/responsive/kitchen2-1200.webp 1200w" sizes="(max-width: 600px) 88vw, (max-width: 1000px) 44vw, 400px" alt="Kitchen Interior" width="400" height="360" loading="lazy" decoding="async">
             <div class="gallery-overlay">
                 <span>06</span>
                 <h3>Kitchen Interior</h3>
@@ -589,16 +591,22 @@
         <img
             class="after-image"
             src="optimized_images/after.webp"
+            srcset="optimized_images/responsive/after-320.webp 320w, optimized_images/responsive/after-480.webp 480w, optimized_images/responsive/after-768.webp 768w, optimized_images/responsive/after-1200.webp 1200w"
+            sizes="(max-width: 800px) 92vw, 900px"
             alt="After Interior Design"
             loading="lazy"
+            decoding="async"
         >
 
         <!-- BEFORE IMAGE -->
         <div class="before-image">
             <img
                 src="optimized_images/before.webp"
+                srcset="optimized_images/responsive/before-320.webp 320w, optimized_images/responsive/before-480.webp 480w, optimized_images/responsive/before-768.webp 768w, optimized_images/responsive/before-1200.webp 1200w"
+                sizes="(max-width: 800px) 92vw, 900px"
                 alt="Before Interior Design"
                 loading="lazy"
+                decoding="async"
             >
         </div>
 
@@ -839,7 +847,7 @@
 
         <div class="footer-brand">
             <a class="footer-brand-mark" href="#home" aria-label="HP INTERIORS home">
-                <img class="footer-logo" src="/optimized_images/hp-interiors-monogram.svg" alt="HP INTERIORS geometric architectural monogram" width="72" height="72" loading="lazy">
+                <img class="footer-logo" src="/optimized_images/hp-interiors-monogram.svg" alt="HP INTERIORS geometric architectural monogram" width="72" height="72" loading="lazy" decoding="async">
             </a>
             <h2>HP <span>INTERIORS</span></h2>
             <p class="footer-tagline">DESIGNED WITH DISTINCTION</p>
