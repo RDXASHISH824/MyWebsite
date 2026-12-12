@@ -2,9 +2,8 @@
 # Public pages allowed; private/admin/staging pages excluded.
 
 User-agent: *
-Allow: /index.html
-Allow: /furniture.html
-Allow: /product.html
+Allow: /
+Allow: /quote.html
 
 Disallow: /admin-login.html
 Disallow: /admin.html
@@ -30,4 +29,4 @@ Disallow: /*.json
 Disallow: /*.glb
 Disallow: /*.blend
 
-Sitemap: https://hpinteriors.com/sitemap.xml
+Sitemap: https://hpinteriors.pages.dev/sitemap.xml

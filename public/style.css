@@ -17,7 +17,8 @@
 }
 
 html {
-    /* Custom premium scroll animation handled in script.js */
+    scroll-behavior: smooth;
+    scroll-padding-top: 104px;
 }
 
 body {
@@ -5291,7 +5292,7 @@ textarea:focus-visible {
 .inquiry-status{min-height:1.6em;margin-top:14px;color:#d4d4d4}
 .inquiry-status.is-success{color:#9bd0a6}.inquiry-status.is-error{color:#f0a8a0}
 .inquiry-form button:disabled{opacity:.65;cursor:wait}
-.footer-logo{width:min(250px,100%);height:70px;object-fit:contain;object-position:left center;margin-bottom:16px;padding:6px 10px;background:#fff;border-radius:5px}
+.footer-logo{display:block;width:72px;height:72px;object-fit:contain;object-position:center;margin:0 0 12px;padding:0;background:transparent;border-radius:0}
 .image-unavailable{background:#1c1c1c}
 @media(max-width:1000px){.style-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.colour-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media(max-width:700px){.catalogue-section{padding:72px 20px}.style-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.style-card{min-height:190px}.colour-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.colour-choice{padding:10px;font-size:14px}.form-grid{grid-template-columns:1fr;gap:0}.footer-logo{object-position:center}.inquiry-form{text-align:left}}
@@ -5810,3 +5811,12 @@ header .logo span {
 .inquiry-whatsapp-link:focus-visible {
     color: #ffffff;
 }
+
+
+/* Consistent geometric monogram and conflict-free native anchor scrolling */
+header .logo img{background:transparent!important;border-radius:0!important;padding:0!important}
+.footer-brand-mark{display:inline-flex;align-items:center;justify-content:flex-start;margin:0 0 8px}
+.footer-brand .footer-tagline{margin:0 0 12px;color:#d4af37;font-size:11px;font-weight:700;letter-spacing:2.2px}
+html{scroll-behavior:smooth;scroll-padding-top:104px}
+section[id],main[id]{scroll-margin-top:104px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}}

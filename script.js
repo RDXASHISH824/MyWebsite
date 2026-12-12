@@ -1,72 +1,9 @@
 // =========================================
-// PREMIUM SMOOTH SCROLLING
+// ACCESSIBILITY: REDUCED MOTION PREFERENCE
+// Anchor navigation uses one native CSS smooth-scroll implementation.
+// This avoids competing JavaScript and browser scroll animations.
 // =========================================
-
-// Check for reduced motion preference
-const prefersReducedMotion = window.matchMedia(
-    "(prefers-reduced-motion: reduce)"
-).matches;
-
-// Premium easing function — cubic-bezier(0.22, 1, 0.36, 1)
-// Elegant acceleration and deceleration
-function easeInOut(t) {
-    return t < 0.5
-        ? 4 * t * t * t
-        : 1 - Math.pow(-2 * t + 2, 3) / 2;
-}
-
-function premiumScrollTo(target, duration = 1400) {
-    const startPosition = window.scrollY;
-    const targetPosition = target.getBoundingClientRect().top + window.scrollY;
-    const distance = targetPosition - startPosition;
-    let startTime = null;
-
-    function animation(currentTime) {
-        if (startTime === null) {
-            startTime = currentTime;
-        }
-        const elapsed = currentTime - startTime;
-        const progress = Math.min(elapsed / duration, 1);
-        const eased = easeInOut(progress);
-
-        window.scrollTo(0, startPosition + distance * eased);
-
-        if (progress < 1) {
-            requestAnimationFrame(animation);
-        }
-    }
-
-    requestAnimationFrame(animation);
-}
-
-// Smooth scroll: only intercept in-page hash links (same-page anchors)
-document.querySelectorAll('a[href^="#"]').forEach(link => {
-    link.addEventListener("click", function(event) {
-        const href = this.getAttribute("href");
-        if (href === "#" || href === "") { event.preventDefault(); return; }
-        const target = document.querySelector(href);
-        if (!target) return; // allow normal navigation if target not on this page
-        event.preventDefault();
-        if (prefersReducedMotion) { target.scrollIntoView({ behavior: "auto" }); return; }
-        const header = document.querySelector("header");
-        const headerHeight = header ? header.offsetHeight : 0;
-        const targetPosition = target.getBoundingClientRect().top + window.scrollY - headerHeight;
-        const start = window.scrollY;
-        const distance = targetPosition - start;
-        const duration = 1400;
-        let startTime = null;
-        function animate(currentTime) {
-            if (startTime === null) startTime = currentTime;
-            const elapsed = currentTime - startTime;
-            const progress = Math.min(elapsed / duration, 1);
-            const eased = easeInOut(progress);
-            window.scrollTo(0, start + distance * eased);
-            if (progress < 1) requestAnimationFrame(animate);
-        }
-        requestAnimationFrame(animate);
-    });
-});
-
+const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 // =========================================
 // HP INTERIORS STYLE AND COLOUR CHOICES
