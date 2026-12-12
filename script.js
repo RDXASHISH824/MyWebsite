@@ -320,19 +320,42 @@ const luxuryNav =
     document.querySelector(".luxury-nav");
 
 if (menuToggle && luxuryNav) {
-    menuToggle.addEventListener("click", function() {
-        luxuryNav.classList.toggle("active");
-        menuToggle.setAttribute("aria-expanded", luxuryNav.classList.contains("active") ? "true" : "false");
+    const setNavigationOpen = open => {
+        luxuryNav.classList.toggle("active", open);
+        menuToggle.setAttribute("aria-expanded", String(open));
+        menuToggle.setAttribute("aria-label", open ? "Close navigation menu" : "Open navigation menu");
+        menuToggle.textContent = open ? "×" : "☰";
+    };
+
+    menuToggle.setAttribute("aria-controls", luxuryNav.id || "mainNav");
+    menuToggle.addEventListener("click", () => {
+        setNavigationOpen(!luxuryNav.classList.contains("active"));
     });
-    // Close mobile nav when a non-dropdown link is clicked
+
+    // Close after choosing a destination on phones and tablets.
     luxuryNav.querySelectorAll("a").forEach(link => {
-        link.addEventListener("click", function(e) {
-            if (window.matchMedia("(max-width: 700px)").matches && this.classList.contains("nav-dropdown-toggle")) return;
-            if (window.matchMedia("(max-width: 700px)").matches && !this.closest(".nav-dropdown-menu")) {
-                luxuryNav.classList.remove("active");
-                menuToggle.setAttribute("aria-expanded", "false");
-            }
+        link.addEventListener("click", function() {
+            if (this.classList.contains("nav-dropdown-toggle")) return;
+            if (!this.closest(".nav-dropdown-menu")) setNavigationOpen(false);
         });
+    });
+
+    // Close the menu when the user taps outside it or presses Escape.
+    document.addEventListener("pointerdown", event => {
+        if (luxuryNav.classList.contains("active") && !event.target.closest("header")) {
+            setNavigationOpen(false);
+        }
+    });
+    document.addEventListener("keydown", event => {
+        if (event.key === "Escape" && luxuryNav.classList.contains("active")) {
+            setNavigationOpen(false);
+            menuToggle.focus();
+        }
+    });
+    window.addEventListener("resize", () => {
+        if (window.innerWidth > 900 && luxuryNav.classList.contains("active")) {
+            setNavigationOpen(false);
+        }
     });
 }
 
