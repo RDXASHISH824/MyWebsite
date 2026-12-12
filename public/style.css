@@ -5793,3 +5793,20 @@ header .logo span {
         opacity: 0.55;
     }
 }
+
+
+/* WhatsApp enquiry action — clear, accessible fallback and handoff */
+.inquiry-whatsapp-link {
+    display: inline-block;
+    margin: 8px 0 0 4px;
+    color: var(--gold-light);
+    font-weight: 700;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 4px;
+}
+
+.inquiry-whatsapp-link:hover,
+.inquiry-whatsapp-link:focus-visible {
+    color: #ffffff;
+}
