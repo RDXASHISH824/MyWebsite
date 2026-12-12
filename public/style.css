@@ -5682,3 +5682,6 @@ header .logo span {
 @media(max-width:900px){.service-card,.custom-work-card,.why-card,.process-step,.style-card{min-height:280px}}
 @media(max-width:620px){.service-card,.custom-work-card,.why-card,.process-step,.style-card{min-height:250px}.style-card--text{padding:22px}}
 @media(prefers-reduced-motion:reduce){.panel-card,.panel-card.is-visible{opacity:1!important;transform:none!important;animation:none!important;transition:none!important}}
+
+/* Keep the text-only style cards' copy in normal card flow. */
+.style-card--text > .style-card-copy { position: relative; inset: auto; display: flex; flex-direction: column; align-items: flex-start; gap: 13px; }
