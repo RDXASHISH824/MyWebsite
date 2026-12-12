@@ -5648,3 +5648,7 @@ header .logo span {
   .service-card, .service-icon, .process-step, #enquiryForm .button { transition: none !important; }
   .process-step.reveal-step { opacity: 1 !important; transform: none !important; animation: none !important; }
 }
+
+/* Keep hover lift independent from the reveal animation transform. */
+.service-card:hover { translate: 0 -7px; transform: none; }
+.process-step:hover { translate: 0 -6px; transform: none; }
