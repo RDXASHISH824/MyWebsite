@@ -116,15 +116,37 @@ const enquiryForm = document.querySelector("#enquiryForm");
 if (enquiryForm) {
     enquiryForm.addEventListener("submit", async event => {
         event.preventDefault();
+
         const status = document.querySelector("#inquiryStatus");
         const submitButton = enquiryForm.querySelector('[type="submit"]');
-        const name = document.querySelector("#customerName").value.trim();
-        const email = document.querySelector("#customerEmail").value.trim();
-        const phone = document.querySelector("#customerPhone").value.trim();
-        const location = document.querySelector("#projectLocation").value.trim();
-        const message = document.querySelector("#customerMessage").value.trim();
-        const customColour = document.querySelector("#customColour").value.trim();
-        const budget = document.querySelector("#projectBudget").value;
+        if (!status || !submitButton) return;
+
+        if (!enquiryForm.reportValidity()) return;
+
+        const field = id => document.getElementById(id);
+        const name = field("customerName")?.value.trim() || "";
+        const email = field("customerEmail")?.value.trim() || "";
+        const phone = field("customerPhone")?.value.trim() || "";
+        const location = field("projectLocation")?.value.trim() || "";
+        const message = field("customerMessage")?.value.trim() || "";
+        const customColour = field("customColour")?.value.trim() || "";
+        const budget = field("projectBudget")?.value || "";
+        const privacyAccepted = Boolean(field("privacyAccepted")?.checked);
+
+        if (!privacyAccepted) {
+            status.textContent = "Please accept the privacy notice before sending your inquiry.";
+            status.className = "inquiry-status is-error";
+            field("privacyAccepted")?.focus();
+            return;
+        }
+
+        if (phone.replace(/\\D/g, "").length < 7) {
+            status.textContent = "Please enter a valid phone number so our team can contact you.";
+            status.className = "inquiry-status is-error";
+            field("customerPhone")?.focus();
+            return;
+        }
+
         const styles = selectedValues(styleChoices, "style");
         const colours = selectedValues(colourChoices, "colour");
         const description = [
@@ -134,41 +156,60 @@ if (enquiryForm) {
             customColour ? `Custom colour details: ${customColour}` : "",
             budget ? `Budget: ${budget}` : "",
             `Project description: ${message}`
-        ].filter(Boolean).join("\n");
-        status.textContent = "Sending your inquiry…";
-        status.classList.remove("is-error", "is-success");
+        ].filter(Boolean).join("\\n");
+
+        const originalLabel = submitButton.textContent;
+        status.textContent = "Sending your inquiry securely…";
+        status.className = "inquiry-status";
         submitButton.disabled = true;
+        submitButton.textContent = "Sending…";
+        enquiryForm.setAttribute("aria-busy", "true");
+
         try {
             const response = await fetch("/api/inquiries", {
                 method: "POST",
-                headers: { "Content-Type": "application/json" },
+                headers: { "Content-Type": "application/json", "Accept": "application/json" },
                 body: JSON.stringify({
                     customer_name: name,
                     contact: `${phone} | ${email}`,
                     preferred_contact: "whatsapp",
                     product_category: "Interior design inquiry",
                     description,
-                    privacy_accepted: document.querySelector("#privacyAccepted").checked,
+                    privacy_accepted: privacyAccepted,
+                    client_submission_id: (window.crypto?.randomUUID?.() || `hp-${Date.now()}-${Math.random().toString(36).slice(2, 10)}`),
                     source: "hp-interiors-homepage"
                 })
             });
-            const result = await response.json().catch(() => ({}));
-            if (!response.ok || !result.ok) throw new Error(result.error || "We could not send your inquiry right now.");
-            status.textContent = "Thank you. Your inquiry has been received.";
-            status.classList.add("is-success");
+
+            const contentType = response.headers.get("content-type") || "";
+            const result = contentType.includes("application/json")
+                ? await response.json()
+                : { error: "The inquiry service returned an unexpected response." };
+
+            if (!response.ok || result.ok !== true) {
+                if (response.status === 429) throw new Error("Too many inquiries were sent from this connection. Please wait a few minutes and try again.");
+                if (response.status === 501 || response.status === 503) throw new Error("Our inquiry service is temporarily unavailable. Please call HP INTERIORS on 9657826473 and we will help you directly.");
+                throw new Error(result.error || "We could not send your inquiry. Please check your details and try again.");
+            }
+
+            status.textContent = "Thank you. Your inquiry has been received. Our team will contact you soon.";
+            status.className = "inquiry-status is-success";
             enquiryForm.reset();
             [...styleChoices, ...colourChoices].forEach(choice => choice.setAttribute("aria-pressed", "false"));
             updateSelectionSummary();
         } catch (error) {
-            status.textContent = `${error.message} Please try again later or call HP INTERIORS at 9657826473.`;
-            status.classList.add("is-error");
+            status.textContent = error instanceof TypeError
+                ? "We could not reach the inquiry service. Check your internet connection and try again, or call 9657826473."
+                : error.message;
+            status.className = "inquiry-status is-error";
         } finally {
             submitButton.disabled = false;
+            submitButton.textContent = originalLabel;
+            enquiryForm.removeAttribute("aria-busy");
         }
     });
 }
 
-// =========================================
 // HERO BACKGROUND PARALLAX
 // =========================================
 
