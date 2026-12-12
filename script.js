@@ -39,7 +39,7 @@ document.querySelectorAll('img[src*="optimized_images/"]').forEach(image => {
             return;
         }
         image.hidden = true;
-        image.closest(".gallery-item, .style-card, .featured-image, .about-image")?.classList.add("image-unavailable");
+        image.closest(".gallery-item, .featured-image, .about-image")?.classList.add("image-unavailable");
     });
 });
 
