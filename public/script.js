@@ -185,7 +185,7 @@ if (enquiryForm) {
             `Phone: ${phone}`,
             email ? `Email: ${email}` : "",
             description
-        ].filter(Boolean).join("\\n");
+        ].filter(Boolean).join("\n");
         const whatsappUrl = `https://wa.me/919657826473?text=${encodeURIComponent(whatsappMessage)}`;
 
         const showWhatsAppAction = (message, stateClass) => {
